@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What a law firm's website needs, and how to build one with plain HTML & CSS</title>
+    <meta name="description" content="Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the at">
+    <meta name="keywords" content="firm, website, needs, build, plain, html">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="What a law firm's website needs, and how to build one with plain HTML & CSS">
+    <meta property="og:description" content="Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the at">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-25T11:41:58+07:00">
+    <meta name="pubdate" content="2026-12-25T11:36:59+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "What a law firm's website needs, and how to build one with plain HTML & CSS", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png"], "datePublished": "2026-12-25T11:36:59+07:00", "dateModified": "2026-12-25T11:41:58+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "Business & Policy", "item": "https://slametalbarkah.github.io/modif2/category-business-policy.html"}, {"@type": "ListItem", "position": 3, "name": "What a law firm's website needs, and how to build one with plain HTML & CSS", "item": "https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding What a law firm's website needs, and how to build one with plain HTML & CSS?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-page site can answer a"}}, {"@type": "Question", "name": "What are the key details about What a law firm's website needs, and how to build one with plain HTML & CSS?", "acceptedAnswer": {"@type": "Answer", "text": "Before anything else, many visitors want to know how to reach the office and when it is open. A thin strip above the header can carry the office hours, the street address, the phone number and the email address:."}}]}</script>
+    <meta property="article:section" content="Business &amp; Policy">
+    <meta property="article:published_time" content="2026-12-25T11:36:59+07:00">
+    <meta property="article:modified_time" content="2026-12-25T11:41:58+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What a law firm's website needs, and how to build one with plain HTML & CSS">
+    <meta name="twitter:description" content="Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the at">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-business-policy.html" class="cat-badge">Business & Policy</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>What a law firm's website needs, and how to build one with plain HTML & CSS</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-25T11:36:59+07:00">25 Dec 2026, 11:36 (6 mins ago)</time> &bull; ⏱️ 8 min read (1699 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=What a law firm's website needs, and how to build one with plain HTML & CSS%20https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=What a law firm's website needs, and how to build one with plain HTML & CSS&url=https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation?</li><li style='margin-bottom:6px;'>Before anything else, many visitors want to know how to reach the office and when it is open.</li><li style='margin-bottom:6px;'>According to recent reports, on a phone, the hours and address can be hidden so the strip keeps the phone number and email on one line.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-80"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-80"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-80"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="What a law firm's website needs, and how to build one with plain HTML &amp; CSS" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-80">Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-page site can answer all of that with plain HTML and CSS, without a CMS, a framework or a scheduling plugin.</p>
+<p>Before anything else, many visitors want to know how to reach the office and when it is open. A thin strip above the header can carry the office hours, the street address, the phone number and the email address:.</p>
+<p>According to recent reports, on a phone, the hours and address can be hidden so the strip keeps the phone number and email on one line. Turning the phone number into a tel: link and the email into a mailto: link lets mobile visitors call or write with one tap.</p>
+<p>Below the strip, a header with the firm name, links to Practice areas, About, Attorneys, Consultation and Contact, and a "Request a consultation" button is enough navigation for a one-page site.</p>
+<p>According to recent reports, open with a short headline and a line that names the firm and the place, for example "Law firm · Your City", followed by a sentence that points visitors to the practice areas, the attorneys, how a consultation works and the consultation inquiry. Someone looking for help with a contract, a family matter or an estate should be able to tell within a few seconds whether the firm handles that kind of matter.</p>
+<p>It has been revealed that two buttons are enough on the first screen: one to request a consultation and one to see the practice areas. A picture of the office or a reception area beside the text gives the page a settled, professional look. A simple frame with a thin brass border keeps it understated:.</p>
+<p>A short highlight list under the buttons, such as how consultations are arranged, whether meetings are in person or remote, or languages spoken, can answer common questions, but only if it is accurate and kept current. If you show example highlights while editing, label them as placeholders and replace or remove them before the page goes live.</p>
+<p>Keep the headline descriptive. Avoid claims about winning cases, success rates, guarantees or being the best, and follow the advertising rules that apply to lawyers where the firm practices.</p>
+<p>Recent findings suggest that visitors often think in categories: business and contracts, family matters, real estate, estates and wills, employment, civil disputes. Six cards in a three-column grid, each with a number, a small icon, a name and a one- or two-sentence description, are easy to scan. List only the areas the firm actually handles.</p>
+<p>It has been revealed that keep descriptions factual and neutral. Describe the kinds of matters and how to ask about them, and avoid promises about outcomes, comparisons with other firms, or wording that reads as legal advice.</p>
+<p>On tablets, drop to two columns, and on phones to one:.</p>
+<p>People choose a firm partly for how the first conversation feels. An About section with a picture of the office, a heading that names the city, two short paragraphs about the firm, the kinds of clients it serves and what a first conversation is like, and a short list of real details (for example office location, meeting format, practice focus or languages) does more than a long history. Remove any point that is not true for the firm.</p>
+<p>In a recent development, many visitors like to know who they would speak with. Four cards in a row, each with a photo or a tile of initials, the person's name, their role (founding partner, partner, associate, paralegal) and a short biography, are easy to scan.</p>
+<p>In a recent development, use real names, roles, education and bar admissions only as the person has agreed, describe credentials accurately, and use photos you have permission to publish. If the firm is small, use fewer cards. Be careful with titles such as "specialist", which may be regulated where the firm practices.</p>
+<p>A short process section helps first-time visitors know what happens after they get in touch. Four numbered steps in a row, such as sending an inquiry, hearing back from the firm to discuss scheduling, meeting for a consultation, and discussing next steps, describe the process without giving legal advice.</p>
+<p>Below the steps, three info cards can cover practical details: what to prepare (a short summary of the question, relevant documents if the office asks for them, questions to discuss), office hours, and getting here (address, parking, public transport).</p>
+<p>Only publish information the firm has approved, and keep hours and directions current.</p>
+<p id="sec-mid-80">Industry observers note that A few genuine quotes can help, but only with the client's permission and only if the rules on testimonials and endorsements for lawyers where the firm practices allow them. Placeholder reviews should never go live. If you do not have quotes you are allowed to publish, remove the section rather than publish invented ones. Label any sample quotes clearly while you are still editing, and never include confidential client information.</p>
+<p>Repeat the consultation button in the header and end the page with an inquiry panel that indicates the phone number, email, address and office hours. A short form can ask for a name, an email, an optional phone number, the practice area, a preferred way to be contacted, a preferred day, and a brief message. Mention that urgent matters should go by phone if that is how the firm handles them.</p>
+<p>It has been revealed that ask visitors not to include confidential details in the form. Sending information through a website does not by itself create a lawyer-client relationship, and some firms say so near the form. Before collecting inquiries online, check which confidentiality, privacy and conflict-check practices apply to lawyers in your area.</p>
+<p>According to recent reports, A static HTML form cannot send email by itself, and it cannot check availability or schedule a consultation. Before publishing, connect it to a form service, or replace it with a link to the scheduling system the firm already uses, or with the phone number and email address. Until then, make sure the page says clearly that a submitted inquiry will not arrive anywhere.</p>
+<p>Industry observers note that if the button is only there for layout, type="button" stops it from submitting the form. Once a form service is connected, change it to type="submit" and set the form's action and method as that service describes:.</p>
+<p>A checkbox and its label can toggle a navigation menu with CSS alone:.</p>
+<p>The Menu button is shown only on smaller screens, where the links open as a list. On wider screens the links are shown in a row. If you visually hide the checkbox, keep it reachable by keyboard and give the label a visible focus style.</p>
+<p>Sources indicate that A sticky header keeps the consultation button reachable while people scroll. If the sticky bar covers a section heading when someone jumps to an anchor, give each section a scroll-margin-top a little taller than the header:.</p>
+<p>If the main colors and font stacks are CSS custom properties at the top of the stylesheet, adapting the look to a different firm takes a few minutes:.</p>
+<p>A warm stone background, deep navy panels, warm brass and gold accents, and serif headings with italic brass highlights read as classic and professional without needing many photographs. If you bundle font files with the site instead of loading them from an external service, the page looks the same offline and does not depend on that service. Keep the font folder next to the HTML file, or the page falls back to system fonts.</p>
+<p>Sources indicate that drawn illustrations can stand in for photos while you build. When you add real photos, use images you own or have the right to use, and write a meaningful alt text.</p>
+<p>Test at narrow widths such as 320, 375 and 390 px as well as on desktop, and make sure nothing causes horizontal scrolling. Large headlines, the top strip, the attorney cards and the consultation form are the usual places to look. If you use smooth scrolling for anchor links, turn it off for visitors who prefer reduced motion:.</p>
+<p>A static HTML site can be hosted for free on GitHub Pages, Netlify or Cloudflare Pages. Upload the HTML file and the fonts folder together, plus an images folder if you added photos. Add a custom domain later if you want one.</p>
+<p>Recent findings suggest that if you would rather start from a finished layout, I made a one-page law firm template that follows the structure above: a contact strip with office hours, address, phone and email, a header with a "Request a consultation" button, a hero with two buttons, a highlight list and a law office illustration with two badges, six practice area cards, an About section with four detail cards, four attorney cards, a "How a consultation works" section with four steps and three info cards, three quote cards, and a consultation inquiry panel with contact details and a form. It is one index.html file with plain HTML and CSS, no JavaScript, and the fonts are included.</p>
+<p>Recent findings suggest that the picture areas in the demo are drawn SVG illustrations, meant to be replaced with your own photos. The firm name, attorneys, practice areas, office details and quotes in the template are placeholders. The placeholder text makes no claims about winning cases and does not present legal advice as fact. The consultation form is a layout only: it does not send messages and is not connected to a scheduling system, and it does not schedule consultations. The included README explains how to connect a form service, or to replace the form with a link to your scheduling page, your phone number or your email address.</p>
+<p>Other one-page templates in the same style are in my store: https://reinyo.gumroad.com.</p>
+<p id="sec-end-80">If you run a law firm or build sites for law firms, I'd be interested to hear what you think a page like this is missing.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-k-35.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation</a></li><li><a href="one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-68.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/reinyo/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-html-css-56gp" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-a-79.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #79. There&#x27;s a text box in my game that lets strangers send </a></div>
+        <div><a href="breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #81. Breaking: Heap Data Structure: Min-Heap, Max-Heap and P &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-68.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #68. One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie
+        </a>
+        
+        <a href="one-wallet-many-buyers-matching-usdt-payments-by-the-amount-53.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #53. One wallet, many buyers: matching USDT payments by the amount
+        </a>
+        
+        <a href="grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-k-35.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #35. Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation
+        </a>
+        
+        <a href="25-years-later-only-one-cartoon-network-action-anime-is-aging-bet-30.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30. 25 Years Later, Only One Cartoon Network Action Anime Is Aging Better Than Dragon Ball Z
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-the-city-on-a-delivered-scan-is-not-an-address-dont-join-73.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73. Breaking: The city on a &quot;Delivered&quot; scan is not an address. Don&#x27;t join it to your customer&#x27;s.</a></li><li style="margin-bottom:5px;"><a href="measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-74.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #74. Measuring Hidden Correlation Risk, HHI Effective Bets &amp; Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)</a></li><li style="margin-bottom:5px;"><a href="validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-75.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75. Validating China&#x27;s 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS</a></li><li style="margin-bottom:5px;"><a href="normalizing-highway-construction-pay-items-across-six-southern-st-76.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #76. Normalizing Highway Construction Pay Items Across Six Southern State DOTs</a></li><li style="margin-bottom:5px;"><a href="62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-77.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #77. 62 Iterations of Douyin Lite &amp; 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android</a></li><li style="margin-bottom:5px;"><a href="model-missing-separate-saved-grant-editor-state-client-result-78.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78. Model Missing? Separate Saved Grant, Editor State, Client Result</a></li><li style="margin-bottom:5px;"><a href="theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-a-79.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #79. There&#x27;s a text box in my game that lets strangers send my server anywhere</a></li><li style="margin-bottom:5px;"><a href="what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #80. What a law firm&#x27;s website needs, and how to build one with plain HTML &amp; CSS</a></li><li style="margin-bottom:5px;"><a href="breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #81. Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue</a></li><li style="margin-bottom:5px;"><a href="two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-71.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #71. Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?</a></li><li style="margin-bottom:5px;"><a href="1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-59.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #59. 1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen</a></li><li style="margin-bottom:5px;"><a href="avatar-legends-the-fighting-game-dlc-available-for-free-until-dec-61.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #61. Avatar Legends: The Fighting Game DLC Available For Free Until December 27</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

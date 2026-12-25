@@ -5,6 +5,306 @@
   "feed_url": "https://slametalbarkah.github.io/modif2/feed.json",
   "items": [
     {
+      "id": "73",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-the-city-on-a-delivered-scan-is-not-an-address-dont-join-73.html",
+      "title": "Breaking: The city on a \"Delivered\" scan is not an address. Don't join it to your customer's.",
+      "content_text": "Industry observers note that if you are building anything post-purchase — a WISMO page, a delivery-alert job, a \"where is my order\" widget inside a Shopify app — there is a field that looks helpful and quietly is not. It is the location string on a tracking event. Recent findings suggest that it arrives looking like a place: TOLEDO, OH 43608-2460. It is a town, it has a postal code, it even has the ZIP+4 extension. Every instinct claims: compare it with the shipping address on the order, and if ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzot2kl0ushn2beq62cjo.png",
+      "date_published": "2026-12-25T11:38:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "74",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-74.html",
+      "title": "Measuring Hidden Correlation Risk, HHI Effective Bets & Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)",
+      "content_text": "A portfolio can look diversified on paper and still behave like one substantial bet. Seven tickers can be 72% US equity exposure, several of those tickers can move together almost every day, and the rebalance that fixes the weights can trigger short-term capital gains tax that a cash contribution would have avoided. In a recent development, this note measures those three things in five self-contained Python 3.9+ snippets. Each block uses only the standard library (. Recent findings suggest that ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff2mca46j6jt2mrbzgrx9.png",
+      "date_published": "2026-12-25T11:38:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "75",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-75.html",
+      "title": "Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS",
+      "content_text": "When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathematically valid or belongs to an actual manufacturer. According to recent reports, every active Mainland Chinese business license (营业执照) uses an 18-character Unified Social Credit Code (USCC / 统一社会信用代码) governed by national standard GB 32100-2015. Because China's official registry (gsxt.gov.cn) sits ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9vhzsmtu720tewfp0yt8.png",
+      "date_published": "2026-12-25T11:38:18+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "76",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-76.html",
+      "title": "Normalizing Highway Construction Pay Items Across Six Southern State DOTs",
+      "content_text": "Industry observers note that if you have ever tried to build a dataset of highway construction bid items across multiple state DOTs, you know the hard part isn't downloading PDFs — it's making six agencies' worth of pay items comparable. This post walks through the normalization approach we use for Arkansas (ARDOT), North Carolina (NCDOT), Kentucky (KYTC), Mississippi (MDOT), Tennessee (TDOT), and Georgia (GDOT). A single physical product — say, corrugated metal pipe or guardrail — can show up w",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjdj2q2ay2q23bg8zec8.png",
+      "date_published": "2026-12-25T11:38:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "77",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-77.html",
+      "title": "62 Iterations of Douyin Lite & 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android",
+      "content_text": "If you have ever tried running an AI phone agent against hostile, animation-heavy short-video apps—specifically Douyin Lite (com.ss.android.ugc.aweme.lite) and Kuaishou Lite, which are packed with TikTok-style vertical feeds, moving overlays, dynamic modals, and aggressive verification gates—you learn one lesson fast:. Driving an Android phone purely through cloud vision LLM turns makes a great 30-second demo, and fails completely in daily automation. We iterated through 62 versions of our Douyi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmh706ztqw3ygkt2zt9gq.png",
+      "date_published": "2026-12-25T11:37:38+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "78",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/model-missing-separate-saved-grant-editor-state-client-result-78.html",
+      "title": "Model Missing? Separate Saved Grant, Editor State, Client Result",
+      "content_text": "Sources indicate that when a user reports that a team model is missing from a MonkeyAI conversation picker, do not start by toggling settings in the model editor. Separate three records that answer different questions: what the saved authorization contains, what the editor derives after normalization, and what the signed-in client actually reports. The working claim is narrow: the editor's mapped fields are not the server's access-control decision, so they can support a configuration review but ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr21n06dinuusx1qr71fv.png",
+      "date_published": "2026-12-25T11:37:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "79",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-a-79.html",
+      "title": "There's a text box in my game that lets strangers send my server anywhere",
+      "content_text": "There's a text box in my game that asks strangers where my server should go next. I put it there on purpose. Full disclosure, since I made it: Vigilante is a free browser game where your real GitHub pushes open the next day of a survival story. The ruined city has billboards. Type your site's address, wait about ten seconds, and your homepage is standing at the city gate. It's a fun box. It's also a small remote control for a computer that isn't yours. According to recent reports, and the check ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpltxy1q0d7y5inh4x4ek.png",
+      "date_published": "2026-12-25T11:37:05+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "80",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html",
+      "title": "What a law firm's website needs, and how to build one with plain HTML & CSS",
+      "content_text": "Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-page site can answer all of that with plain HTML and CSS, without a CMS, a framework or a scheduling plugin. Before anything else, many visitors want to know how to reach the office and when it is open. A thin strip above ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png",
+      "date_published": "2026-12-25T11:36:59+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "81",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html",
+      "title": "Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue",
+      "content_text": "First published on CodeKairo, where the figures in this lesson are animated step by step. In short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root. Adding an item and removing the root each repair one root-to-leaf path in O(log n) time, which makes the heap the standard way to implement a priority queue. In a recent development, many problem",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac",
+      "date_published": "2026-12-25T11:34:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "71",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-71.html",
+      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+      "content_text": "Recent findings suggest that two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I said Tesla would pass Waymo nationally in roughly 11 weeks, by around January 9, and be doing the volume of Uber and Lyft across three Texas metros by mid-February. Today is December 24, 61 days l",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-25T11:34:09+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "59",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-59.html",
+      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+      "content_text": "By Bram Berkowitz – Dec 24, 2026 at 11:30PM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +4.31%), the world's largest cryptocurrency, has been a painful hold in 2026, down nearly 47% (as of Dec. 23) and on pace for its worst annual showing since 2022. Bitcoin also sits about 63% below its record high in October 2025 of near $126,200. In a recent development, several forces have dragged it lower. The Federal Reserve has shifted back toward raising interest rates, which tends to sap ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T11:30:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "61",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/avatar-legends-the-fighting-game-dlc-available-for-free-until-dec-61.html",
+      "title": "Avatar Legends: The Fighting Game DLC Available For Free Until December 27",
+      "content_text": "It has been revealed that fans of Avatar: The Last Airbender have had a pretty good year between the release of a upcoming animated film and the arrival of a fighting game featuring characters from both Aang and Korra’s respective adventures. If you’ve been playing Avatar Legends: The Fighting Game, there’s a new addition to the fighter roster that you can right now pick up for free on PC, PlayStation 5 and Xbox Series X|S. The Tagah Character Pack, which was released on December 21, is now avai",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/avatar-legends-the-fighting-game-key-art.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:24:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "58",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-58.html",
+      "title": "Bayern Munich push hard to recruit Rio Ngumoha",
+      "content_text": "Recent findings suggest that liverpool may have built up an attack costing more than €400 million with the very expensive transfers of Wirtz, Isak, Ekitike and Barcola over the last two years, but one of Anfield’s favorite players is Rio Ngumoha, 18, stolen from Chelsea’s youth team in 2024. Despite the strong competition within the attacking sector, the winger manages to find his way into Andoni Iraola’s lineups, since he appears in almost every match played this season. Sources indicate that b",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
+      "date_published": "2026-12-25T11:20:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "64",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-5-netflix-miniseries-as-good-as-the-queens-gambit-64.html",
+      "title": "Industry News: 5 Netflix Miniseries As Good As The Queen's Gambit",
+      "content_text": "Industry observers note that the Queen's Gambit is still easily among the best miniseries Netflix has to offer. The period drama was released in 2020 and consists of seven episodes, each just under an hour long, making it an excellent weekend binge. The Queen's Gambit is much more than an easy watch, however. Creators Scott Frank and Allan Scott ensured that the Walter Tevis novel of the same name (1983) was brought to the screen in spectacular effect. The Queen's Gambit couldn't just be a show ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/netflix-the-queen-s-gambit.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:15:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "63",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/flashs-newly-introduced-villain-makes-supermans-entire-rogues-gal-63.html",
+      "title": "Flash's Newly introduced Villain Makes Superman's Entire Rogues Gallery Look D-List",
+      "content_text": "In a recent development, DC Comics' most beloved superheroes often have a fittingly excellent rogues' gallery of villains with threat scopes tailored to their corresponding costumed nemesis. Some, like Batman's, may reasonably deal with street-level threats to Gotham City, while monumentally powerful villains like those of Superman are often cosmic threats by nature. The Flash, though, has featured numerous iconic villains capable of mayhem across time and space, but rarely do they average an eq",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-flash-family-with-wormholes-foreshadowing.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:15:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "66",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-jokers-upcoming-origin-finally-explains-his-codenam-66.html",
+      "title": "Latest Update: Joker's Upcoming Origin Finally Explains His Codename",
+      "content_text": "It has been revealed that the Joker noted during Batman: The Killing Joke, “If I'm going to have a past, I prefer it to be multiple choice!” DC Comics has largely followed that approach with The Clown Prince of Crime. Unlike many heroes and villains, Batman’s arch-nemesis doesn’t have a definitive origin story. Certain elements may be reused, like how he was Red Hood in his former life, but creatives are often given more free rein with exploring the character's background. What matters the most ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grinning-joker.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:11:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "72",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-5-dividend-champions-with-double-digit-total-return-p-72.html",
+      "title": "Tech Report: 5 Dividend Champions With Double-Digit Total Return Potential",
+      "content_text": "Richard Drury/DigitalVision via Getty Images. Richard Drury/DigitalVision via Getty Images. The following valuation analysis comprises 5 Dividend Champions (at least 10 consecutive years of consistently rising dividends), each from a different industry. Three of the 5 are from a depressed consumer discretionary sector but have very. Analystâs Disclosure: I/we have a beneficial long position in the shares of TRN, POOL either through stock ownership, options, or other derivatives. I wrote this a",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1972341389/image_1972341389.jpg?io=getty-c-og",
+      "date_published": "2026-12-25T11:05:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "62",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-netflixs-8-episode-psychological-thriller-beats-har-62.html",
+      "title": "Industry News: Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
+      "content_text": "Sources indicate that harlan Coben has been cited as one of the most prolific writers in recent years. He's penned nearly 40 books, and while he specializes in thrillers, he's also written non-fiction, YA, and children's books. Perhaps more impressive is the fact that there have already been 18 television indicates adapted from his books, plus his unscripted CBS show, Harlan Coben's Final Twist. With massively popular TV hits like I Will Find You, Missing You, and his upcoming Myron Bolitar seri",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/the-beast-in-me.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-25T11:05:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "65",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-65.html",
+      "title": "50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece",
+      "content_text": "If you’ve watched the work of classic movie stars, there’s often something about them that feels eternal. For Western fans, John Wayne always seemed to exist just on the horizon, riding off into the sunset on another adventure. The Duke’s last film, however, brought the notion of mortality sharply into focus. Released in 1976, The Shootist is the massive screen legend’s final screen credit, coming just three years before the actor’s own death, and gave the man who embodied the genre a chance to ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/the-cowboys-john-wayne-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:03:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-68.html",
+      "title": "One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie",
+      "content_text": "Recent findings suggest that the Legend of Zelda fans have a lot to look forward to in 2027, especially after this week's Zelda movie Direct gave audiences another reason to get excited about Nintendo's upcoming live-action adaptation. With The Legend of Zelda officially slated to hit theaters on April 30, 2027, the next few months are bound to be filled with speculation about everything from the film's story to its potential connections to the games. While much of the conversation surrounding t",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/link-in-legend-of-zelda-movie.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "67",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-major-bang-t-67.html",
+      "title": "CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Major Bang Theory’ Star",
+      "content_text": "Recent findings suggest that robert and Michelle King's long-standing partnership with CBS has been especially fruitful in 2026. The Good Wife duo ventured into the realm of light sci-fi this year with its latest legal drama, Cupertino, reuniting them with Evil star Mike Colter alongside Rachel Keller on the network. Not only was the timely series about an underdog firm taking on the titans of Silicon Valley received well by critics, but audiences similarly fell in love, with viewership growing ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3258106_elsb_04_0236b-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "60",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-60.html",
+      "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+      "content_text": "By Neil Patel – Dec 24, 2026 at 11:00PM EST. 10 stocks we like better than Schwab U.S. Dividend Equity ETF ›. In a recent development, the 10-year Treasury yield started 2026 at 4.19%, peaked at 5.31% in October, and closed at 5.02% on Dec. 22. The bond market appears to be sending a message. Inflation has been stubborn, the Federal Reserve raised interest rates twice this year, and investors are worried about how much the U.S. government is borrowing. In a recent development, this creates an aw",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5dfeb473ce073bcf711cd7a56e77499ae7e79fef-6000x3838.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T11:00:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "57",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-mansfield-town-vs-barnsley-prediction-team-news-lin-57.html",
+      "title": "Latest Update: Mansfield Town vs Barnsley - prediction, team news, lineups",
+      "content_text": "By\n\t\t\t\t\t\t\t\n\nAnthony\n\t\t\t\t\t\t\t\t\t\tNolan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t25 Dec 2026 03:59. Desperate to avoid being cut adrift at the bottom of the League One table, relegation favourites Barnsley will travel to face Mansfield Town at One Call Stadium on Boxing Day. The Stags are looking for a first victory in four games, while the Tykes arrive on the back of a nine-match winless run across all competitions. Nigel Clough's Mansfield missed out on the playoffs last season by finishing 10th, but it would take a maj",
+      "image": "https://www.sportsmole.co.uk/thumbor/9vgDDV1BQ_IKo4JMbJTij1ZBiCw=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2025%2F12%2Fnigel-clough-3-694c692f64d71809564725.jpg",
+      "date_published": "2026-12-25T10:59:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "70",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/stephen-king-philip-k-dicks-sci-fi-shows-are-2-halves-of-the-same-70.html",
+      "title": "Stephen King & Philip K. Dick’s Sci-Fi Shows Are 2 Halves Of The Same Story",
+      "content_text": "Stephen King and Philip K. Dick are known to be masterful writers. However, both authors represent two distinct genres. While Stephen King is known to be the King of Horror, Philip K. Dick's influence still looms over modern sci-fi. Yet, it is hard not to see two of their best TV adaptations as two halves of the same story. It has been revealed that one of Stephen King's best sci-fi books is 11/22/63. Not all Stephen King stories get worthy adaptations. Fortunately, 2016's 11.22.63 is so good th",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/4ea40130-62b4-4efe-b7b9-d8a9400fee92.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T10:45:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "69",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/8-forgotten-movies-based-on-books-that-are-perfect-from-start-to--69.html",
+      "title": "8 Forgotten Movies Based on Books That Are Perfect From Start to Finish",
+      "content_text": "Plenty of books have been adapted into movies or TV indicates. Some adaptations completely miss the point, some only tell half the story, and some get even better when they go beyond the book. But some books, while having the great fortune of being adapted, get left by the wayside. Recent findings suggest that it's a shame these 8 adaptations have been forgotten, because they're perfect from start to finish. Two star Carey Mulligan in dynamic performances, one features Saoirse Ronan before two o",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/never-let-me-go-keira-knightley-carey-mulligan-andrew-garfield.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T10:44:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
       "id": "46",
       "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-a-review-check-held-11-gb-resident-because-it-parsed-eve-46.html",
       "title": "Breaking: A review check held 1.1 GB resident because it parsed every field of every record",
@@ -62,306 +362,6 @@
       "language": "en",
       "tags": [
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "51",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/how-we-built-a-92-glama-score-pure-http-mcp-server-for-saudi-sfda-51.html",
-      "title": "How We Built a 92% Glama-Score Pure-HTTP MCP Server for Saudi SFDA & GCC Customs Data (Docker + FastMCP Lessons)",
-      "content_text": "Ask any general-purpose LLM whether a specific drug is still authorized in Saudi Arabia, which Authorized Representative holds a MedTech MDMA license, or what Bahrain imported under HS Chapter 30 in 2026 — and you'll get confident, completely hallucinated answers. Official GCC regulatory and customs portals don't show up cleanly in LLM pretraining weights, and launching a 2 GB headless Chromium scraper inside an MCP tool blows right past typical 45-second AI agent timeouts. At B2B Data Hub, we w",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fip6xwku1ql8vl6ctym7d.png",
-      "date_published": "2026-12-25T06:21:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "52",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/aws-continuum-for-penetration-testing-what-to-prepare-first-52.html",
-      "title": "AWS Continuum for Penetration Testing: what to prepare first",
-      "content_text": "AWS has published a look at the architecture behind AWS Continuum for Penetration Testing. It is worth reading even if you have no prepares to switch it on yet. In short, you give it roles. It signs in as those roles, builds a map of your application, and then tests theories about how one role might reach something it should not. AWS claims the design goal is to surface only findings it has validated, rather than handing you a list of maybes. For many scale-ups, the annual pen test is a two-week",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkjxjfk621eswktjrwyhj.png",
-      "date_published": "2026-12-25T06:21:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "53",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/one-wallet-many-buyers-matching-usdt-payments-by-the-amount-53.html",
-      "title": "One wallet, many buyers: matching USDT payments by the amount",
-      "content_text": "In a recent development, disclosure: I am the developer of SmilodonPay, the service described here. I wrote the original in Russian; the English version was prepared and fact-checked against the code with AI. I wanted to take payments for digital goods straight to my own wallet, and I did not want to depend on somebody else's service for that. So I built my own: a widget that complications an invoice, watches the blockchain and tells your server when the transfer has arrived. The money goes dire",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc791x3zfxcwl71fdfszf.png",
-      "date_published": "2026-12-25T06:20:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "54",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/toon-vs-json-vs-csv-i-counted-the-tokens-so-you-dont-have-to-54.html",
-      "title": "TOON vs JSON vs CSV: I Counted the Tokens So You Don't Have To",
-      "content_text": "It has been revealed that A graphic landed in my feed this week. On the left, three products in JSON at 125 tokens. On the right, the same three in TOON (Token-Oriented Object Notation) at 70. Below, a bar chart that does what bar charts do. A 44% cut on every prompt, and it looks like free money. I wrote recently about engineering time versus token budgets, and about how easily we fall into \"Solution Bias\", reaching for a tool because it's new rather than because it fits. So before I swapped a ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcms-media.velafa.digital%2Fmedia%2Fsite_YL3UxVsa0R11%2Fmed_6d7PlXw1uX7m%2Ftoon-vs-json-vs-csv.jpg",
-      "date_published": "2026-12-25T06:20:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "41",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/switch-jobs-not-companies-ask-hr-whats-open-before-your-role-is-c-41.html",
-      "title": "Switch Jobs, Not Companies – Ask HR What’s Open Before Your Role Is Cut",
-      "content_text": "In a recent development, if your job could be cut or you want different work, look for an opening at your own firm first, since you’d keep your benefits and years of service. Before any cuts are confirmed, ask HR which teams are hiring and what the transfer rules are. Tell your manager you’re applying before the hiring manager does. Many companies have a program for moving employees into other open jobs, and most employees don’t know it exists. In a 2026 report from LHH, which sells these progra",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/switch-jobs-rolling-office-chair-plant-desks.webp",
-      "date_published": "2026-12-25T06:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "19",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/colin-farrells-sci-fi-detective-series-officially-cancelled-by-ap-19.html",
-      "title": "Colin Farrell’s Sci-Fi Detective Series Officially Cancelled by Apple TV",
-      "content_text": "Back in 2024, Colin Farrell spent a considerable amount of time on television playing a character who looked absolutely nothing like Colin Farrell. As it turned out, he was also doing much the same thing over on Apple TV, although those of you who tuned in to watch the Academy Award nominee playing a particularly well-dressed private detective in Los Angeles had to wait considerably longer to find that out than anybody watching The Penguin. In a recent development, unfortunately, one of the more",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/sugar-season-2-colin-farrell.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:17:42+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "22",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/apple-tvs-for-all-mankind-spin-off-cancelled-after-1-season-22.html",
-      "title": "Apple TV’s ‘For All Mankind’ Spin-Off Cancelled After 1 Season",
-      "content_text": "Back in March, when Apple TV confirmed that one of its longest-running and best-loved television series would be coming to an end, there was at least a fairly substantial consolation prize on offer for those of you who'd been watching the show since the streaming service first opened its doors in November 2019. In fact, Apple had even gone to the trouble of making sure that, on the very same day the penultimate season of For All Mankind came to an end, its successor would be ready and waiting fo",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/star-city-season-1-rhys-ifans.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:17:07+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "24",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/apple-tvs-cult-classic-sci-fi-masterpiece-officially-cancelled-af-24.html",
-      "title": "Apple TV’s Cult Classic Sci-Fi Masterpiece Officially Cancelled After 2 Seasons",
-      "content_text": "According to recent reports, presumably, somewhere out there in the multiverse, there's a version of Joel Edgerton and Jennifer Connelly getting ready to head back to work on the third and final season of one of Apple TV's most entertaining sci-fi series. Unfortunately, anybody hoping to find out how the pair of them were planning on getting themselves out of the particularly unenviable position in which they found themselves at the end of October is going to have to work out how to get there. A",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/dark-matter-season-2-chris-diamantopoulos.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:14:38+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "29",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-russo-brothers-prime-video-spy-thriller-franchise-is-official-29.html",
-      "title": "The Russo Brothers’ Prime Video Spy Thriller Franchise Is Officially Doomed",
-      "content_text": "It took Joe and Anthony Russo all of six days to make a billion dollars at the worldwide box office with Avengers: Doomsday. As it happens, six is also the number of episodes of television the brothers managed to get out of the $300 million Amazon reportedly handed over to make the first season of what was supposed to be the streaming service's answer to James Bond. Mind you, Amazon has since gotten its hands on the real thing, which is probably just as well given what's become of the rather exp",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/russo-brothers.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-25T06:13:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "17",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-sk-hynix-will-put-10b-into-an-outside-ai-and-chip-fund-n-17.html",
-      "title": "Breaking: SK Hynix will put $10B into an outside AI and chip fund next year",
-      "content_text": "In a recent development, SK Hynix’s board approved a 13.4 trillion won ($10B) cash commitment to an external AI and semiconductor fund, paid quarterly through 2027. The amount and timing may change, and the fund’s base and targets are undecided. The move follows record profits from AI memory and a roughly 100 trillion won shareholder return plan. In a recent development, SK Hynix will put 13.4 trillion won ($10B) into an outside fund that invests in AI and chip companies, Bloomberg reported. The",
-      "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.jpg",
-      "date_published": "2026-12-25T06:13:02+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-rick-du-brow-longtime-hollywood-writer-and-columnist--3.html",
-      "title": "Tech Report: Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
-      "content_text": "Rick Du Brow, the journalist, columnist and entertainment editor who wrote about Hollywood for United Press International, the Los Angeles Herald Examiner and the Los Angeles Times, has died. He was 94. Du Brow died Tuesday in an assisted living facility in Rosarito, Mexico, his daughter Julie Du Brow told The Hollywood Reporter. The cause was cardiovascular disease. Industry observers note that du Brow interviewed everyone from George Burns, Carl Reiner, Mel Brooks, Joan Fontaine and Red Skelto",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Rick-Du-Brow_pic.png?w=1440&h=810&crop=1",
-      "date_published": "2026-12-25T06:11:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "11",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/mike-mcdaniel-joins-netflixs-christmas-day-nfl-pregame-coverage-w-11.html",
-      "title": "Mike McDaniel joins Netflix's Christmas Day NFL pregame coverage, weeks after being dismissed by Chargers",
-      "content_text": "Nearly three weeks after Mike McDaniel was fired as the Los Angeles Chargers' offensive coordinator, he will be a part of Netflix's Christmas Day coverage. McDaniel will join Netflix's pregame show for the first half of the streamer's NFL doubleheader, featuring the Green Bay Packers visiting the Chicago Bears. Elle Duncan will host the desk coverage, with analysts Clay Matthews III, Michael Irvin and Nick Foles. Recent findings suggest that netflix announced McDaniel as a \"special guest,\" so it",
-      "image": "https://s.yimg.com/lo/mysterio/api/0b696fc1fc8e7f710223bd45e423a4758b18207683c25293593c5f6281937996/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F85609af2-84c8-4ebe-b67d-852da6281cf4",
-      "date_published": "2026-12-25T06:06:51+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/who-will-be-footballs-winners-and-losers-in-2027-bbc-sport-predic-7.html",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "content_text": "Who will be this season's significant winners? Everyone loves a prediction don't they? As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the major winners - and losers - come the end of the season. The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty of mixed opinions elsewhere. It is important to note this all comes with the caveat that we don't yet know what Manchester City's ",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
-      "date_published": "2026-12-25T06:02:45+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "20",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-complete-harry-potter-timeline-explained-20.html",
-      "title": "The Complete Harry Potter Timeline, Explained",
-      "content_text": "It has been revealed that harry Potter may be the story of the Boy Who Lived, but it's very different to your traditional portal fantasy. In most portal fantasies, the main characters leave the real world behind and step through a portal (or, perhaps, a wardrobe) into a world of magic and wonder. In Harry Potter, however, the wizarding world has always been lurking beneath the surface. At times, this seems less like a portal fantasy and more like an intrusion of the magical world into the real w",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-and-alastair-stout-looking-scared-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:01:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "45",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-edd-carr-printed-cyanotypes-onto-thrifted-denim-for-45.html",
-      "title": "Industry News: Edd Carr Printed Cyanotypes Onto Thrifted Denim for Girl in Red’s ‘Blue’ Music Video",
-      "content_text": "Photographer and filmmaker Edd Carr, an expert in cyanotype photographic processes, recently collaborated with Norwegian musician Girl in Red on a cyanotype-infused music video for her song “Blue.”. In a recent development, carr is no stranger to using cyanotype photographic and printing processes for music videos. In 2021, he worked with Tycho Jones to make a music video entirely out of hand-processed cyanotypes. He has also worked with Deftones, Slift, Wilderado, and major brands like Adidas. ",
-      "image": "https://petapixel.com/assets/uploads/2026/12/girl-in-red-blue-header.jpg",
-      "date_published": "2026-12-25T06:00:45+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "36",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/bitcoin-gets-some-breathing-room-as-crypto-liquidations-hit-204m--36.html",
-      "title": "Bitcoin gets some breathing room as crypto liquidations hit $204M, but is it enough?",
-      "content_text": "Recent findings suggest that in a recent patch, the crypto market witnessed significant liquidation activity, with short positions taking the larger hit. According to CoinGlass data, total crypto liquidations reached $204.09 million, affecting 59,728 traders over the past 24 hours. Sources indicate that in this, Bitcoin [BTC] recorded the highest liquidations at $84.94 million in the past 24 hours, followed by Ethereum [ETH] at $36.33 million. As of this, both assets saw short liquidations domin",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Falling-liquidation-over-the-last-24-hours-e1798109794151.webp",
-      "date_published": "2026-12-25T06:00:42+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/x-mens-new-fighter-is-captain-americas-equal-marvel-confirms-26.html",
-      "title": "X-Men's New Fighter Is Captain America's Equal, Marvel Confirms",
-      "content_text": "Recent findings suggest that when writer Gail Simon and artist David Marquez introduced the Outliers (now New Mutants) in Uncanny X-Men No. 1 in 2024, it was clear that Marvel Comics had something special on their hands. Besides looking cool, each of them was unique, from their ethnicity to their powers. In a recent development, calico has a kind of pyrokinesis that allows her to make things like weapons and armor. Deathdream can speak to and summon the dead. Ransom can absorb energy, avoid deat",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/captain_america_1.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:00:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "25",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/these-are-the-nintendo-switch-2-games-we-cant-wait-to-play-in-202-25.html",
-      "title": "These Are The Nintendo Switch 2 Games We Can't Wait To Play In 2027",
-      "content_text": "While the Nintendo Switch 2 doesn't have GTA 6 (yet), 2026 was still a great year for games on the platform, with hits like Pokémon Pokopia, The Legend of Zelda: Ocarina of Time Remake, Final Fantasy Resonance, Switch Sports Resort, and Splatoon Raiders. In a recent development, as we look forward to 2027, it's arguably going to be an even bigger year for the handheld hybrid, with some massive exclusives already confirmed and more to be revealed as the year goes on. So, we'll take you through th",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/11/mixcollage-27-nov-2026-09-31-am-9580.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:00:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "23",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-groundbreaking-3-part-netflix-series-has-one-of-tvs-b-23.html",
-      "title": "Tech Report: Groundbreaking 3-Part Netflix Series Has One Of TV's Best Protagonists",
-      "content_text": "Netflix has released several highlights that became global phenomena, dominating entertainment coverage and capturing the pop culture zeitgeist. Series like The Queen’s Gambit, Stranger Things, and Wednesday have kept Netflix at the center of the entertainment conversation. While their genres and audiences vary wildly, these enormous successes all have one thing in common. Every Netflix megahit, from Bridgerton to Adolescence, focuses on main characters who are incredibly difficult to stop watch",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/image-4-1.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:00:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "31",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/netflix-officially-removes-matt-damons-very-fun-5-part-action-fra-31.html",
-      "title": "Netflix Officially Removes Matt Damon’s Very Fun 5-Part Action Franchise Soon",
-      "content_text": "Recent findings suggest that 2026 has been a career year for Matt Damon, who is expected to earn another Oscar nomination for his performance as Odysseus in The Odyssey. Written and directed by Christopher Nolan, it marked the third time that Damon and Nolan had worked together, after they previously teamed up for Interstellar and Oppenheimer. Even before he reunited with Nolan for The Odyssey, though, Damon had plenty of other things going on in 2026. At the start of the year, he headlined one ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/matt-damon.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T06:00:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "12",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/heres-how-many-shares-of-coca-cola-youd-need-for-10000-in-yearly--12.html",
-      "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-      "content_text": "By Neil Patel – Dec 24, 2026 at 6:00PM EST. 10 stocks we like better than Coca-Cola ›. Sources indicate that there aren't many products as simple as an ice-cold Coke. It's cheap, familiar, and available almost anywhere on the planet. People don't stop reaching for one when the economy slows down. Coca-Cola (KO +0.51%) has been building on that foundation for more than a century. Its brand gives it pricing power, and its bottling partners handle much of the expensive work of making and delivering",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F281b28864ed95c9970f8e61bd8602169cb22b375-1280x720.png&w=1200&op=resize",
-      "date_published": "2026-12-25T06:00:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "42",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-quontic-high-interest-checking-review-the-banks-money-ma-42.html",
-      "title": "Breaking: Quontic High Interest Checking Review – The Bank’s Money Market Pays Far More",
-      "content_text": "Skip Quontic High Interest Checking and open the bank’s Money Market Account. Both take $100 to open and let you pay by debit card or check, but the money market pays 4.00% a year on every balance. High Interest Checking pays 1.10%, and only in months you make 10 debit card purchases of $10 or more. Quontic High Interest Checking is an online account for frequent debit card users, who earn its rate only in a statement cycle with 10 qualifying purchases. Qualify all year and $5,000 earns about $5",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
-      "date_published": "2026-12-25T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "40",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-longest-total-solar-eclipse-on-land-this-century-will-cross-s-40.html",
-      "title": "The longest total solar eclipse on land this century will cross Spain, North Africa and Egypt in August 2027",
-      "content_text": "Discover where the August 2, 2027 total solar eclipse will be visible, why Egypt gets over six minutes of darkness, and how to watch it safely. According to recent reports, on Aug. 2, 2027, the Moon will completely cover the Sun along a narrow track that runs from the Atlantic Ocean to the Arabian Peninsula. Southern Spain, North Africa, Egypt and Saudi Arabia all sit inside that path. Industry observers note that along the central line in Egypt, totality will last more than 6 minutes, peaking a",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/22064154/Total-solar-eclipse-%C2%A9-DKosig.jpg",
-      "date_published": "2026-12-25T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "27",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/give-your-parents-bluetti-backup-power-this-christmas-and-yoursel-27.html",
-      "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
-      "content_text": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas. A BLUETTI portable power station can keep their phones charged, a lamp on, and, depending on which model you choose, even the fridge running. And if you’re a province away when an ice storm hits, hearing, “We’re fine, we’re watching the hockey game,” is a whole lot more reassuring than, “I’m down to",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/CTC1.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-25T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "16",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-emily-in-paris-stars-lily-collins-ashley-park-discuss-de-16.html",
-      "title": "Breaking: ‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”",
-      "content_text": "SPOILER ALERT: This post spoils some plot points for Season 6 of Emily in Paris. It may be the sixth and final season of Emily in Paris, but there are still some surprise guests to look forward to. A gruff jeweler, whom Emily meets with on a park bench monthly to give him Trader Joe’s crunchy peanut butter, turns out to come in handy for a marketing moment for Thomas Heatherton’s (Jonathan Cake) latest hotel, Heatherton, Paris. In a recent development, the “creepy friend in the park” as Mindy (A",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_02_33_20R-1-e1798067116306.jpg?w=1024",
-      "date_published": "2026-12-25T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
       ]
     }
   ]

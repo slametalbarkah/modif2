@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue</title>
+    <meta name="description" content="First published on CodeKairo, where the figures in this lesson are animated step by step. In short: A heap is a complete binary tree, stored in an array, i">
+    <meta name="keywords" content="heap, data, structure, priority, queue">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue">
+    <meta property="og:description" content="First published on CodeKairo, where the figures in this lesson are animated step by step. In short: A heap is a complete binary tree, stored in an array, i">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-25T11:41:59+07:00">
+    <meta name="pubdate" content="2026-12-25T11:34:28+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac"], "datePublished": "2026-12-25T11:34:28+07:00", "dateModified": "2026-12-25T11:41:59+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue", "item": "https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue?", "acceptedAnswer": {"@type": "Answer", "text": "First published on CodeKairo, where the figures in this lesson are animated step by step."}}, {"@type": "Question", "name": "What are the key details about Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue?", "acceptedAnswer": {"@type": "Answer", "text": "In short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root. Adding an item and removing the root each repair one root-to-leaf path in O(log n) ti"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-25T11:34:28+07:00">
+    <meta property="article:modified_time" content="2026-12-25T11:41:59+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue">
+    <meta name="twitter:description" content="First published on CodeKairo, where the figures in this lesson are animated step by step. In short: A heap is a complete binary tree, stored in an array, i">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-25T11:34:28+07:00">25 Dec 2026, 11:34 (9 mins ago)</time> &bull; ⏱️ 8 min read (1581 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue%20https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue&url=https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>First published on CodeKairo, where the figures in this lesson are animated step by step.</li><li style='margin-bottom:6px;'>In short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root.</li><li style='margin-bottom:6px;'>In a recent development, many problems keep asking which item is the smallest right now?</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-81"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-81"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-81"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-81">First published on CodeKairo, where the figures in this lesson are animated step by step.</p>
+<p>In short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root. Adding an item and removing the root each repair one root-to-leaf path in O(log n) time, which makes the heap the standard way to implement a priority queue.</p>
+<p>In a recent development, many problems keep asking which item is the smallest right now? — the next task by deadline, the closest point so far, the two heaviest stones left — while fresh items keep arriving, so sorting once does not help. A heap answers in O(1) and absorbs each new item in O(log n) by keeping far less order than a sorted list: just enough to know the minimum. It is the structure inside every priority queue.</p>
+<p>Industry observers note that an unsorted array adds in O(1) but scans everything for the minimum; a sorted array has the minimum at one end but shifts every newly introduced item into place. Either way one operation is linear, and 10⁵ additions plus 10⁵ removals cost around 5 × 10⁹ steps. A heap makes both O(log n), about 17 steps each.</p>
+<p>In a recent development, A min-heap is a binary tree with two properties. The heap property: every parent is no larger than its children, so the root holds the minimum (a max-heap flips the rule). The shape property: the tree is complete, every level full except the last, which fills from the left. With no gaps, the tree fits exactly into an array:.</p>
+<p>Figure: A heap is an array read as a tree — heap = [2, 5, 3, 7, 9, 6, 8].</p>
+<p>▶ Watch this figure animated, step by step.</p>
+<p>Recent findings suggest that A complete tree of n nodes has height ⌊log₂ n⌋: a million items stand 19 levels below the root. The rule is weaker than a binary search tree's, which can find any value, and that missing order is what makes a heap cheap to maintain.</p>
+<p>Push puts the new value in the next free slot, keeping the tree complete, then swaps it upwards while its parent is larger: sift-up. Pop removes the root, moves the last value into its place and swaps it downwards while a child is smaller: sift-down. Each walks one root-to-leaf path, so both are O(log n); reading the minimum is data[0], O(1).</p>
+<p>▶ The step-by-step walkthrough for this topic is on CodeKairo.</p>
+<p>Why must sift-down pick the smaller child?</p>
+<p>Figure: Why sift-down swaps with the smaller child — heap after pop() moved the last value to the root: [7, 4, 3, 5, 9, 6, 8].</p>
+<p>The same hand-written MinHeap in all four languages, with the array exposed as data. The program pushes six values, prints the array, pops everything, then finds the k largest values (explained below).</p>
+<p>Recent findings suggest that the heap array 1 2 8 7 4 9 is not sorted, yet every pop returns the smallest value left. That contrast is the whole idea of a heap.</p>
+<p>Recent findings suggest that pushing n values one by one costs O(n log n). Heapify is faster: sift down every node that has children, from index n / 2 − 1 back to the root. Each node's subtrees are already heaps when it is sifted, so one sift-down fixes its subtree. It is linear because most nodes are near the bottom, where a sift-down is short:.</p>
+<p>Figure: Building a heap: heapify against one push at a time.</p>
+<p>Sources indicate that heapify sinks each node at most its height, and half the nodes are leaves that never move: 11 swaps at most for 15 nodes. Pushing one at a time lets the bottom row climb the whole tree: 34. For about a million nodes, 1,048,555 against 18,874,370 — O(n) against O(n log n).</p>
+<p>Industry observers note that python's heapq.heapify and C++'s std::make_heap build in linear time. Heap sort follows: heapify as a max-heap, swap the maximum to its final place at the end, sift the new root down within what is left, repeat.</p>
+<p>Figure: Heap sort: build a max-heap, then move the top to the end — a = [4, 10, 3, 5, 1, 8].</p>
+<p>It is O(n log n) in every case with O(1) extra memory, but it is not stable and is unkind to the cache, so library sorts prefer other methods (see sorting algorithms).</p>
+<p>Recent findings suggest that you will mostly use the library's heap. The traps are the default order and the method names:.</p>
+<p>C++'s pop() returns nothing, so read top() first.</p>
+<p id="sec-mid-81">Almost every heap problem is one of four shapes.</p>
+<p>To find the k largest values, keep a min-heap of at most k and pop whenever it grows to k + 1. Its root is the weakest of the current top k, exactly the one a better value should push out — which is why the k largest use a min-heap:.</p>
+<p>Figure: The k largest values with a min-heap of size k — nums = [3, 1, 9, 4, 7, 2, 8, 6], k = 3.</p>
+<p>Recent findings suggest that it costs O(n log k) time and O(k) memory, and works on a stream too large to store. The k smallest, or the k closest points, use a max-heap of size k.</p>
+<p>Put each list's first item in a min-heap, tagged with its list; pop the smallest, write it out, push the next item from its list. The heap holds at most k items, so N items cost O(N log k). Kth Smallest Element in a Sorted Matrix merges the rows.</p>
+<p>Split the numbers so far into a max-heap low for the smaller half and a min-heap high for the larger, with low the same size or one bigger; the median is then read from the tops in O(1).</p>
+<p>Figure: A running median with two heaps — stream = [5, 15, 1, 3, 8, 7, 9, 10].</p>
+<p>Why does it stay right? Whatever moves from low to high is the largest of low and the new value, so it is at least everything left behind, and the halves stay ordered. This program uses the library heaps, with negated values for Python's max-heap:.</p>
+<p>In a recent development, sort events by time; as time moves on, push what becomes available and pop the best of it — rooms by end time in Meeting Rooms II, ladders in Furthest Building You Can Reach. The same loop runs Dijkstra's algorithm and Prim's minimum spanning tree. A heap cannot delete an arbitrary item cheaply, so Sliding Window Maximum uses lazy deletion: discard a stale entry when it reaches the top.</p>
+<p>The heap problem list has every heap problem in the catalogue. The last lesson of this stage is the trie, a tree with up to 26 children per node that answers questions about prefixes.</p>
+<p>Is a priority queue the same as a heap?</p>
+<p>In a recent development, A priority queue is the job: add items, and always take out the most urgent one first. A binary heap is the usual way to do that job, which is why the libraries name their heap-backed classes priority queues — std::priority_queue in C++ and PriorityQueue in Java. A sorted list or a balanced search tree could do the same job, but with a slower insert or more memory.</p>
+<p>Is std::priority_queue a min-heap or a max-heap?</p>
+<p>According to recent reports, A max-heap: top() returns the largest element by default. For a min-heap, give it the greater comparator — priority_queue, greater&gt;. Java's PriorityQueue and Python's heapq are the other way round: both are min-heaps by default.</p>
+<p>How do I make a max-heap in Python?</p>
+<p>The heapq functions keep a min-heap, so push each value negated and negate it again when you pop it; for tuples, negate the priority field. Python 3.14 added max-heap functions such as heappush_max and heappop_max, but many judges run older versions, so negation is the portable habit.</p>
+<p>Why is building a heap O(n) and not O(n log n)?</p>
+<p>It has been revealed that bottom-up heapify sifts down every parent, from the last one back to the root. Half the nodes are leaves and do nothing, a quarter can sink at most one level, an eighth at most two, and that sum stays below n swaps in total. Pushing the items one at a time is O(n log n) in the worst case, because the many nodes near the bottom may each climb the whole height.</p>
+<p>When should I use a heap instead of sorting?</p>
+<p>Industry observers note that use a heap when items keep arriving, when the best item changes after each step, or when you need only the top k. Sorting answers once in O(n log n); a heap hands over the next smallest item at any moment in O(log n), and keeping the top k in a heap of size k costs O(n log k) time and O(k) memory, so it works on a stream too large to hold.</p>
+<p>Recent findings suggest that this is part of CodeKairo's free DSA roadmap. The 9 practice problems for it are at the end of the original lesson — solve them in any of 13 languages, free.</p>
+<p id="sec-end-81">Preparing for a organization? The company-wise coding questions for TCS, Infosys, Wipro, Amazon, Google and 50+ more are on GitHub.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="how-we-built-a-92-glama-score-pure-http-mcp-server-for-saudi-sfda-51.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How We Built a 92% Glama-Score Pure-HTTP MCP Server for Saudi SFDA &amp; GCC Customs Data (Docker + FastMCP Lessons)</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/codekairo/heap-data-structure-min-heap-max-heap-and-priority-queue-3k55" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #80. What a law firm&#x27;s website needs, and how to build one w</a></div>
+        <div><a href="two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-71.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #71. Two Months Later, Is Tesla’s Robotaxi Still Compounding &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="how-we-built-a-92-glama-score-pure-http-mcp-server-for-saudi-sfda-51.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #51. How We Built a 92% Glama-Score Pure-HTTP MCP Server for Saudi SFDA & GCC Customs Data (Docker + FastMCP Lessons)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-the-city-on-a-delivered-scan-is-not-an-address-dont-join-73.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73. Breaking: The city on a &quot;Delivered&quot; scan is not an address. Don&#x27;t join it to your customer&#x27;s.</a></li><li style="margin-bottom:5px;"><a href="measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-74.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #74. Measuring Hidden Correlation Risk, HHI Effective Bets &amp; Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)</a></li><li style="margin-bottom:5px;"><a href="validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-75.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75. Validating China&#x27;s 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS</a></li><li style="margin-bottom:5px;"><a href="normalizing-highway-construction-pay-items-across-six-southern-st-76.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #76. Normalizing Highway Construction Pay Items Across Six Southern State DOTs</a></li><li style="margin-bottom:5px;"><a href="62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-77.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #77. 62 Iterations of Douyin Lite &amp; 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android</a></li><li style="margin-bottom:5px;"><a href="model-missing-separate-saved-grant-editor-state-client-result-78.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78. Model Missing? Separate Saved Grant, Editor State, Client Result</a></li><li style="margin-bottom:5px;"><a href="theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-a-79.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #79. There&#x27;s a text box in my game that lets strangers send my server anywhere</a></li><li style="margin-bottom:5px;"><a href="what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #80. What a law firm&#x27;s website needs, and how to build one with plain HTML &amp; CSS</a></li><li style="margin-bottom:5px;"><a href="breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #81. Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue</a></li><li style="margin-bottom:5px;"><a href="two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-71.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #71. Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?</a></li><li style="margin-bottom:5px;"><a href="1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-59.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #59. 1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen</a></li><li style="margin-bottom:5px;"><a href="avatar-legends-the-fighting-game-dlc-available-for-free-until-dec-61.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #61. Avatar Legends: The Fighting Game DLC Available For Free Until December 27</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
