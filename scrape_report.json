@@ -1,8 +1,8 @@
 {
-  "lastBuild": "2026-12-25T11:43:34+07:00",
-  "totalNewArticles": 25,
-  "totalDuplicates": 30,
-  "totalDatabaseArticles": 81,
-  "databaseSizeMB": 0.63,
+  "lastBuild": "2026-12-25T20:07:01+07:00",
+  "totalNewArticles": 106,
+  "totalDuplicates": 32,
+  "totalDatabaseArticles": 187,
+  "databaseSizeMB": 1.59,
   "status": "Success"
 }

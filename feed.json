@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/modif2/feed.json",
   "items": [
     {
-      "id": "73",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-the-city-on-a-delivered-scan-is-not-an-address-dont-join-73.html",
-      "title": "Breaking: The city on a \"Delivered\" scan is not an address. Don't join it to your customer's.",
-      "content_text": "Industry observers note that if you are building anything post-purchase — a WISMO page, a delivery-alert job, a \"where is my order\" widget inside a Shopify app — there is a field that looks helpful and quietly is not. It is the location string on a tracking event. Recent findings suggest that it arrives looking like a place: TOLEDO, OH 43608-2460. It is a town, it has a postal code, it even has the ZIP+4 extension. Every instinct claims: compare it with the shipping address on the order, and if ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzot2kl0ushn2beq62cjo.png",
-      "date_published": "2026-12-25T11:38:42+07:00",
+      "id": "121",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-60-years-later-one-snoopy-christmas-comic-is-still-pe-121.html",
+      "title": "Tech Report: 60 Years Later, One Snoopy Christmas Comic Is Still Peanuts' Greatest Holiday Strip",
+      "content_text": "Sources indicate that peanuts and the holiday season have become nearly synonymous, with so much of our holiday joy incorporating Charles M. Schulz’s masterpiece. From Peanuts-themed floats and balloons during the Macy’s Thanksgiving Day Parade to beloved holiday specials like It’s the Great Pumpkin, Charlie Brown and A Charlie Brown Christmas, Peanuts has made itself an integral part of the festivities surrounding nearly every major holiday. And alongside Charlie Brown, Snoopy is at the forefro",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/snoopy-sitting-on-his-dog-house-in-the-snow.webp?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:04:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "74",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-74.html",
-      "title": "Measuring Hidden Correlation Risk, HHI Effective Bets & Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)",
-      "content_text": "A portfolio can look diversified on paper and still behave like one substantial bet. Seven tickers can be 72% US equity exposure, several of those tickers can move together almost every day, and the rebalance that fixes the weights can trigger short-term capital gains tax that a cash contribution would have avoided. In a recent development, this note measures those three things in five self-contained Python 3.9+ snippets. Each block uses only the standard library (. Recent findings suggest that ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff2mca46j6jt2mrbzgrx9.png",
-      "date_published": "2026-12-25T11:38:41+07:00",
+      "id": "126",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/hermione-grangers-origin-change-in-harry-potter-season-1-addresse-126.html",
+      "title": "Hermione Granger's Origin Change In Harry Potter Season 1 Addressed By HBO Director",
+      "content_text": "Harry Potter season 1 has already made big changes. Sources indicate that it has been 15 years since the conclusion of Warner Bros.' eight epic blockbusters adapting the story of the boy who lived. Now, HBO is retelling the story from the very beginning with Harry Potter season 1, adapting the novel Harry Potter and the Philosopher's Stone, in which Harry Potter discovers his true identity. However, now that the latest series has arrived, fans have begun dissecting some changes from the novel, w",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hermione-granger-is-waking-up-from-bed-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:03:28+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "75",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-75.html",
-      "title": "Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS",
-      "content_text": "When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathematically valid or belongs to an actual manufacturer. According to recent reports, every active Mainland Chinese business license (营业执照) uses an 18-character Unified Social Credit Code (USCC / 统一社会信用代码) governed by national standard GB 32100-2015. Because China's official registry (gsxt.gov.cn) sits ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9vhzsmtu720tewfp0yt8.png",
-      "date_published": "2026-12-25T11:38:18+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "76",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-76.html",
-      "title": "Normalizing Highway Construction Pay Items Across Six Southern State DOTs",
-      "content_text": "Industry observers note that if you have ever tried to build a dataset of highway construction bid items across multiple state DOTs, you know the hard part isn't downloading PDFs — it's making six agencies' worth of pay items comparable. This post walks through the normalization approach we use for Arkansas (ARDOT), North Carolina (NCDOT), Kentucky (KYTC), Mississippi (MDOT), Tennessee (TDOT), and Georgia (GDOT). A single physical product — say, corrugated metal pipe or guardrail — can show up w",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjdj2q2ay2q23bg8zec8.png",
-      "date_published": "2026-12-25T11:38:16+07:00",
+      "id": "95",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/transfer-news-live-arsenal-get-nusa-boost-vinicius-jr-loan-60m-ma-95.html",
+      "title": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest",
+      "content_text": "Industry observers note that arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all hard at work ahead of the January window opening. Arsenal have been handed a boost amid reports in Spain that summer target Vinicius Jr could be available on loan from Real Madrid, while RB Leipzig are said to have lowered their asking price for Antonio Nusa. Manchester United have turned to Ivan Toney after missing out on Ollie Watkins, with Donyell Malen, Roberto Fernandez, Jean-Philippe Mateta an",
+      "image": "https://static.standard.co.uk/2026/12/25/9/09/FotoJet.jpg?width=1200&auto=webp&quality=75",
+      "date_published": "2026-12-25T20:01:51+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "77",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-77.html",
-      "title": "62 Iterations of Douyin Lite & 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android",
-      "content_text": "If you have ever tried running an AI phone agent against hostile, animation-heavy short-video apps—specifically Douyin Lite (com.ss.android.ugc.aweme.lite) and Kuaishou Lite, which are packed with TikTok-style vertical feeds, moving overlays, dynamic modals, and aggressive verification gates—you learn one lesson fast:. Driving an Android phone purely through cloud vision LLM turns makes a great 30-second demo, and fails completely in daily automation. We iterated through 62 versions of our Douyi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmh706ztqw3ygkt2zt9gq.png",
-      "date_published": "2026-12-25T11:37:38+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "78",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/model-missing-separate-saved-grant-editor-state-client-result-78.html",
-      "title": "Model Missing? Separate Saved Grant, Editor State, Client Result",
-      "content_text": "Sources indicate that when a user reports that a team model is missing from a MonkeyAI conversation picker, do not start by toggling settings in the model editor. Separate three records that answer different questions: what the saved authorization contains, what the editor derives after normalization, and what the signed-in client actually reports. The working claim is narrow: the editor's mapped fields are not the server's access-control decision, so they can support a configuration review but ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr21n06dinuusx1qr71fv.png",
-      "date_published": "2026-12-25T11:37:09+07:00",
+      "id": "171",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/friday-five-with-sofia-xanthakou-rethinking-the-gossip-chair-171.html",
+      "title": "Friday Five With Sofia Xanthakou: Rethinking the Gossip Chair",
+      "content_text": "In a recent development, when Sofia Xanthakou was 12, her grandmother would show her newspaper articles about well-known architects and say, “Look at this architect. Perhaps one day you’ll be one of them.” Influenced by her independent, ambitious grandmother, who relocated to Athens from the U.S. as a widow, Xanthakou became curious about how architects design for the people who inhabit a space and how their choices shape what it feels like to be there. “Those early experiences opened up a world",
+      "image": "https://design-milk.com/images/2026/12/Xanthakou-Local-Local_Parrot-Chair_Photography-Lorenzo-Zandri_4-e1797606169741.jpg",
+      "date_published": "2026-12-25T20:00:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "79",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-a-79.html",
-      "title": "There's a text box in my game that lets strangers send my server anywhere",
-      "content_text": "There's a text box in my game that asks strangers where my server should go next. I put it there on purpose. Full disclosure, since I made it: Vigilante is a free browser game where your real GitHub pushes open the next day of a survival story. The ruined city has billboards. Type your site's address, wait about ten seconds, and your homepage is standing at the city gate. It's a fun box. It's also a small remote control for a computer that isn't yours. According to recent reports, and the check ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpltxy1q0d7y5inh4x4ek.png",
-      "date_published": "2026-12-25T11:37:05+07:00",
+      "id": "146",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-blade-runner-meets-cyberpunk-2077-in-new-noir-sci-fi-rpg-146.html",
+      "title": "Breaking: Blade Runner Meets Cyberpunk 2077 In New Noir Sci-Fi RPG",
+      "content_text": "In a recent development, combining the neon-soaked, futuristic setting of Cyberpunk 2077 and Blade Runner, with the crime fiction elements of L.A. Noire, one upcoming 2027 release is guaranteed to be a game of the year contender as you take on the role of a police inspector in a totalitarian state. Sources indicate that set to arrive in Q2 of 2027, Mandated Fate is an upcoming action-adventure RPG set in a dystopian alternate history where you will need to navigate a technocratic empire where lo",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/ss_208b01e0ee590b1c2181bc403ecca082c8c2f209-1920x1080.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "80",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-80.html",
-      "title": "What a law firm's website needs, and how to build one with plain HTML & CSS",
-      "content_text": "Recent findings suggest that people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-page site can answer all of that with plain HTML and CSS, without a CMS, a framework or a scheduling plugin. Before anything else, many visitors want to know how to reach the office and when it is open. A thin strip above ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png",
-      "date_published": "2026-12-25T11:36:59+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "81",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-heap-data-structure-min-heap-max-heap-and-priority-queue-81.html",
-      "title": "Breaking: Heap Data Structure: Min-Heap, Max-Heap and Priority Queue",
-      "content_text": "First published on CodeKairo, where the figures in this lesson are animated step by step. In short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root. Adding an item and removing the root each repair one root-to-leaf path in O(log n) time, which makes the heap the standard way to implement a priority queue. In a recent development, many problem",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac",
-      "date_published": "2026-12-25T11:34:28+07:00",
+      "id": "144",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/recasting-parks-and-recreation-for-2026-all-12-main-roles-144.html",
+      "title": "Recasting Parks And Recreation For 2026: All 12 Main Roles",
+      "content_text": "When Parks and Recreation premiered in 2009, audiences had no idea that the budding NBC sitcom would promptly become one of the best comedy TV shows of the 21st century. Starring Amy Poehler as Leslie Knope, the well-meaning but overzealous government employee trying in vain to get her constituents to care, Parks and Recreation was a classic workplace comedy in many ways. However, it was the beloved cast of characters and the heartwarming tone of the show that have allowed Parks and Rec to stand",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/ben-leslie-parks-and-rec.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "71",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-71.html",
-      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
-      "content_text": "Recent findings suggest that two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I said Tesla would pass Waymo nationally in roughly 11 weeks, by around January 9, and be doing the volume of Uber and Lyft across three Texas metros by mid-February. Today is December 24, 61 days l",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-25T11:34:09+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "59",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-59.html",
-      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
-      "content_text": "By Bram Berkowitz – Dec 24, 2026 at 11:30PM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +4.31%), the world's largest cryptocurrency, has been a painful hold in 2026, down nearly 47% (as of Dec. 23) and on pace for its worst annual showing since 2022. Bitcoin also sits about 63% below its record high in October 2025 of near $126,200. In a recent development, several forces have dragged it lower. The Federal Reserve has shifted back toward raising interest rates, which tends to sap ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg&w=1200&op=resize",
-      "date_published": "2026-12-25T11:30:01+07:00",
+      "id": "142",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-10-near-perfect-comedy-movies-from-the-2000s-that-n-142.html",
+      "title": "Latest Update: 10 Near-Perfect Comedy Movies From The 2000s That No One Remembers Today",
+      "content_text": "Sources indicate that the 2000s were littered with hilarious comedy movies, but some of the decade's greatest have been seemingly forgotten. The 2000s produced everything from raunchy studio blockbusters and offbeat romantic comedies to biting political satires and unconventional animated adventures. While films like Superbad, Anchorman: The Legend of Ron Burgundy, and Shaun of the Dead have remained fixtures of the decade's comedy conversation, plenty of equally inventive movies have gradually ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/matt-damon-on-the-phone-looking-worried-in-the-informant.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "61",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/avatar-legends-the-fighting-game-dlc-available-for-free-until-dec-61.html",
-      "title": "Avatar Legends: The Fighting Game DLC Available For Free Until December 27",
-      "content_text": "It has been revealed that fans of Avatar: The Last Airbender have had a pretty good year between the release of a upcoming animated film and the arrival of a fighting game featuring characters from both Aang and Korra’s respective adventures. If you’ve been playing Avatar Legends: The Fighting Game, there’s a new addition to the fighter roster that you can right now pick up for free on PC, PlayStation 5 and Xbox Series X|S. The Tagah Character Pack, which was released on December 21, is now avai",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/avatar-legends-the-fighting-game-key-art.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:24:18+07:00",
+      "id": "139",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/hbos-harry-potter-reboot-is-a-spellbinding-remake-of-the-wizardin-139.html",
+      "title": "HBO's Harry Potter Reboot Is A Spellbinding Remake Of The Wizarding World | Episodes 1 & 2 Review",
+      "content_text": "Spoilers ahead for Harry Potter episodes 1 & 2!HBO's Harry Potter faces an unenviable task: the first two episodes literally have to justify the entire show's existence. While that's generally true of every series—think of the first few episodes as a proof of concept, a sales pitch to viewers—that's particularly true here. The Harry Potter films have their flaws and weaknesses, but they're a stunning adaptation of the original novels. HBO's reboot naturally stands in the shadow of these classics",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/harry-potter-episodes-1-and-2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-58.html",
-      "title": "Bayern Munich push hard to recruit Rio Ngumoha",
-      "content_text": "Recent findings suggest that liverpool may have built up an attack costing more than €400 million with the very expensive transfers of Wirtz, Isak, Ekitike and Barcola over the last two years, but one of Anfield’s favorite players is Rio Ngumoha, 18, stolen from Chelsea’s youth team in 2024. Despite the strong competition within the attacking sector, the winger manages to find his way into Andoni Iraola’s lineups, since he appears in almost every match played this season. Sources indicate that b",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
-      "date_published": "2026-12-25T11:20:21+07:00",
+      "id": "136",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/netflix-officially-confirms-bridgerton-season-5-release-date-in-n-136.html",
+      "title": "Netflix Officially Confirms Bridgerton Season 5 Release Date In Newly introduced Teaser Trailer",
+      "content_text": "Bridgerton season 5 will debut its franchise-altering couple of the ton. In a recent development, bridgerton evolved from Julia Quinn's eight-book Regency romance series into a record-breaking Netflix franchise, which reimagines the characters and romances. Quinn's novels focus on the eight Bridgerton siblings and began with The Duke and I. Netflix's adaptation, created by Chris Van Dusen, was Shondaland's first scripted Netflix series, debuted in 2020, and continues to reign supreme. Netflix an",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/bridgerton-season-5-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "64",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-5-netflix-miniseries-as-good-as-the-queens-gambit-64.html",
-      "title": "Industry News: 5 Netflix Miniseries As Good As The Queen's Gambit",
-      "content_text": "Industry observers note that the Queen's Gambit is still easily among the best miniseries Netflix has to offer. The period drama was released in 2020 and consists of seven episodes, each just under an hour long, making it an excellent weekend binge. The Queen's Gambit is much more than an easy watch, however. Creators Scott Frank and Allan Scott ensured that the Walter Tevis novel of the same name (1983) was brought to the screen in spectacular effect. The Queen's Gambit couldn't just be a show ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/netflix-the-queen-s-gambit.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:15:17+07:00",
+      "id": "133",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/7-biggest-changes-hbos-harry-potter-makes-to-the-books-in-episode-133.html",
+      "title": "7 Biggest Changes HBO’s Harry Potter Makes to the Books in Episodes 1 and 2",
+      "content_text": "According to recent reports, HBO's Harry Potter TV show is a remarkably faithful adaptation of the original books, taking full advantage of the fact it has eight episodes to tell the story rather than just a couple of hours. And yet, for all that's the case, the first two episodes present a vision of something much more intriguing than a simple book adaptation; it's an expansion, because it doesn't just follow Harry's own perspective. When I visited the Harry Potter sets in October, I was struck",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/daniel-radcliffe-as-harry-potter-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "63",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/flashs-newly-introduced-villain-makes-supermans-entire-rogues-gal-63.html",
-      "title": "Flash's Newly introduced Villain Makes Superman's Entire Rogues Gallery Look D-List",
-      "content_text": "In a recent development, DC Comics' most beloved superheroes often have a fittingly excellent rogues' gallery of villains with threat scopes tailored to their corresponding costumed nemesis. Some, like Batman's, may reasonably deal with street-level threats to Gotham City, while monumentally powerful villains like those of Superman are often cosmic threats by nature. The Flash, though, has featured numerous iconic villains capable of mayhem across time and space, but rarely do they average an eq",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-flash-family-with-wormholes-foreshadowing.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:15:17+07:00",
+      "id": "131",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/75-years-later-foundations-best-line-still-lands-131.html",
+      "title": "75 Years Later, Foundation's Best Line Still Lands",
+      "content_text": "According to recent reports, isaac Asimov's Foundation laid the groundwork for one of the most influential science fiction book series of all time, and more than seven decades after its original publication in 1951, the novel remains a remarkable literary achievement. Asimov envisioned the future of humanity on an almost incomprehensible scale, exploring the rise and fall of civilizations, the preservation of knowledge, the concept of \"psychohistory,\" and so much more. Sources indicate that whil",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ec4615f7-e195-4610-8420-5d0164f66042.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-jokers-upcoming-origin-finally-explains-his-codenam-66.html",
-      "title": "Latest Update: Joker's Upcoming Origin Finally Explains His Codename",
-      "content_text": "It has been revealed that the Joker noted during Batman: The Killing Joke, “If I'm going to have a past, I prefer it to be multiple choice!” DC Comics has largely followed that approach with The Clown Prince of Crime. Unlike many heroes and villains, Batman’s arch-nemesis doesn’t have a definitive origin story. Certain elements may be reused, like how he was Red Hood in his former life, but creatives are often given more free rein with exploring the character's background. What matters the most ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grinning-joker.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:11:00+07:00",
+      "id": "157",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-0-flights-on-christmas-day-ryanair-grounds-every-rout-157.html",
+      "title": "Tech Report: 0 Flights On Christmas Day: Ryanair Grounds Every Route",
+      "content_text": "Merry Christmas to all our readers! Like every year, Europe's largest airline, Ryanair, is not operating any scheduled flights today. The ultra-low-cost carrier (ULCC) has long maintained this Christmas Day tradition, suspending its entire network for December 25 and resuming services on Boxing Day. Interestingly, it is not alone in observing the annual break. It has been revealed that irish flag carrier Aer Lingus and UK leisure airline Jet2 have also suspended their scheduled operations for th",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2592558467-3-_cropped.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "72",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-5-dividend-champions-with-double-digit-total-return-p-72.html",
-      "title": "Tech Report: 5 Dividend Champions With Double-Digit Total Return Potential",
-      "content_text": "Richard Drury/DigitalVision via Getty Images. Richard Drury/DigitalVision via Getty Images. The following valuation analysis comprises 5 Dividend Champions (at least 10 consecutive years of consistently rising dividends), each from a different industry. Three of the 5 are from a depressed consumer discretionary sector but have very. Analystâs Disclosure: I/we have a beneficial long position in the shares of TRN, POOL either through stock ownership, options, or other derivatives. I wrote this a",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1972341389/image_1972341389.jpg?io=getty-c-og",
-      "date_published": "2026-12-25T11:05:16+07:00",
+      "id": "123",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-forget-hbos-harry-potter-series-the-original-movies-most-123.html",
+      "title": "Breaking: Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
+      "content_text": "In a recent development, say what you will about the looming weight of HBO’s upcoming television reboot, but the beating heart of Harry Potter has always been rooted in love. Amid the magic, powerful wizards, flying broomsticks, and moving paintings lies a timeless story that love is the strongest and oldest kind of magic. As HBO’s new series prepares to reintroduce Hogwarts, it has a monumental task ahead of it: not only to capture the depth of the books but also to surpass the spectacle of the",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-and-the-sorcerer-s-stone.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "62",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-netflixs-8-episode-psychological-thriller-beats-har-62.html",
-      "title": "Industry News: Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
-      "content_text": "Sources indicate that harlan Coben has been cited as one of the most prolific writers in recent years. He's penned nearly 40 books, and while he specializes in thrillers, he's also written non-fiction, YA, and children's books. Perhaps more impressive is the fact that there have already been 18 television indicates adapted from his books, plus his unscripted CBS show, Harlan Coben's Final Twist. With massively popular TV hits like I Will Find You, Missing You, and his upcoming Myron Bolitar seri",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/the-beast-in-me.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-25T11:05:12+07:00",
+      "id": "87",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/he-played-with-robin-van-persie-rejected-newcastle-now-hes-doing--87.html",
+      "title": "He Played With Robin van Persie & Rejected Newcastle - Now He's Doing 7 Years in Prison",
+      "content_text": "While football can, in theory, bring wealth, success, and all sorts of things to keep a person happy, it doesn't always work out like that. Indeed, it's not uncommon to learn of discontented playerswho chose the wrong path and ended up in very serious trouble. Li Tie, for example, was a Premier League midfielder who played at Everton alongside Wayne Rooney but is now serving 20 years in jail. Richard Rufus was among Charlton Athletic's greatest defenders, but he too ended up behind bars for a lo",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-18-dec-2026-10-21-pm-8393-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "65",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-65.html",
-      "title": "50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece",
-      "content_text": "If you’ve watched the work of classic movie stars, there’s often something about them that feels eternal. For Western fans, John Wayne always seemed to exist just on the horizon, riding off into the sunset on another adventure. The Duke’s last film, however, brought the notion of mortality sharply into focus. Released in 1976, The Shootist is the massive screen legend’s final screen credit, coming just three years before the actor’s own death, and gave the man who embodied the genre a chance to ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/the-cowboys-john-wayne-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:03:12+07:00",
+      "id": "130",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/yellowjackets-stars-unpack-tai-and-vans-heartbreaking-episode-6-d-130.html",
+      "title": "‘Yellowjackets’ Stars Unpack Tai and Van’s Heartbreaking Episode 6 Decision",
+      "content_text": "Taylor Gates is an Indiana native who earned her BFA in Creative Writing from the University of Evansville. She fell in love with entertainment by watching shows about chaotic families like Full House, The Nanny, Gilmore Girls, and The Fosters. After college, she moved to Los Angeles to pursue a career as a writer, editor, and filmmaker. Today, she’s a sucker for dramedies — especially coming-of-age stories centering around complex female and LGBTQ+ characters. She has been with Collider since M",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/yellowjackets-season-4-interview-jasmin-savoy-brown-liv-hewson.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "68",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-68.html",
-      "title": "One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie",
-      "content_text": "Recent findings suggest that the Legend of Zelda fans have a lot to look forward to in 2027, especially after this week's Zelda movie Direct gave audiences another reason to get excited about Nintendo's upcoming live-action adaptation. With The Legend of Zelda officially slated to hit theaters on April 30, 2027, the next few months are bound to be filled with speculation about everything from the film's story to its potential connections to the games. While much of the conversation surrounding t",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/link-in-legend-of-zelda-movie.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:00:18+07:00",
+      "id": "122",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/bridgerton-season-5-officially-sets-2027-release-date-with-a-majo-122.html",
+      "title": "‘Bridgerton’ Season 5 Officially Sets 2027 Release Date With a Major Change Netflix Fans Have Been Begging For",
+      "content_text": "Industry observers note that back in January, we watched in absolute horror as Benedict Bridgerton (Luke Thompson), having finally gotten his hands on Sophie Baek (Yerin Ha) on the staircase at Bridgerton House, opened his mouth and asked her to be his mistress. Now, in fairness to Benedict, we'd imagine it probably took him all of about 30 seconds to realize what a spectacularly stupid thing he'd just done. Unfortunately for those of us watching at home, it was going to be another four weeks be",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/bridgerton-season-five-michaela-and-francesca-hugging.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "67",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-major-bang-t-67.html",
-      "title": "CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Major Bang Theory’ Star",
-      "content_text": "Recent findings suggest that robert and Michelle King's long-standing partnership with CBS has been especially fruitful in 2026. The Good Wife duo ventured into the realm of light sci-fi this year with its latest legal drama, Cupertino, reuniting them with Evil star Mike Colter alongside Rachel Keller on the network. Not only was the timely series about an underdog firm taking on the titans of Silicon Valley received well by critics, but audiences similarly fell in love, with viewership growing ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3258106_elsb_04_0236b-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:00:12+07:00",
+      "id": "101",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/full-list-of-7-wolves-players-set-to-leave-in-2027-101.html",
+      "title": "Full list of 7 Wolves players set to leave in 2027",
+      "content_text": "Benedict is an EFL-accredited writer and sub-editor for Football League World, covering all three divisions with a particular focus on Birmingham City and Hull City. He graduated from the University of Wolverhampton in September 2024 with a 2:1 in Multimedia Journalism, before completing an MA in Sports Journalism at Coventry University in 2025, achieving a Merit. He has been part of the FLW team since May 2023, publishing more than 3,500 articles, and has held EFL accreditation since the 2024/2",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/09/copy-of-1920x1080-5-3.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T20:00:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-60.html",
-      "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
-      "content_text": "By Neil Patel – Dec 24, 2026 at 11:00PM EST. 10 stocks we like better than Schwab U.S. Dividend Equity ETF ›. In a recent development, the 10-year Treasury yield started 2026 at 4.19%, peaked at 5.31% in October, and closed at 5.02% on Dec. 22. The bond market appears to be sending a message. Inflation has been stubborn, the Federal Reserve raised interest rates twice this year, and investors are worried about how much the U.S. government is borrowing. In a recent development, this creates an aw",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5dfeb473ce073bcf711cd7a56e77499ae7e79fef-6000x3838.jpg&w=1200&op=resize",
-      "date_published": "2026-12-25T11:00:02+07:00",
+      "id": "173",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-fednow-cross-border-payments-spring-boot-gateway-gu-173.html",
+      "title": "Industry News: FedNow Cross-Border Payments: Spring Boot Gateway Guide",
+      "content_text": "According to recent reports, fedNow cross-border payments start on 4 January 2027. From that date, FedNow can carry the US part of an international payment through an intermediary bank. The part abroad still moves at whatever speed the foreign bank and its local system allow. Everything in this design follows from one rule: \"settled on FedNow\" must never appear on a customer's screen as \"recipient credited\". Sources indicate that other explainers already make the point that the instant part stop",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft40kbdf3xsw3wugesdio.png",
+      "date_published": "2026-12-25T20:00:09+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "57",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-mansfield-town-vs-barnsley-prediction-team-news-lin-57.html",
-      "title": "Latest Update: Mansfield Town vs Barnsley - prediction, team news, lineups",
-      "content_text": "By\n\t\t\t\t\t\t\t\n\nAnthony\n\t\t\t\t\t\t\t\t\t\tNolan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t25 Dec 2026 03:59. Desperate to avoid being cut adrift at the bottom of the League One table, relegation favourites Barnsley will travel to face Mansfield Town at One Call Stadium on Boxing Day. The Stags are looking for a first victory in four games, while the Tykes arrive on the back of a nine-match winless run across all competitions. Nigel Clough's Mansfield missed out on the playoffs last season by finishing 10th, but it would take a maj",
-      "image": "https://www.sportsmole.co.uk/thumbor/9vgDDV1BQ_IKo4JMbJTij1ZBiCw=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2025%2F12%2Fnigel-clough-3-694c692f64d71809564725.jpg",
-      "date_published": "2026-12-25T10:59:25+07:00",
+      "id": "172",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/protect-post-quantum-keys-with-an-hsm-pkcs11-172.html",
+      "title": "Protect Post-Quantum Keys With an HSM (PKCS#11)",
+      "content_text": "What a hardware security module can and cannot do for post-quantum keys today, and a trick that works right now. Includes a free practice safe. It has been revealed that where should a firm keep its most crucial secret keys? Not in a file. Files get copied, emailed, backed up and leaked. The answer is a hardware security module, or HSM. In this post I explain what an HSM is, show you how programs talk to one, and then deal with a real problem: most HSMs today cannot do quantum-safe signatures ye",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjkurg8q8l3s5q0lpynky.png",
+      "date_published": "2026-12-25T20:00:09+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "70",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/stephen-king-philip-k-dicks-sci-fi-shows-are-2-halves-of-the-same-70.html",
-      "title": "Stephen King & Philip K. Dick’s Sci-Fi Shows Are 2 Halves Of The Same Story",
-      "content_text": "Stephen King and Philip K. Dick are known to be masterful writers. However, both authors represent two distinct genres. While Stephen King is known to be the King of Horror, Philip K. Dick's influence still looms over modern sci-fi. Yet, it is hard not to see two of their best TV adaptations as two halves of the same story. It has been revealed that one of Stephen King's best sci-fi books is 11/22/63. Not all Stephen King stories get worthy adaptations. Fortunately, 2016's 11.22.63 is so good th",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/4ea40130-62b4-4efe-b7b9-d8a9400fee92.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T10:45:18+07:00",
+      "id": "152",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/not-a-normal-christmas-for-bitcoin-12b-options-expiry-56-dominanc-152.html",
+      "title": "Not a normal Christmas for Bitcoin – $12B Options expiry, 56% dominance, and a falling USD",
+      "content_text": "Sources indicate that “This is not a normal Christmas” is how the market is describing the current setup. And looking at the macro picture, the statement may not be too far-fetched. In a recent development, with 2026 nearing its end, Bitcoin investors are at a crossroads. BTC has been consolidating below $50k for nearly four weeks, leaving the market uncertain about whether 2027 will begin with a breakout or another leg down. Several factors are adding to the volatility. A $12 billion Bitcoin Op",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-22-1-e1798177240771.jpg",
+      "date_published": "2026-12-25T20:00:09+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "69",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/8-forgotten-movies-based-on-books-that-are-perfect-from-start-to--69.html",
-      "title": "8 Forgotten Movies Based on Books That Are Perfect From Start to Finish",
-      "content_text": "Plenty of books have been adapted into movies or TV indicates. Some adaptations completely miss the point, some only tell half the story, and some get even better when they go beyond the book. But some books, while having the great fortune of being adapted, get left by the wayside. Recent findings suggest that it's a shame these 8 adaptations have been forgotten, because they're perfect from start to finish. Two star Carey Mulligan in dynamic performances, one features Saoirse Ronan before two o",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/never-let-me-go-keira-knightley-carey-mulligan-andrew-garfield.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T10:44:12+07:00",
+      "id": "175",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-payroll-went-up-by-5900-can-you-explain-it-in-one-minute-175.html",
+      "title": "Breaking: Payroll went up by 5,900. Can you explain it in one minute? The payroll bridge, worked",
+      "content_text": "It has been revealed that payroll went up by 5,900 this month. The payroll specialist is sure the number is right. The approver has ten minutes, a total and a green button. We build payroll software at Tarleaks, and this is the check we would want before anyone presses it. Recent findings suggest that what the approver needs is a payroll bridge: a short list that walks from last month's net pay to this month's. If the list closes the gap, sign. If it does not, something is wrong, and you found i",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftarleaks.tarleaks.com%2Fapi%2Fpublic%2Fdocuments%2F0wpVLdVrnrcMcVOcVKDFgflLkzO7JzkgwgNgPkgVMpk%2Fstream",
+      "date_published": "2026-12-25T20:00:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "46",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-a-review-check-held-11-gb-resident-because-it-parsed-eve-46.html",
-      "title": "Breaking: A review check held 1.1 GB resident because it parsed every field of every record",
-      "content_text": "A periodic check answered a simple question: which delivered changes still owe an asynchronous review? The answer was in the delivered release records — one JSON file per release, each carrying the change's identifiers, its review state, and also a full copy of the configuration before and after the change. There were 1,380 records. The check read them all on every run, kept every field in memory, and had grown to about 1.1 GB resident just to count how many owed a review. On 24 December that wa",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz75tkqjn91thqgas44em.png",
-      "date_published": "2026-12-25T06:26:42+07:00",
+      "id": "176",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/dynamic-tool-filtering-sending-8-tools-instead-of-80-to-prevent-h-176.html",
+      "title": "Dynamic Tool Filtering: Sending 8 Tools Instead of 80 to Prevent Hallucinations",
+      "content_text": "Once an engineering team wires up GitHub, Jira, Postgres, Slack, Notion, and internal admin APIs via MCP or custom functions, the tool registry explodes past 60 to 100 tools. Shipping all 80 JSON schemas on every single turn creates three immediate problems:. Across production benchmarks, trimming active tools from 70+ down to 6–10 high-signal tools consistently improves tool-selection accuracy while cutting input token spend dramatically. Instead of static all-tools injection, filter the regist",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02efd3738hys6aotjvk8.png",
+      "date_published": "2026-12-25T20:00:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "47",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/how-to-generate-voice-samples-for-game-characters-47.html",
-      "title": "How to Generate Voice Samples for Game Characters",
-      "content_text": "Industry observers note that when a player hears a character speak, it’s more than just words—it’s a slice of personality, a hint of backstory, and a cue for gameplay. A well‑crafted voice can turn a static NPC into a memorable ally or a terrifying foe. That’s why a robust pipeline for generating and managing voice samples is a must‑have in any game‑audio toolkit. Before you even touch a TTS engine, outline what you need:. Having a spreadsheet or a simple JSON schema that maps each line to metad",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqn7ihnsnk41qxeytvc91.png",
-      "date_published": "2026-12-25T06:26:22+07:00",
+      "id": "155",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/our-best-profiles-of-2026-155.html",
+      "title": "Our Best Profiles of 2026",
+      "content_text": "As the global order fractured in 2026, some singular personalities stepped into the breach with agendas of their own, often making and shaping headlines. In Britain, a new spy chief appeared ready to take a fresh approach to Russia’s hybrid warfare. The speaker of Iran’s parliament became its chief peace negotiator after the elimination of other senior leaders. And in Washington, rising stars across the political spectrum waded deeper into foreign policy. As the global order fractured in 2026, s",
+      "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/FP-Winter-Free-Week-2026-Override-Top-Stories-1200x628-Profiles.png",
+      "date_published": "2026-12-25T20:00:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "48",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/aes-gmac-to-aes-cmac-fallback-planning-for-cve-2026-126983-48.html",
-      "title": "AES-GMAC to AES-CMAC Fallback Planning for CVE-2026-126983",
-      "content_text": "Removing AES-GMAC from the SMB signing order moves fresh sessions to AES-CMAC and avoids the precondition in CVE-2026-126983. Throughput and RDMA behavior still need planning. CVE-2026-126983 is a high-severity SMB session-bind nonce-reuse flaw, tracked as CWE-323. The collected source does not provide a CVSS score or vector. The protocol glitch affects systems that negotiate AES-GMAC signing. It has been revealed that an attacker who can intercept a victim's SMB traffic, on a session that negot",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fynwrm3f296m7heek1zv3.png",
-      "date_published": "2026-12-25T06:25:11+07:00",
+      "id": "177",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/auditing-xerj-orgxerj-28k-stars-leane-wire-16-agent-harnesses-and-177.html",
+      "title": "Auditing xerj-org/xerj (28k Stars): LEANE Wire, 16 Agent Harnesses, and 3 Real Issues",
+      "content_text": "Direct takeaway: as of Dec 25, 2026 (27,995 GitHub stars, latest release v1.0.0-rc.107), xerj-org/xerj ships a single dependency-free Rust binary combining BM25, kNN vectors, tree-sitter symbol extraction, an Elasticsearch-compatible HTTP API, and an MCP server across 16 coding-agent harnesses. The biggest shift in rc.107 is its default LEANE Wire output format and native PreToolUse/PostToolUse hooks that rewrite rg/grep calls, cutting output tokens by 2.7x (9,982 vs 26,477 for grep) in its refe",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frnoo75c9xs8dr94rslyx.png",
+      "date_published": "2026-12-25T20:00:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "50",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/why-i-built-a-zero-backend-chrome-extension-for-repetitive-form-f-50.html",
-      "title": "Why I Built a Zero-Backend Chrome Extension for Repetitive Form Filling (Manifest V3 Notes)",
-      "content_text": "Every week I type the same values into a different form: name, email, phone, address, company, a test account, a short boilerplate message. Signup pages, invoices, admin panels, QA checkouts. Browser autofill handles a saved address at checkout, but it does not know which of five profiles belongs to which form, and it will not write a paragraph into a textarea. According to recent reports, most form-filler extensions I looked at charge $5–10 a month, store profiles on a server, and cap free peop",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foqwcfzoqcvyfg8h77p19.png",
-      "date_published": "2026-12-25T06:24:21+07:00",
+      "id": "184",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-i-got-off-the-coach-and-was-told-i-couldnt-play-i-wen-184.html",
+      "title": "Tech Report: “I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him",
+      "content_text": "Rob Holding has explained the surreal moment he was pulled aside before a final-day Championship fixture and told he was being wrapped in cotton wool ahead of a move to Arsenal. The defender came through at Bolton Wanderers and had initially envisaged spending his entire career in Lancashire before a breakout 2015/16 campaign. It was during this time he was named the club’s Player of the Year despite relegation to League One, which caught the eye of Arsene Wenger. Before stepping out at the Emir",
+      "image": "https://cdn.mos.cms.futurecdn.net/PgPf4wEeU8XWhrWmmi6Yv4-2560-80.jpg",
+      "date_published": "2026-12-25T20:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "37",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-37.html",
-      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-      "content_text": "UPDATED 18:22 EST / DECEMBER 24 2026. Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a latest state Senate bill that classifies AI as a product rather than a person. Republican state Senator Angela Paxton of McKinney filed the legislation, Senate Bill 594, on Dec. 18. Paxton and supporters of the measure refer to it as the AI Accountability Act, although that name does not appear anywhere in the bill text. “AI has gre",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/texasaibill-800x450.png",
-      "date_published": "2026-12-25T06:22:00+07:00",
+      "id": "183",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/your-client-onboarding-checklist-probably-stops-at-kickoff-heres--183.html",
+      "title": "Your client onboarding checklist probably stops at kickoff. Here's what it's missing",
+      "content_text": "Industry observers note that most freelance onboarding checklists end at the kickoff call. Contract signed, invoice paid, welcome email sent, call booked. Then the project starts, and three weeks later nobody knows who owns the hosting account or who signs off the homepage. According to recent reports, onboarding is the step that turns a signed client into work you can actually deliver. That means writing down who owns what, which access you hold, how work gets accepted and how access comes back",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh7sxnauh2y8ftm4eu8p6.png",
+      "date_published": "2026-12-25T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "181",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/anthropic-delays-its-next-model-six-weeks-after-claude-cracks-pos-181.html",
+      "title": "Anthropic Delays Its Next Model Six Weeks After Claude Cracks Post-Quantum Math",
+      "content_text": "According to recent reports, frontier AI labs rarely give rivals a free head start when model releases sit only months apart. Yet over the first two days of December 2026, Anthropic landed in the center of two interlocking stories about AI capability outrunning safeguards: CEO Dario Amodei pushed back the company's next major pretraining run by at least six weeks, right as security researchers digested papers showing an unreleased Claude model had found a new theoretical attack on post-quantum e",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5etnypbxj9pugjnom71r.png",
+      "date_published": "2026-12-25T20:00:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
+      ]
+    },
+    {
+      "id": "179",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-salesforce-agentforce-explained-ai-agents-that-manage-179.html",
+      "title": "Tech Report: Salesforce Agentforce explained: AI agents that manage your sales conversations",
+      "content_text": "The SDR agent replies to your lead at 2 AM. Sales Coach role-plays objections against the live deal data in your CRM. Salesforce runs 32,000 conversations a week with 83% resolution on its own product. Here is how it actually works. In a recent development, it's 2 AM, and your best prospect from three months ago has just replied to a cold email. The timing is odd, but they're showing intent. Your sales team is asleep, and by the time the first rep sees the message at 8 AM, the window may have cl",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr6rb6rc4woq1ofopsy0h.png",
+      "date_published": "2026-12-25T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "178",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795-byte-qr-code-178.html",
+      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
+      "content_text": "Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code. Scanning the QR code opens a web page that can speak text with no model download needed. The model, called sanoTTS — “sano” is Nepali for “small” — is only 2,795 bytes and 8,979 parameters in this version. The developer calls the QR code a “pure gimmick,” and a speech-recognition software test misheard about one word in nine, but the end idea is to get TTS on tiny devices. The model’s paramete",
+      "image": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-2560-80.jpg",
+      "date_published": "2026-12-25T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "166",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/put-every-freelance-job-in-a-contract-and-keep-the-rights-until-y-166.html",
+      "title": "Put Every Freelance Job in a Contract – and Keep the Rights Until You’re Paid",
+      "content_text": "According to recent reports, get a signed contract before you start any freelance job, and have it say the client can’t own or use your work until you’re paid in full. Spell out what you’ll deliver, the price and due dates, the revisions included, what you’re paid if the client cancels, and how either side can end the job. A handshake or an emailed yes doesn’t say what happens when the client wants a fifth round of changes, cancels halfway through, or never pays. A signed contract settles all th",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/freelance-contract-chained-painting-padlock-cash-key.webp",
+      "date_published": "2026-12-25T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]
