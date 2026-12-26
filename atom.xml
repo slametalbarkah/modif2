@@ -3,8 +3,190 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/modif2/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/modif2/"/>
-  <updated>2026-12-25T22:32:41Z</updated>
+  <updated>2026-12-26T04:41:37Z</updated>
   <id>https://slametalbarkah.github.io/modif2/</id>
+  <entry>
+    <title>Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-253.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-253.html</id>
+    <updated>2026-12-26T04:39:51Z</updated>
+    <summary>According to recent reports, fundingArb Terminal is live at https://stark-funding-arb.pages.dev. It pulls current perpetual funding rates from six venues, puts them on the same hourly basis, and ranks the delta-neutral pairs: long the perp on the venue paying the lowest (or most ...</summary>
+  </entry>
+  <entry>
+    <title>Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/building-a-live-ink-mainnet-radar-on-cloudflare-pages-inside-the--254.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/building-a-live-ink-mainnet-radar-on-cloudflare-pages-inside-the--254.html</id>
+    <updated>2026-12-26T04:39:51Z</updated>
+    <summary>Ink Terminal (InkPulse) is live at https://stark-ink-terminal.pages.dev. It reads Ink Mainnet (chain ID 57073) directly from the public RPC and reveals three things: a pool radar across Ink DEXs and launchpads, a feed of large ETH and ERC-20 moves, and a wallet checker that score...</summary>
+  </entry>
+  <entry>
+    <title>Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-255.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-255.html</id>
+    <updated>2026-12-26T04:39:51Z</updated>
+    <summary>According to recent reports, short answer: cancellation is a state transition, not a delete button. Keep the job record, accept a cancellation request only from a cancellable state, and publish one terminal outcome that the creator UI can verify. For a marketplace auto-tagging li...</summary>
+  </entry>
+  <entry>
+    <title>t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html</id>
+    <updated>2026-12-26T04:39:51Z</updated>
+    <summary>Sources indicate that theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. That framing matters. t3os is not a newly introduced Linux distribution. It is...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: How Audio Delay Works: Time, Feedback, and Mix Explained for Developers</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/industry-news-how-audio-delay-works-time-feedback-and-mix-explain-257.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/industry-news-how-audio-delay-works-time-feedback-and-mix-explain-257.html</id>
+    <updated>2026-12-26T04:39:51Z</updated>
+    <summary>According to recent reports, delay is one of the simplest audio effects to understand. It is also one of the easiest to build badly. In a recent development, the idea is plain. Take the sound. Wait a short time. Play it again, a little quieter. That is an echo. Three controls dec...</summary>
+  </entry>
+  <entry>
+    <title>Connected claims: closing the gaps between FNOL and settlement with events</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-258.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-258.html</id>
+    <updated>2026-12-26T04:39:52Z</updated>
+    <summary>By Sukanya Dey, Content Team at Neutrinos. In a recent development, an insurance claim rarely lives in one system. The first notice of loss (FNOL) arrives through a portal or a call centre. The policy sits in a core system. A surveyor works from an app, a repairer sends invoices ...</summary>
+  </entry>
+  <entry>
+    <title>Low-Latency Workloads with AWS Local Zones &amp; Outposts</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/low-latency-workloads-with-aws-local-zones-outposts-259.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/low-latency-workloads-with-aws-local-zones-outposts-259.html</id>
+    <updated>2026-12-26T04:39:52Z</updated>
+    <summary>Most enterprise applications run comfortably in a standard AWS Region. Yet some workloads simply cannot tolerate a 40–100 ms round trip back to a distant Region—or legally cannot let customer data leave national borders. High-frequency trading, real-time multiplayer gaming, live ...</summary>
+  </entry>
+  <entry>
+    <title>Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M &amp; AudioSet to S3/GCS/R2</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--260.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--260.html</id>
+    <updated>2026-12-26T04:39:52Z</updated>
+    <summary>Published by the FlashData engineering team. Full reference: canonical guide on flashdata.dev. Automated media extraction applies strictly to content you own or hold permission to process. Sources indicate that internVid, HowTo100M, HD-VILA-100M, AudioSet, YouTube-8M, and LAION-B...</summary>
+  </entry>
+  <entry>
+    <title>Routing Algorithms: Distance Vector, Link State, OSPF</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/routing-algorithms-distance-vector-link-state-ospf-261.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/routing-algorithms-distance-vector-link-state-ospf-261.html</id>
+    <updated>2026-12-26T04:39:52Z</updated>
+    <summary>First published on CodeKairo, where the figures in this note are animated step by step. In a recent development, in short: Routing is how a network decides the path packets take from one network to another. Routers build routing tables, either configured by hand (static routing) ...</summary>
+  </entry>
+  <entry>
+    <title>10 Darkest Santa Claus Comics</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/10-darkest-santa-claus-comics-240.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/10-darkest-santa-claus-comics-240.html</id>
+    <updated>2026-12-26T04:38:40Z</updated>
+    <summary>Sources indicate that history knows Santa Claus as the warm gift-bearing patron of childhood wonder and yuletide goodwill. But in relatively recent literature, particularly comic books, Santa Claus has been many things. The most common are a brutal Viking warrior, a corrupt dicta...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/industry-news-bozoma-saint-john-returns-to-los-angeles-after-thre-237.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/industry-news-bozoma-saint-john-returns-to-los-angeles-after-thre-237.html</id>
+    <updated>2026-12-26T04:37:37Z</updated>
+    <summary>Bozoma Saint John has returned to Los Angeles after she fell three stories on her honeymoon and “suffered devastating and severe injuries to [her] entire body.”. It has been revealed that in a video posted to her Instagram Stories on Christmas Eve, the marketing exec and Real Hou...</summary>
+  </entry>
+  <entry>
+    <title>First Boeing 737 MAX Delivered To Brand-Fresh Australian Airline Taking On Qantas &amp; Virgin</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/first-boeing-737-max-delivered-to-brand-fresh-australian-airline--251.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/first-boeing-737-max-delivered-to-brand-fresh-australian-airline--251.html</id>
+    <updated>2026-12-26T04:39:05Z</updated>
+    <summary>Aaron is an aviation and travel journalist with 14 years of experience in the travel and tourism industry. His background spans airport operations, aviation infrastructure, and travel consulting, having worked with global organizations across New Zealand, Europe, and North Americ...</summary>
+  </entry>
+  <entry>
+    <title>The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-241.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-241.html</id>
+    <updated>2026-12-26T04:38:41Z</updated>
+    <summary>A good mystery keeps its audience on their toes, slowly unveiling clues and suspects before pulling it all together when the answer's finally revealed. A good comedy knows when to deploy its jokes, waiting until just the right moment to sideswipe a viewer with something that's ut...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-apple-tvs-3-season-sci-fi-epic-deserves-a-second-chan-244.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-apple-tvs-3-season-sci-fi-epic-deserves-a-second-chan-244.html</id>
+    <updated>2026-12-26T04:38:42Z</updated>
+    <summary>In a recent development, apple TV in recent years has become the go-to destination for innovative sci-fi series. In addition to Severance and For All Mankind, there was the 2019 series See, which sadly did not get the respect that it deserved. See is a sci-fi weekend binge that r...</summary>
+  </entry>
+  <entry>
+    <title>25 Years Later, Toonami's Most Underrated Mech Anime Is Aging Better Than Fine Wine</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-242.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-242.html</id>
+    <updated>2026-12-26T04:38:41Z</updated>
+    <summary>Industry observers note that toonami's earliest years of success as a specialized Cartoon Network block may have been defined by a pair of massive shonen and shojo anime with Dragon Ball Z and Sailor Moon, but it also rapidly carved a mecha niche for those craving action featurin...</summary>
+  </entry>
+  <entry>
+    <title>Billionaire Who Confessed Love Child In Newspaper Just Paid His Ex-Wife $707 Million In A Single Day</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-262.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-262.html</id>
+    <updated>2026-12-26T04:41:21Z</updated>
+    <summary>South Korea's Supreme Court on Thursday ordered Chey Tae-won, the billionaire chairman of the group behind AI memory giant SK Hynix, to pay his ex-wife 944 billion won, or $707 million, in cash. He paid the whole thing the same day. Sources indicate that the ruling carried 5% ann...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Prime Video Officially Says Goodbye to John Wayne's Masterpiece Western Epic 'Red River'</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-prime-video-officially-says-goodbye-to-john-waynes-maste-246.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-prime-video-officially-says-goodbye-to-john-waynes-maste-246.html</id>
+    <updated>2026-12-26T04:38:43Z</updated>
+    <summary>Classic Westerns are having a moment these days, as older audiences flock back to the horse operas of their youth and younger generations seek out the romance and excitement from these fictitious accounts of America's mythic past — and John Wayne continues to be the face of the g...</summary>
+  </entry>
+  <entry>
+    <title>Werwulf Ending’s Potential Connection To The Witch Clarified By Director Robert Eggers</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-243.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-243.html</id>
+    <updated>2026-12-26T04:38:42Z</updated>
+    <summary>In a recent development, matthew brings more than a decade of experience writing about pop culture, movies, TV shows, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer...</summary>
+  </entry>
+  <entry>
+    <title>Latest Fallout Tabletop Set Releasing June 2027</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-fallout-tabletop-set-releasing-june-2027-247.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/latest-fallout-tabletop-set-releasing-june-2027-247.html</id>
+    <updated>2026-12-26T04:38:43Z</updated>
+    <summary>Sources indicate that fallout has proven to be an immensely popular IP with the enormous success of the hit Amazon Prime TV series. Indeed, the inception of stated show saw the player count of Fallout 4 skyrocket. It was an unsurprising turn of events considering that fans and ne...</summary>
+  </entry>
+  <entry>
+    <title>HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/hbos-14-episode-thriller-series-with-stellar-rt-score-is-the-whit-245.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/hbos-14-episode-thriller-series-with-stellar-rt-score-is-the-whit-245.html</id>
+    <updated>2026-12-26T04:38:43Z</updated>
+    <summary>HBO has a neat roster of thriller indicates, and among them is a star-studded series that manages to combine elements of two of HBO's best series to date, The White Lotus and Sharp Objects. HBO has become a synonym for premium TV shows, with a level of consistency that others onl...</summary>
+  </entry>
+  <entry>
+    <title>2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-238.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-238.html</id>
+    <updated>2026-12-26T04:38:37Z</updated>
+    <summary>By Keithen Drury – Dec 25, 2026 at 11:00PM EST. 10 stocks we like better than Broadcom ›. One organization that's not discussed often enough in terms of its AI potential is Broadcom (AVGO -0.32%). Broadcom has a wide variety of products, but its biggest grower right now is custom...</summary>
+  </entry>
+  <entry>
+    <title>Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--239.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--239.html</id>
+    <updated>2026-12-26T04:38:37Z</updated>
+    <summary>By Daniel Sparks – Dec 25, 2026 at 10:52PM EST. 10 stocks we like better than Corning ›. Sources indicate that in 2023, Corning (GLW -1.82%) paid out more in dividends than it generated in non-GAAP (adjusted) free cash flow. During the first nine months of this year, the specialt...</summary>
+  </entry>
+  <entry>
+    <title>American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-252.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-252.html</id>
+    <updated>2026-12-26T04:39:05Z</updated>
+    <summary>United Airlines has named Vasu Raja, the former Chief Commercial Officer of American Airlines, as the upcoming leader of its MileagePlus loyalty program. The appointment was made on Wednesday, December 16 in an internal memo from United Chief Commercial Officer Andrew Nocella, as...</summary>
+  </entry>
+  <entry>
+    <title>Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/netflixs-new-6-part-thriller-is-taking-over-harlan-cobens-new-yea-248.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/netflixs-new-6-part-thriller-is-taking-over-harlan-cobens-new-yea-248.html</id>
+    <updated>2026-12-26T04:38:43Z</updated>
+    <summary>According to recent reports, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exc...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Japan-China Automotive Venture Sets EV Kei Car for 2027 launch</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-japan-china-automotive-venture-sets-ev-kei-car-for-20-250.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-japan-china-automotive-venture-sets-ev-kei-car-for-20-250.html</id>
+    <updated>2026-12-26T04:38:52Z</updated>
+    <summary>CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. Recent findings suggest that EMT Co., which operates the...</summary>
+  </entry>
+  <entry>
+    <title>'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--249.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--249.html</id>
+    <updated>2026-12-26T04:38:44Z</updated>
+    <summary>Recent findings suggest that in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance s...</summary>
+  </entry>
   <entry>
     <title>If Venus ever had oceans, its own atmosphere may have helped boil them away</title>
     <link href="https://slametalbarkah.github.io/modif2/artikel/if-venus-ever-had-oceans-its-own-atmosphere-may-have-helped-boil--224.html"/>
@@ -32,187 +214,5 @@
     <id>https://slametalbarkah.github.io/modif2/artikel/neutrino-2-local-reasoning-engines-and-apple-silicon-optimization-228.html</id>
     <updated>2026-12-25T22:31:08Z</updated>
     <summary>TL;DR Fermion Research released Neutrino-2, packing a compressed reasoning model into 4.8 GB for local execution. Inferrax introduced an open inference engine for Apple Silicon, dramatically cutting memory footprints for Mixture-of-Experts architectures. Meanwhile, new research d...</summary>
-  </entry>
-  <entry>
-    <title>Breaking: Moving a Member Across Groups? Check memberIds Before Closing</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-moving-a-member-across-groups-check-memberids-before-clo-230.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-moving-a-member-across-groups-check-memberids-before-clo-230.html</id>
-    <updated>2026-12-25T22:31:08Z</updated>
-    <summary>An admin moves a member from one group to another and closes the change as a model-access cleanup. That conclusion is not supported by the model editor alone. In MonkeyAI’s model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; a miss...</summary>
-  </entry>
-  <entry>
-    <title>An explanation that uses the word inside the definition is not an explanation</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/an-explanation-that-uses-the-word-inside-the-definition-is-not-an-229.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/an-explanation-that-uses-the-word-inside-the-definition-is-not-an-229.html</id>
-    <updated>2026-12-25T22:31:08Z</updated>
-    <summary>You ask an AI to explain something, and you get four paragraphs that use the word you asked about inside the definition of that word. You read it twice. You understand the sentences and still cannot do the thing. That is not the wrong tool. It is what happens when a model is aske...</summary>
-  </entry>
-  <entry>
-    <title>Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-231.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-231.html</id>
-    <updated>2026-12-25T22:31:09Z</updated>
-    <summary>Industry observers note that UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standar...</summary>
-  </entry>
-  <entry>
-    <title>Audit a Grant Snapshot for Keys the Editor Normalizes Away</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/audit-a-grant-snapshot-for-keys-the-editor-normalizes-away-232.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/audit-a-grant-snapshot-for-keys-the-editor-normalizes-away-232.html</id>
-    <updated>2026-12-25T22:31:09Z</updated>
-    <summary>Recent findings suggest that A hypothetical access reviewer is asked to approve an archived model-grant snapshot whose rendered memberIds list is empty. The question is not whether the model is enabled; it is whether [] means an explicit empty grant list or a key that was absent ...</summary>
-  </entry>
-  <entry>
-    <title>A Misspelled Grant Key Passes Your Schema and Normalizes to Zero</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/a-misspelled-grant-key-passes-your-schema-and-normalizes-to-zero-233.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/a-misspelled-grant-key-passes-your-schema-and-normalizes-to-zero-233.html</id>
-    <updated>2026-12-25T22:31:09Z</updated>
-    <summary>It has been revealed that A tool call that grants one team model to one group can come back valid from your own schema and still grant it to nobody. The cause is usually a single misspelled key, not a malicious payload. Two JSON Schema defaults do the damage, and one front-end co...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: French team: a Premier League striker sends his application to Zinedine Zidane</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-french-team-a-premier-league-striker-sends-his-appl-191.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-french-team-a-premier-league-striker-sends-his-appl-191.html</id>
-    <updated>2026-12-25T22:29:19Z</updated>
-    <summary>In a recent development, since the arrival of Zinedine Zidane on the bench, the tide has clearly turned at Clairefontaine. Swiftly upset by a series of injuries within his group, the fresh coach did not try to tinker with the same names: he took advantage of these hard knocks to ...</summary>
-  </entry>
-  <entry>
-    <title>Quentin Tarantino Explains Why Cliff Booth's Dog Isn't In Once Upon A Time In Hollywood Sequel</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/quentin-tarantino-explains-why-cliff-booths-dog-isnt-in-once-upon-202.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/quentin-tarantino-explains-why-cliff-booths-dog-isnt-in-once-upon-202.html</id>
-    <updated>2026-12-25T22:30:00Z</updated>
-    <summary>According to recent reports, katrina joined ScreenRant as a news writer in 2024, covering box office, expert interviews, exclusives, and new releases. Her work has appeared in CBR, All About Jazz, Rising Artists, and numerous other publications. She has an MFA in Creative Writing...</summary>
-  </entry>
-  <entry>
-    <title>Build or Buy a House? The Builder’s Quote Leaves Out the Land &amp; Overruns</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/build-or-buy-a-house-the-builders-quote-leaves-out-the-land-overr-225.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/build-or-buy-a-house-the-builders-quote-leaves-out-the-land-overr-225.html</id>
-    <updated>2026-12-25T22:30:53Z</updated>
-    <summary>According to recent reports, before you build a house, add up what the lot, site work, builder’s contract, and construction loan interest will cost, plus a 10% to 20% cushion for overruns. Build only if the total comes in below the price of a similar home nearby and you can cover...</summary>
-  </entry>
-  <entry>
-    <title>Breaking: The Frisco King Cast Has Ideas For Another Tulsa King Spinoff (And So Do I)</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-the-frisco-king-cast-has-ideas-for-another-tulsa-king-sp-210.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-the-frisco-king-cast-has-ideas-for-another-tulsa-king-sp-210.html</id>
-    <updated>2026-12-25T22:30:01Z</updated>
-    <summary>The world of Tulsa King officially expanded on the 2026 TV schedule, as Samuel L. Jackson stepped up to lead the series, Frisco King. So, now, with a franchise that’s led by legends getting bigger, I can’t help but think about other ways it could grow. With that in mind, I asked ...</summary>
-  </entry>
-  <entry>
-    <title>J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/jk-rowling-says-her-family-gave-hbos-new-harry-potter-series-a-10-188.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/jk-rowling-says-her-family-gave-hbos-new-harry-potter-series-a-10-188.html</id>
-    <updated>2026-12-25T22:28:55Z</updated>
-    <summary>“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed play: ‘This time, we did it right,'” she wrote in an X reply to a...</summary>
-  </entry>
-  <entry>
-    <title>Architecting Clean Portfolio Website Templates with Base44</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/architecting-clean-portfolio-website-templates-with-base44-234.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/architecting-clean-portfolio-website-templates-with-base44-234.html</id>
-    <updated>2026-12-25T22:31:09Z</updated>
-    <summary>In a recent development, building a personalized developer or designer portfolio often begins with selecting a template. With modern visual and AI web builders like Base44, the traditional concept of editing rigid starter themes has shifted toward composable, prompt-guided compon...</summary>
-  </entry>
-  <entry>
-    <title>Curve Attacker Loses $63,000 as Price Manipulation Attempt Backfires</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/curve-attacker-loses-63000-as-price-manipulation-attempt-backfire-235.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/curve-attacker-loses-63000-as-price-manipulation-attempt-backfire-235.html</id>
-    <updated>2026-12-25T22:32:03Z</updated>
-    <summary>Industry observers note that curve attacker losses reached approximately $63,000 after a failed attempt to manipulate the cbBTC/WBTC pool. The December 23 operation on Ethereum mainnet lasted nearly four hours and involved 296 transactions. Sources indicate that however, the atta...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-nfl-week-16-injuries-jeremiyah-love-to-return-cleve-192.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-nfl-week-16-injuries-jeremiyah-love-to-return-cleve-192.html</id>
-    <updated>2026-12-25T22:29:52Z</updated>
-    <summary>Welcome to Week 16 in the NFL, where we will watch football Thursday through Monday! We've already had a Christmas Eve game and a Christmas Day triple-header, and now a full weekend of NFL action is ahead as the playoff picture takes shape. Of course, not everyone will be out the...</summary>
-  </entry>
-  <entry>
-    <title>Succession Meets Bridgerton In David Tennant's 20-Episode Series</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/succession-meets-bridgerton-in-david-tennants-20-episode-series-206.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/succession-meets-bridgerton-in-david-tennants-20-episode-series-206.html</id>
-    <updated>2026-12-25T22:30:00Z</updated>
-    <summary>Recent findings suggest that david Tennant's 20-episode drama series is an enticing combination of HBO's Succession and Netflix's Bridgerton: two highlights that shouldn't complement each other, and yet somehow do. Succession is one of HBO's most critically acclaimed contemporary...</summary>
-  </entry>
-  <entry>
-    <title>10 Classic Books Perfect To Read More Than Once</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/10-classic-books-perfect-to-read-more-than-once-203.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/10-classic-books-perfect-to-read-more-than-once-203.html</id>
-    <updated>2026-12-25T22:30:00Z</updated>
-    <summary>The rich history of literature has produced a litany of quintessential classic novels that all self-professed book readers simply must behold. However, there are far fewer written works that demand to be read multiple times. The ones that do are truly special, not only delivering...</summary>
-  </entry>
-  <entry>
-    <title>Breaking: If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Claims You Could Have in 25 Years</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-if-you-invest-300-a-month-in-the-vanguard-morningstar-gr-198.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-if-you-invest-300-a-month-in-the-vanguard-morningstar-gr-198.html</id>
-    <updated>2026-12-25T22:29:56Z</updated>
-    <summary>By Stefon Walters – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. Industry observers note that since its inception in January 2004, the Vanguard Morningstar Growth ETF (VUG +0.76%) has outperformed the broader market roughly two-thir...</summary>
-  </entry>
-  <entry>
-    <title>Prediction: This Will Be the Top-Performing "Magnificent Seven" Stock in 2027 (Hint: It's Not Nvidia)</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-196.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-196.html</id>
-    <updated>2026-12-25T22:29:53Z</updated>
-    <summary>By Patrick Sanders – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Alphabet ›. According to recent reports, if Wall Street's projections are correct, Nvidia (NVDA +0.72%) will have a monster year in 2027. The consensus price target for the semiconductor stock suggests...</summary>
-  </entry>
-  <entry>
-    <title>Iraqi Airways Fired Its Travel Agent After 25 Days — They Never Sold A Ticket But Want $1 Billion In U.S. Court</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/iraqi-airways-fired-its-travel-agent-after-25-days-they-never-sol-222.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/iraqi-airways-fired-its-travel-agent-after-25-days-they-never-sol-222.html</id>
-    <updated>2026-12-25T22:30:22Z</updated>
-    <summary>In a recent development, it took Iraqi Airways 15 years to get back to Cairo and 25 days to decide to fire their travel agent there. For the second time. They resumed flying Baghdad – Cairo on Thursday, October 20, 2005. Service was Mondays and Thursdays. When the airline’s Direc...</summary>
-  </entry>
-  <entry>
-    <title>Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/winners-and-losers-of-nbas-christmas-slate-victor-wembanyama-lead-193.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/winners-and-losers-of-nbas-christmas-slate-victor-wembanyama-lead-193.html</id>
-    <updated>2026-12-25T22:29:52Z</updated>
-    <summary>Recent findings suggest that merry Christmas to you, your family and the NBA. It's a full slate of basketball on Friday and we're here for it all, breaking it down into nice and tidy winners and losers. Sources indicate that the Brad Stevens revenge tour continues. We called him ...</summary>
-  </entry>
-  <entry>
-    <title>Russell Brand’s Tech giant Could Be Dissolved Within Weeks</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/russell-brands-tech-giant-could-be-dissolved-within-weeks-189.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/russell-brands-tech-giant-could-be-dissolved-within-weeks-189.html</id>
-    <updated>2026-12-25T22:28:55Z</updated>
-    <summary>Russell Brand‘s London-based production company could be dissolved within weeks after the actor and comedian, who recently began a 10-and-a-half-year prison sentence, failed to submit a compulsory annual filing. Companies House, the U.K.’s corporate registry, has issued a strike-...</summary>
-  </entry>
-  <entry>
-    <title>Star Trek MTG Crossover Officially Unveils Seven Of Nine Human Redesign</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/star-trek-mtg-crossover-officially-unveils-seven-of-nine-human-re-215.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/star-trek-mtg-crossover-officially-unveils-seven-of-nine-human-re-215.html</id>
-    <updated>2026-12-25T22:30:02Z</updated>
-    <summary>It has been revealed that when it comes to the sci-fi genre, its creators have quite a lot of creative freedom when it comes to the types of characters they can design. After all, with the Star Trek universe being set across the Milky Way galaxy across various different eras, the...</summary>
-  </entry>
-  <entry>
-    <title>Netflix's Upcoming Epic Fantasy Movie Officially Rewrites The Rules After 76 Years</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/netflixs-upcoming-epic-fantasy-movie-officially-rewrites-the-rule-212.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/netflixs-upcoming-epic-fantasy-movie-officially-rewrites-the-rule-212.html</id>
-    <updated>2026-12-25T22:30:02Z</updated>
-    <summary>In a recent development, netflix is taking on one of the most beloved fantasy stories of all time with a brand newly introduced film, and this new adaptation is breaking a franchise rule with one unique and fundamental change to the popular material. With heavy promotion behind i...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: 11 Most Anticipated Sci-Fi Releases of 2027</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-11-most-anticipated-sci-fi-releases-of-2027-211.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-11-most-anticipated-sci-fi-releases-of-2027-211.html</id>
-    <updated>2026-12-25T22:30:01Z</updated>
-    <summary>Science fiction’s 2027 publishing calendar is taking shape, with newly introduced books exploring commercialized time travel, alien megastructures, first-contact mysteries, and the dangers of space exploration. Established genre voices share the schedule with debut authors, while...</summary>
-  </entry>
-  <entry>
-    <title>Why There's No Newly introduced Boston Blue Tonight (December 26) &amp; When Season 2, Episode 9 Releases</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/why-theres-no-newly-introduced-boston-blue-tonight-december-26-wh-209.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/why-theres-no-newly-introduced-boston-blue-tonight-december-26-wh-209.html</id>
-    <updated>2026-12-25T22:30:00Z</updated>
-    <summary>It has been revealed that it's certainly disappointing to wait for a latest episode of a favorite TV show all week, only to find that there isn't going to be one. Boston Blue ended its previous episode with a major cliffhanger, and now all eyes are on what's to come next. The sea...</summary>
-  </entry>
-  <entry>
-    <title>10 Upcoming Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/10-upcoming-movies-to-watch-this-weekend-on-netflix-prime-video-a-204.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/10-upcoming-movies-to-watch-this-weekend-on-netflix-prime-video-a-204.html</id>
-    <updated>2026-12-25T22:30:00Z</updated>
-    <summary>It has been revealed that happy weekend! It’s a hard time for movie fans who are not interested in Avengers: Doomsday and Dune: Part Three. Be sure to read our coverage of some of our theories and what we can expect for Avengers: Secret Wars, scheduled to come out in theaters nex...</summary>
-  </entry>
-  <entry>
-    <title>XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ri-219.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ri-219.html</id>
-    <updated>2026-12-25T22:30:05Z</updated>
-    <summary>An XRP Ledger community proposal seeks to destroy 30.8 billion XRP held in Ripple’s escrows, worth approximately $25.3 billion. A developer using the name XRP-Member published the proposal, known as EscrowBurn, on Dec. 24, seeking to turn years of community debate over Ripple’s t...</summary>
   </entry>
 </feed>
