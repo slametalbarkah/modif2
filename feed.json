@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/modif2/feed.json",
   "items": [
     {
-      "id": "253",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-253.html",
-      "title": "Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages",
-      "content_text": "According to recent reports, fundingArb Terminal is live at https://stark-funding-arb.pages.dev. It pulls current perpetual funding rates from six venues, puts them on the same hourly basis, and ranks the delta-neutral pairs: long the perp on the venue paying the lowest (or most negative) funding, short the same token on the venue paying the highest. Nothing on the page is stored or sampled ahead of time. A Cloudflare Pages Function builds the table from the venues' public APIs when a request co",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwj8zdlnasgxzc91zqujt.png",
-      "date_published": "2026-12-26T11:36:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "254",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/building-a-live-ink-mainnet-radar-on-cloudflare-pages-inside-the--254.html",
-      "title": "Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit",
-      "content_text": "Ink Terminal (InkPulse) is live at https://stark-ink-terminal.pages.dev. It reads Ink Mainnet (chain ID 57073) directly from the public RPC and reveals three things: a pool radar across Ink DEXs and launchpads, a feed of large ETH and ERC-20 moves, and a wallet checker that scores how active an address is on Ink. There is no database and no sample dataset behind it. Every number on the page comes from chain reads made when the request arrives, with a short edge cache in front. This is a write-up",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbzth7717qmyfpv90s6c.png",
-      "date_published": "2026-12-26T11:35:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "255",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-255.html",
-      "title": "Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces",
-      "content_text": "According to recent reports, short answer: cancellation is a state transition, not a delete button. Keep the job record, accept a cancellation request only from a cancellable state, and publish one terminal outcome that the creator UI can verify. For a marketplace auto-tagging library, that small distinction protects both search quality and bandwidth. Recent findings suggest that A generation worker may have already uploaded partial media when a creator clicks Cancel. If the API removes the row ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwsu4pn2wyuu1vlasmge.png",
-      "date_published": "2026-12-26T11:35:04+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "256",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html",
-      "title": "t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha",
-      "content_text": "Sources indicate that theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. That framing matters. t3os is not a newly introduced Linux distribution. It is an automated Ubuntu 26.04 Server installer plus scripts, MIT licensed, that turns a spare PC into a dedicated worker for Claude Code, Codex and T3 Code. The repo is at github.com/pingdotgg/t3os, and the current release ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Ft3os-headless-ubuntu-ai-agents-early-alpha-cover.webp",
-      "date_published": "2026-12-26T11:35:01+07:00",
+      "id": "325",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html",
+      "title": "Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini & ChatGPT",
+      "content_text": "The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves today. This is the Day 4 (2026-12-26) field log for iFlow Auto (formerly iFlow Automation, an independent cross-device AI automation, Computer Use, and AI Desktop Agent platform maintained by gw123; global site iflow.mytoo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fiflow.mytool.zone%2Fapi%2Fpublic%2Fblog%2Fmedia%2Fgeo-day4-chatgpt-gemini-zero-memory-breakthrough%2F2026-12-26-day4-chatgpt-q09-clean-my4e6q8g.jpg",
+      "date_published": "2026-12-26T19:25:59+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "257",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-how-audio-delay-works-time-feedback-and-mix-explain-257.html",
-      "title": "Industry News: How Audio Delay Works: Time, Feedback, and Mix Explained for Developers",
-      "content_text": "According to recent reports, delay is one of the simplest audio effects to understand. It is also one of the easiest to build badly. In a recent development, the idea is plain. Take the sound. Wait a short time. Play it again, a little quieter. That is an echo. Three controls decide how that echo behaves. In a recent development, delay time is the gap between the original sound and its repeat. It is usually measured in milliseconds. Recent findings suggest that A very short gap, under about 30 m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn6wsya6ycmyzdro2ghzl.jpg",
-      "date_published": "2026-12-26T11:34:49+07:00",
+      "id": "326",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-a-review-note-that-states-no-fix-yet-stops-being-ev-326.html",
+      "title": "Industry News: A review note that states \"no fix yet\" stops being evidence once its files change",
+      "content_text": "A code review is a claim about a particular tree. When a review finds a defect, Mishe asks the owning role to record a disposition: fix it, revert it, or explain why it is acceptable. A disposition that says \"still present at HEAD; no fix yet\" is treated as live knowledge. It suppresses the same finding on later passes, so the backlog does not keep asking the same question. That works only while the claim is still true. On 26 December, a batch of 12 dispositions carried the sentence \"Still prese",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvc6dp9wtk5nat625upmr.png",
+      "date_published": "2026-12-26T19:25:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "258",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-258.html",
-      "title": "Connected claims: closing the gaps between FNOL and settlement with events",
-      "content_text": "By Sukanya Dey, Content Team at Neutrinos. In a recent development, an insurance claim rarely lives in one system. The first notice of loss (FNOL) arrives through a portal or a call centre. The policy sits in a core system. A surveyor works from an app, a repairer sends invoices by email and the payment leaves from finance. Each of those steps may already be automated. The customer still waits, because the gaps between the steps are not. This article looks at those gaps: how to connect a claim f",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6g2dfl5lk9owj47fm97u.png",
-      "date_published": "2026-12-26T11:34:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "259",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/low-latency-workloads-with-aws-local-zones-outposts-259.html",
-      "title": "Low-Latency Workloads with AWS Local Zones & Outposts",
-      "content_text": "Most enterprise applications run comfortably in a standard AWS Region. Yet some workloads simply cannot tolerate a 40–100 ms round trip back to a distant Region—or legally cannot let customer data leave national borders. High-frequency trading, real-time multiplayer gaming, live video production, core banking systems, and hospital imaging platforms often demand single-digit millisecond latency and strict local data residency. Rather than forcing teams back into legacy infrastructure silos, AWS e",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fipbavy4tgwlcuxjg7nza.jpg",
-      "date_published": "2026-12-26T11:34:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "260",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--260.html",
-      "title": "Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M & AudioSet to S3/GCS/R2",
-      "content_text": "Published by the FlashData engineering team. Full reference: canonical guide on flashdata.dev. Automated media extraction applies strictly to content you own or hold permission to process. Sources indicate that internVid, HowTo100M, HD-VILA-100M, AudioSet, YouTube-8M, and LAION-BVD ship metadata tables of YouTube IDs and timestamps, not media files. Below: why cloud-VM video2dataset + yt-dlp breaks on 403/429, how dedup vs. 10s clipping saves 90%+ transfer, all six schemas, cloud IAM boundaries,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdk3d82z5w35u1gogxkl8.png",
-      "date_published": "2026-12-26T11:33:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "261",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/routing-algorithms-distance-vector-link-state-ospf-261.html",
-      "title": "Routing Algorithms: Distance Vector, Link State, OSPF",
-      "content_text": "First published on CodeKairo, where the figures in this note are animated step by step. In a recent development, in short: Routing is how a network decides the path packets take from one network to another. Routers build routing tables, either configured by hand (static routing) or learned from routing protocols (dynamic routing), and forward each packet to the next hop of the entry with the longest matching prefix. Distance vector protocols such as RIP use the Bellman-Ford algorithm; link state",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe650ibbfudkei4zg0ozi.png",
-      "date_published": "2026-12-26T11:33:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "240",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/10-darkest-santa-claus-comics-240.html",
-      "title": "10 Darkest Santa Claus Comics",
-      "content_text": "Sources indicate that history knows Santa Claus as the warm gift-bearing patron of childhood wonder and yuletide goodwill. But in relatively recent literature, particularly comic books, Santa Claus has been many things. The most common are a brutal Viking warrior, a corrupt dictator, and even a slasher villain. Recent findings suggest that these are not attempts to undermine the ideology of Christmas. If anything, by exploring the consequences of a world deprived of compassion, they reinforce wh",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/terminator-santa.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:30:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "237",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-bozoma-saint-john-returns-to-los-angeles-after-thre-237.html",
-      "title": "Industry News: Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
-      "content_text": "Bozoma Saint John has returned to Los Angeles after she fell three stories on her honeymoon and “suffered devastating and severe injuries to [her] entire body.”. It has been revealed that in a video posted to her Instagram Stories on Christmas Eve, the marketing exec and Real Housewives of Beverly Hills castmember shared that she was back in Los Angeles after 26 days in the hospital. The video showed Saint John in a wheelchair, with several people helping her out of what looked like a private je",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2024/05/Bozoma-Saint-John-Makers-Conference-GettyImages-2046705653-H-2024.jpg?w=1296&h=730&crop=1",
-      "date_published": "2026-12-26T11:25:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "251",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/first-boeing-737-max-delivered-to-brand-fresh-australian-airline--251.html",
-      "title": "First Boeing 737 MAX Delivered To Brand-Fresh Australian Airline Taking On Qantas & Virgin",
-      "content_text": "Aaron is an aviation and travel journalist with 14 years of experience in the travel and tourism industry. His background spans airport operations, aviation infrastructure, and travel consulting, having worked with global organizations across New Zealand, Europe, and North America. Combining industry expertise with firsthand travel experience across more than 52 countries and five continents, Aaron covers airlines, airports, aviation policy, and the wider travel sector. He is based in Canterbury",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/vietjet-air-vh-t8a-aircraft-arrival-brisbane.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:23:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "241",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-241.html",
-      "title": "The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix",
-      "content_text": "A good mystery keeps its audience on their toes, slowly unveiling clues and suspects before pulling it all together when the answer's finally revealed. A good comedy knows when to deploy its jokes, waiting until just the right moment to sideswipe a viewer with something that's utterly hilarious. Rian Johnson excelled on both fronts in 2019, crafting a murder mystery with plenty of wit and intrigue to go around—not to mention a star-studded cast. Murder mystery fans and comedy fans alike will be ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/knives-out-1-1.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T11:22:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "244",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-apple-tvs-3-season-sci-fi-epic-deserves-a-second-chan-244.html",
-      "title": "Tech Report: Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance",
-      "content_text": "In a recent development, apple TV in recent years has become the go-to destination for innovative sci-fi series. In addition to Severance and For All Mankind, there was the 2019 series See, which sadly did not get the respect that it deserved. See is a sci-fi weekend binge that requires great leaps of faith, but once that happens, it delivers on its promise. The narrative takes place generations in the future when a virus has caused humanity to lose its sight. Society has resorted to a hunter-ga",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/see-ii.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:18:12+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "242",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-242.html",
-      "title": "25 Years Later, Toonami's Most Underrated Mech Anime Is Aging Better Than Fine Wine",
-      "content_text": "Industry observers note that toonami's earliest years of success as a specialized Cartoon Network block may have been defined by a pair of massive shonen and shojo anime with Dragon Ball Z and Sailor Moon, but it also rapidly carved a mecha niche for those craving action featuring giant robots. Voltron: Defender of the Universe walked so other action-packed programming featuring mechs could run, perhaps most famously with cases like Neon Genesis Evangelion or the Mobile Suit Gundam franchises th",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/the-toonami-mascot-stands-behind-the-logo.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:15:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "262",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-262.html",
-      "title": "Billionaire Who Confessed Love Child In Newspaper Just Paid His Ex-Wife $707 Million In A Single Day",
-      "content_text": "South Korea's Supreme Court on Thursday ordered Chey Tae-won, the billionaire chairman of the group behind AI memory giant SK Hynix, to pay his ex-wife 944 billion won, or $707 million, in cash. He paid the whole thing the same day. Sources indicate that the ruling carried 5% annual interest on any unpaid balance starting Friday, about 129 million won a day, or nearly $97,000. SK said Chey paid in full right after the judgment, so the meter never started running on what Korean media call the \"di",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Wedding%20portrait%20reveals%20Korean%20won%20stacks.png",
-      "date_published": "2026-12-26T11:15:00+07:00",
+      "id": "328",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html",
+      "title": "How long to crack a password? My Mac guessed 16 million a second",
+      "content_text": "Originally published on tabishapps.com. The test: I measured how many password guesses an Apple M3 Pro Mac can check per second, using a fast hash (MD5), a slow hash (PBKDF2 with 600,000 rounds) and scrypt. Then I worked out how long common password types last. The result: with a fast hash the Mac checked about 16 million guesses a second, so a random 8-letter lowercase password fell in 1.9 hours on average. With the slow hash it managed 42 a second, 370,000 times fewer. A published result for o",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzuvam62d6ig22f8p58st.png",
+      "date_published": "2026-12-26T19:25:45+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "246",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-prime-video-officially-says-goodbye-to-john-waynes-maste-246.html",
-      "title": "Breaking: Prime Video Officially Says Goodbye to John Wayne's Masterpiece Western Epic 'Red River'",
-      "content_text": "Classic Westerns are having a moment these days, as older audiences flock back to the horse operas of their youth and younger generations seek out the romance and excitement from these fictitious accounts of America's mythic past — and John Wayne continues to be the face of the genre, all these years later. But if you’re looking for the picture that, according to longtime Wayne collaborator John Ford, really proved the Duke’s acting talents, look no further than the Howard Hawks-helmed triumph R",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/rio-bravo.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:09:12+07:00",
+      "id": "327",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html",
+      "title": "Tech Report: How to Use Codex — No Coding Needed",
+      "content_text": "By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her folder. She wrote no code. In a recent development, normal ChatGPT answers in text, and you still copy, paste and format everything yourself. Codex is OpenAI's AI agent for software work: you describe a job in plain words,",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png",
+      "date_published": "2026-12-26T19:25:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "243",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-243.html",
-      "title": "Werwulf Ending’s Potential Connection To The Witch Clarified By Director Robert Eggers",
-      "content_text": "In a recent development, matthew brings more than a decade of experience writing about pop culture, movies, TV shows, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer with a strong track record of speaking with high-profile talent and subject-matter experts. He has conducted interviews with major actors, including Matt Damon, Matthew McConaughey, Bryan Cranston, Ethan Hawke, Jason Su",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/aaron-taylor-johnson-in-werwulf-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:06:47+07:00",
+      "id": "329",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html",
+      "title": "Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling",
+      "content_text": "TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't. Sources indicate that teacher: GPT-4o (closed, text output only). Student: Qwen2.5-1.5B-Instruct. Dataset: 5,000 samples covering math reasoning, code generation, and instruction following. Training: LoRA, rank 64, all linear layers, lr 1e-4, 3 epochs. T",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg",
+      "date_published": "2026-12-26T19:25:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "247",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-fallout-tabletop-set-releasing-june-2027-247.html",
-      "title": "Latest Fallout Tabletop Set Releasing June 2027",
-      "content_text": "Sources indicate that fallout has proven to be an immensely popular IP with the enormous success of the hit Amazon Prime TV series. Indeed, the inception of stated show saw the player count of Fallout 4 skyrocket. It was an unsurprising turn of events considering that fans and newcomers alike are simply hungry for more of its retrofuturism-inspired apocalypse. It also didn't help that they had little else to turn to, as Fallout 4 was the last single-player title released in the series, despite b",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/fallout-meets-dungeons-dragons-end-of-world-rpg.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:00:17+07:00",
+      "id": "318",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html",
+      "title": "Tech Report: Don't Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix",
+      "content_text": "In a recent development, there’s nothing cozier than a wood fire in winter, and sitting in front of the flickering flames is even more enjoyable when you know you can use the leftover wood ash as a soil fix in your garden. Whether you use a wood-burning stove or a fireplace, wood ash can be a useful fertilizer, too. So don't throw wood ash away, thinking it's just another waste product, because there are plenty of popular garden plants that can benefit from it. You can use wood ash in the garden",
+      "image": "https://cdn.mos.cms.futurecdn.net/sCDjTk8AADjn97qTV9ebC3-2000-80.jpg",
+      "date_published": "2026-12-26T19:25:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "245",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/hbos-14-episode-thriller-series-with-stellar-rt-score-is-the-whit-245.html",
-      "title": "HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects",
-      "content_text": "HBO has a neat roster of thriller indicates, and among them is a star-studded series that manages to combine elements of two of HBO's best series to date, The White Lotus and Sharp Objects. HBO has become a synonym for premium TV shows, with a level of consistency that others only hope to achieve. Additionally, its shows tend to go for intriguing concepts more often than not. Sources indicate that some of the best TV indicates of 2026 came from HBO, including both latest series and returning hit",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/celeste-wright-nicole-kidman-sitting-on-a-therapist-s-couch-in-big-little-lies.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:00:17+07:00",
+      "id": "332",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-how-to-test-whether-your-claudemd-is-too-long-332.html",
+      "title": "Breaking: How to Test Whether Your CLAUDE.md Is Too Long",
+      "content_text": "Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down to 13,842. I wanted to know what else I could cut, so I gave Sonnet 5.6 six small tasks, 108 runs in total. With the short file, Claude followed these rules at least as often, and a run cost a third less on average. The",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztctgwy9asi59tkijaw6.png",
+      "date_published": "2026-12-26T19:24:05+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "333",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-fixing-canonicals-redirects-and-sitemaps-in-headles-333.html",
+      "title": "Industry News: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15",
+      "content_text": "In a recent development, A hypothetical scenario worth planning for: a decoupled site introduces fast, then search traffic drops because its pages point crawlers at the wrong host. Decoupling moves metadata rendering from PHP templates into JavaScript, while WordPress keeps generating SEO metadata from the backend. If those backend URLs reach public pages unchanged, crawlers can index the CMS host instead of the frontend. Six pieces need handling on purpose: canonicals, redirects, sitemaps, prev",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwvydn2ynigsksczk3s40.jpg",
+      "date_published": "2026-12-26T19:23:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "238",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-238.html",
-      "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-      "content_text": "By Keithen Drury – Dec 25, 2026 at 11:00PM EST. 10 stocks we like better than Broadcom ›. One organization that's not discussed often enough in terms of its AI potential is Broadcom (AVGO -0.32%). Broadcom has a wide variety of products, but its biggest grower right now is custom AI chips. These could see significant growth over the next few years as companies move to optimize their computing workloads and have more control over the computing unit they get. 2027 is expected to be a banner year f",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5cb18b8eac2f852245ba4d910f011b78b1c78c8f-1280x853.png&w=1200&op=resize",
-      "date_published": "2026-12-26T11:00:02+07:00",
+      "id": "334",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexago-334.html",
+      "title": "Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery",
+      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that dawnCAD CAD Agent is an open-source (MIT OR Apache-2.0) mechanical CAD design agent. You describe a part in millimetres, and the agent writes a DawnCAD ConstructionScript JSON object instead of raw CAD code. A deterministic toolchain validates the script against the shared Pydantic contract (dawn_cad_agent.contracts.construction), compiles it with OpenCascade (cadquery-oc",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkrfewslwg3k6euapx9lv.png",
+      "date_published": "2026-12-26T19:23:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "239",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--239.html",
-      "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
-      "content_text": "By Daniel Sparks – Dec 25, 2026 at 10:52PM EST. 10 stocks we like better than Corning ›. Sources indicate that in 2023, Corning (GLW -1.82%) paid out more in dividends than it generated in non-GAAP (adjusted) free cash flow. During the first nine months of this year, the specialty glass and optical fiber maker generated enough free cash flow to cover its dividend three times over. Why is this particularly interesting going into 2027? Well, getting the dividend to consume a smaller portion of Cor",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ce2ce45dabd4633cce1df32dda91afe293c8be0-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T10:52:02+07:00",
+      "id": "335",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html",
+      "title": "How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)",
+      "content_text": "This guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor PPC Ads (No Login), so I'm the one who gets paid when it runs. Every row count, format breakdown and field below is from live runs on 2026-12-18, 2026-12-19 and 2026-12-26 (UTC). Requests are form-encoded f.req=. There is no HTML parsing and no hea",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxeaipict6ji2danhfg87.png",
+      "date_published": "2026-12-26T19:23:13+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "310",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/your-leo-monthly-horoscope-for-january-2027-310.html",
+      "title": "Your Leo Monthly Horoscope for January 2027",
+      "content_text": "According to recent reports, everything might feel like a bit of a grind, Leo. The month begins with the Sun traveling through Capricorn, asking you to hone in on your daily life and habits. Those habits you’ve been meaning to break and keep putting off? Now is the time. You might also take on more responsibilities—either in your personal life or at work—and learn some lessons about setting necessary boundaries in that process. This is not the time to overdo it, even if there’s a lot to do. You ",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/8996eeda-5ba1-4028-ace6-1848ca568077.jpg?crop=1xw:0.5xh;0xw,0.235xh&resize=1200:*",
+      "date_published": "2026-12-26T19:20:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "252",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-252.html",
-      "title": "American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program",
-      "content_text": "United Airlines has named Vasu Raja, the former Chief Commercial Officer of American Airlines, as the upcoming leader of its MileagePlus loyalty program. The appointment was made on Wednesday, December 16 in an internal memo from United Chief Commercial Officer Andrew Nocella, as first reported by CNBC. Raja's new title is Head of Loyalty and Personalization, effective immediately, and he reports directly to Nocella. Raja replaces Jarad Fisher, who moves into a new role focused on renewing Unite",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2747366765-enhanced_cropped.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:50:16+07:00",
+      "id": "320",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--320.html",
+      "title": "A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee",
+      "content_text": "Before you hire a tax preparer, look up their credentials in the IRS’s free directory and ask what they charge. Walk away from anyone who won’t sign your return, wants a share of your refund, or offers to have it sent to their own account. Sources indicate that when a paid tax preparer gets your return wrong, you owe any extra tax, not the preparer. The IRS holds you accountable for every item on the return. According to recent reports, in most states, all it takes to charge for doing returns is",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/tax-preparer-pen-signature-price-tag.webp",
+      "date_published": "2026-12-26T19:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "248",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/netflixs-new-6-part-thriller-is-taking-over-harlan-cobens-new-yea-248.html",
-      "title": "Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot",
-      "content_text": "According to recent reports, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-twin-netflix-miniseries-07.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:50:12+07:00",
+      "id": "291",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-291.html",
+      "title": "5 Masterpiece Fantasy Books Better Than Their TV Adaptations",
+      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/w_203_unit_04736_rt.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:16:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "250",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-japan-china-automotive-venture-sets-ev-kei-car-for-20-250.html",
-      "title": "Tech Report: Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
-      "content_text": "CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. Recent findings suggest that EMT Co., which operates the EMTA brand, opened a teaser website on Dec. 25 showing the front end of its first electric vehicle. The manufacturer will unveil the vehicle’s name, design, product concept and principal features at Tokyo Auto Salon 202",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/EMTACamo.webp",
-      "date_published": "2026-12-26T10:46:00+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "249",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--249.html",
-      "title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
-      "content_text": "Recent findings suggest that in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole latest world of cinema. One of the longest-running",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/baywatch-4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:40:12+07:00",
+      "id": "283",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-283.html",
+      "title": "Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends",
+      "content_text": "By Stefon Walters – Dec 26, 2026 at 7:16AM EST. 10 stocks we like better than Target ›. Sources indicate that although Target's (TGT -1.52%) stock is up over 64% this year (as of Dec. 22), an underrated part of investing in it is its dividend. With a 2.9% dividend yield, it's one of the higher-yielding stocks in the S&P 500. It's also nearly three times the yield you'd receive from an S&P 500 exchange-traded fund (ETF). Right now, Target's annualized dividend is $4.64 per share, so to receive $1",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F322a53e69f12e44a0332df3ad49a6cb731b6cbba-1280x720.png&w=1200&op=resize",
+      "date_published": "2026-12-26T19:16:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "224",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/if-venus-ever-had-oceans-its-own-atmosphere-may-have-helped-boil--224.html",
-      "title": "If Venus ever had oceans, its own atmosphere may have helped boil them away",
-      "content_text": "Latest simulations suggest that if Venus once had oceans, tides in its atmosphere may have sped up its spin and weakened the clouds that kept it cool. Sources indicate that why did Venus turn out so hot when it’s nearly the same size as Earth? Part of the answer may be how fast the planet turned. If young Venus ever had oceans, a newly introduced study suggests, its spin slowly picked up speed. As it did, the planet lost the thick clouds that had kept it cool, and the water boiled away. In the s",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/25172824/Venus-oceans.jpg",
-      "date_published": "2026-12-26T05:28:37+07:00",
+      "id": "299",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/best-deals-on-gaming-laptops-299.html",
+      "title": "Best deals on gaming laptops",
+      "content_text": "As we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be found for the discerning shopper. Sources indicate that below, we've curated a selection of the best gaming laptop deals we've spotted online at different price levels. Remember that this list isn't exhaustive, but these are the gaming laptop dea",
+      "image": "https://cdn.mos.cms.futurecdn.net/g9z5AxmPWDfZuwquynZPyP-1920-80.jpg",
+      "date_published": "2026-12-26T19:15:06+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "311",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/your-cancer-monthly-horoscope-for-january-2027-311.html",
+      "title": "Your Cancer Monthly Horoscope for January 2027",
+      "content_text": "It has been revealed that you’re focused on the people in your life who make you feel complete, Cancer! The month starts out with the Sun moving through Capricorn, shining a light on your closest relationships. Singles might take dating more seriously and couples are focused on investing energy into their connection—whether it’s hashing out issues or dreaming up future plans. This can also be a busy time for collaborations and upcoming contracts in your life, people are drawn to your talent! It’",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/942dda1d-1b6e-488f-9b20-a35b67a9eec7.jpg?crop=1xw:0.5xh;0xw,0.282xh&resize=1200:*",
+      "date_published": "2026-12-26T19:15:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "195",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-gary-trent-jr-expected-to-be-released-by-bucks-after-nba-195.html",
-      "title": "Breaking: Gary Trent Jr. expected to be released by Bucks after NBA punishment, will sign with Blazers, per report",
-      "content_text": "It has been revealed that the Milwaukee Bucks have terminated Gary Trent Jr.'s contract, the team announced Friday. Trent's release comes after an NBA investigation into cap circumvention regarding the four-year, $64 million deal he signed to return to the Bucks this summer resulted in massive penalties for the franchise. The Bucks were fined $15 million, lost their 2031 and 2032 first-round draft picks and will be forced to keep Trent's full contract amount on their cap sheet as dead money for ",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/25/cca6f501-0c32-4eba-b3f0-c15fa27f38b7/thumbnail/1200x675/20b82f3401123260c9c53ca324cabbe9/trent-getty-2.png",
-      "date_published": "2026-12-26T05:26:00+07:00",
+      "id": "330",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-330.html",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "content_text": "In a recent development, alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU, a licensed feature typically relegated to enterprise cards, for free. Courbot called Rasmusson’s email “nonsensical LLM word salad,” and the latter replied by saying there’s a conflict of interest f",
+      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg",
+      "date_published": "2026-12-26T19:15:00+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "AI & Tech"
       ]
     },
     {
-      "id": "227",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/check-a-model-grant-payload-before-the-editor-defaults-it-227.html",
-      "title": "Check a Model Grant Payload Before the Editor Defaults It",
-      "content_text": "It has been revealed that A hand-edited model authorization payload can pass validation even when one of its list keys never arrives. If the consumer then replaces missing lists with [], an intentional empty list and a misspelled key become impossible to tell apart from the loaded fields alone. The workable takeaway is narrow: treat the payload as an object with required list properties, close that object to unexpected property names, and verify the expected editor state by hand before sending a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6zjtf5aactddi6xn3uu.png",
-      "date_published": "2026-12-26T05:24:22+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "228",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/neutrino-2-local-reasoning-engines-and-apple-silicon-optimization-228.html",
-      "title": "Neutrino-2: Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows",
-      "content_text": "TL;DR Fermion Research released Neutrino-2, packing a compressed reasoning model into 4.8 GB for local execution. Inferrax introduced an open inference engine for Apple Silicon, dramatically cutting memory footprints for Mixture-of-Experts architectures. Meanwhile, new research demonstrates Claude formalizing advanced quantum topology in Lean. Local inference has shifted from a theoretical exercise into an everyday developer utility. With new engines explicitly designed for consumer hardware and",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2FnNwGGdtj%2Fproject-news-cover-e0024ff1781a.png",
-      "date_published": "2026-12-26T05:23:51+07:00",
+      "id": "286",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/5-ways-to-optimize-your-latest-apple-watch-for-sleep-tracking-to--286.html",
+      "title": "5 ways to optimize your latest Apple watch for sleep tracking — to make sure your sleep score is accurate",
+      "content_text": "It has been revealed that unwrapped an Apple Watch this Christmas and heading into the new year with serious health goals? You're in the right place. As well as looking at how you can get the most out of Apple Watch sleep and health data here, we've also got advice from two sleep experts. Industry observers note that the Apple Watch 12 ranks among the best sleep trackers you can buy in 2026, according to our tech reviewers. By day its going to count your steps, log your workouts, and send vital ",
+      "image": "https://cdn.mos.cms.futurecdn.net/ikuhFezZHepk9UscDYxBPo-1920-80.jpg",
+      "date_published": "2026-12-26T19:15:00+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
+      ]
+    },
+    {
+      "id": "278",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--278.html",
+      "title": "Premier League form table updated ahead of 17th round of 2026-27 EPL matches",
+      "content_text": "This is how the Premier League form table looks ahead of the seventeenth round of EPL matches, which include Newcastle United v Manchester City. Matthias Jaissle and his Newcastle United team are in action on Saturday. An 8pm kick-off at St James’ Park. Newcastle United facing Manchester City. The visitors arrive at a point in time when they are making more headlines for events off the pitch, than on it. Premier League form table on the morning of Saturday 26 December 2026. The last six PL resul",
+      "image": "https://www.themag.co.uk/assets/pre-match-manchester-united-december-2026-newcastle-nufc.jpg",
+      "date_published": "2026-12-26T19:11:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "312",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/your-gemini-monthly-horoscope-for-january-2027-312.html",
+      "title": "Your Gemini Monthly Horoscope for January 2027",
+      "content_text": "Industry observers note that it’s time to feel the feelings you’ve avoided, Gemini! The month begins with the Sun moving through Capricorn, exposing some fears, guilt, shame, and worries that you tend to repress or skip over. This is a season of engaging with the parts of yourself you’d rather ignore, but also knowing that you’re investing in your future and allowing healing to take place. Certain relationships can grow deeper as you explore trust and intimacy in latest ways, and the theme of re",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/71a36d1b-dfde-4e32-a598-e3f29c0eebf9.jpg?crop=1xw:0.5xh;0xw,0.248xh&resize=1200:*",
+      "date_published": "2026-12-26T19:10:03+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "284",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-would-you-pay-9x-sales-for-a-defense-stock-because-th-284.html",
+      "title": "Tech Report: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
+      "content_text": "By Rich Smith – Dec 26, 2026 at 7:07AM EST. It's a strange time to be a defense investor in the second quarter of the 21st century. Industry observers note that for the longest time -- basically from the fall of the Soviet Union to a week before Tuesday -- defense investing was simple. Post-Cold War consolidation reduced the number of massive defense prime contractors to a mere handful. If you knew Boeing, General Dynamics, Huntington Ingalls, Lockheed Martin, and Northrop Grumman, you basically",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecebe7edaf47f796adb480914c54a18530c83f11-5500x3500.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T19:07:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "319",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-how-long-do-you-have-to-return-that-outdoor-gift-a-quick-319.html",
+      "title": "Breaking: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.",
+      "content_text": "Industry observers note that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. An REI store in Long Island (Photo: \tNewsday LLC / Contributor via Getty). According to recent reports, we’ll be the first to acknowledge that shopping for a hiker is a hard thing to do—especially for people who don’t hike. Between constantly evolving categories, like tents and shoes, an",
+      "image": "https://cdn.backpacker.com/wp-content/uploads/2024/11/REI-long-island.jpg",
+      "date_published": "2026-12-26T19:05:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "313",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/your-taurus-monthly-horoscope-for-january-2027-313.html",
+      "title": "Your Taurus Monthly Horoscope for January 2027",
+      "content_text": "You’re craving more novelty in your life, Taurus! The month starts out with the Sun moving through Capricorn, reminding you that the sky is the limit. You’re in a more curious mood, and this is a great time to finally dust off the books collecting dust on your nightstand and commit to soaking up fresh information. You’re craving new experiences, adventures and vistas, so follow your curiosities and let the Universe bring breakthroughs when you’re trying, or learning, something new. Conversations",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/38d30cd1-c1b8-48db-9bfe-efa272989088.jpg?crop=1xw:0.5xh;0xw,0.217xh&resize=1200:*",
+      "date_published": "2026-12-26T19:05:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "304",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/7-muscle-cars-with-6-cylinder-engines-304.html",
+      "title": "7 Muscle Cars With 6-Cylinder Engines",
+      "content_text": "It has been revealed that in the American automotive consciousness, talk of muscle cars is dominated by veneration for the beloved V8. This isn't without reason. Muscle cars of the day — namely the Fords and Chevys — offered a wide variety of trims and engine options, but the most ferocious ones were V8s that chugged gasoline like it was water and they were dying of thirst. The heyday of muscle cars was also the heyday of major-block V8s and of ringing out every last ounce of power from an engin",
+      "image": "https://www.jalopnik.com/img/gallery/7-muscle-cars-with-6-cylinder-engines/l-intro-1798002342.jpg",
+      "date_published": "2026-12-26T19:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "305",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-united-airlines-co-pilot-incapacitated-captain-call-305.html",
+      "title": "Latest Update: United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’",
+      "content_text": "It has been revealed that “I’m just too busy up here by myself.” That’s what the captain of United Airlines flight 800 told Denver Approach. He was descending through 16,500 feet with 206 people on board. His first officer was incapacitated and he was alone in the cockpit. Meanwhile, according to a Denver Fire dispatch transcript, rescuers on the ground were trying to find out whether the first officer was breathing. The captain couldn’t find another pilot on the Boston to Denver flight, so he b",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2016/10/IMG_1424.jpg",
+      "date_published": "2026-12-26T19:04:34+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "295",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/2027-movies-that-could-break-box-office-records-including-avenger-295.html",
+      "title": "2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars",
+      "content_text": "In a recent development, 2026 was a massive year for movies, with the likes of The Mandalorian and Grogu, Supergirl, and Spider-Man: Brand Newly introduced Day all releasing this past year, the latter of which actually became the highest-grossing movie of all time domestically. Even in light of the negative reviews of Avengers: Doomsday, that movie, too, represented a major blockbuster of 2026—and, notably, one that has a thrilling sequel rolling out in 2027. According to recent reports, in fact",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-lord-of-the-rings-gollum.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "293",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-5-best-disney-tv-shows-of-2026-293.html",
+      "title": "Industry News: 5 Best Disney+ TV Shows Of 2026",
+      "content_text": "In a recent development, it's been a major year for Disney+. Though there are fewer purely Disney+ originals than on other platforms like Netflix and Prime Video, major franchises like Star Wars and Marvel have continued to test the limits of their creative boundaries in 2026, releasing brand-new series that showcase the best of what these fantastical worlds have to offer, experimenting with genres, characters, and formats. Industry observers note that from political citywide unrest to powerful ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-bettany-as-vision-in-visionquest.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "290",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-290.html",
+      "title": "Pokémon Winds & Waves Starter Evolution Clues Leaked",
+      "content_text": "Sources indicate that the reveal of Pokémon Winds and Waves was probably the most exciting part of the franchise's 30th anniversary celebrations, and there was certainly some stiff competition in that regard. TCG fans were very well serviced with their specific set, while there have been a myriad of physical releases and other products for fans to mark the occasion. Sources indicate that all of that aside, the upcoming release of Winds and Waves is a huge moment for Pokémon as a whole for a numb",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/pokemon.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "302",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-bitcoin-etf-inflows-return-with-record-short-intere-302.html",
+      "title": "Latest Update: Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "content_text": "US spot Bitcoin ETFs saw weekly net withdrawals erased on Christmas Eve as Bitcoin recovered toward $50,000. According to recent reports, the 12 funds attracted $281.7 million on Dec. 24, reversing $274.1 million in net withdrawals over the preceding three sessions and leaving them with $7.6 million in weekly inflows. Industry observers note that fidelity's FBTC led Thursday's inflows with $140.8 million, followed by BlackRock's IBIT with $135.7 million, according to Farside Investors. Bitwise's",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-christmas-inflows.webp",
+      "date_published": "2026-12-26T19:00:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "324",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/how-a-19th-century-farmer-photographed-the-first-ever-snowflake-324.html",
+      "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
+      "content_text": "Photography has unlocked so many of life’s secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the “Snowflake Man.”. Born in 1865, Bentley was an American farmer from Jericho, Vermont, who was obsessed with the weather and, in particular, snowflakes. Unable to attend school because the dairy farm he lived on was too remote, he relied on his mother, who instilled in him a love of learning. According to a recent Guinness World Recor",
+      "image": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
+      "date_published": "2026-12-26T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]

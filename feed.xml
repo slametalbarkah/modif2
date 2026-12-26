@@ -8,218 +8,218 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:41:37 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 11:41:37 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:30:42 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 19:30:42 +0700</pubDate>
     
         <item>
-            <title>Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-253.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-253.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:36:07 +0700</pubDate>
-            <description>According to recent reports, fundingArb Terminal is live at https://stark-funding-arb.pages.dev. It pulls current perpetual funding rates from six venues, puts them on the same hourly basis, and ranks the delta-neutral pairs: long the perp on the venue paying the lowest (or most ...</description>
+            <title>Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:59 +0700</pubDate>
+            <description>The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves to...</description>
         </item>
         <item>
-            <title>Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/building-a-live-ink-mainnet-radar-on-cloudflare-pages-inside-the--254.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/building-a-live-ink-mainnet-radar-on-cloudflare-pages-inside-the--254.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:35:54 +0700</pubDate>
-            <description>Ink Terminal (InkPulse) is live at https://stark-ink-terminal.pages.dev. It reads Ink Mainnet (chain ID 57073) directly from the public RPC and reveals three things: a pool radar across Ink DEXs and launchpads, a feed of large ETH and ERC-20 moves, and a wallet checker that score...</description>
+            <title>Industry News: A review note that states "no fix yet" stops being evidence once its files change</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-a-review-note-that-states-no-fix-yet-stops-being-ev-326.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-a-review-note-that-states-no-fix-yet-stops-being-ev-326.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:46 +0700</pubDate>
+            <description>A code review is a claim about a particular tree. When a review finds a defect, Mishe asks the owning role to record a disposition: fix it, revert it, or explain why it is acceptable. A disposition that says "still present at HEAD; no fix yet" is treated as live knowledge. It sup...</description>
         </item>
         <item>
-            <title>Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-255.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-255.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:35:04 +0700</pubDate>
-            <description>According to recent reports, short answer: cancellation is a state transition, not a delete button. Keep the job record, accept a cancellation request only from a cancellable state, and publish one terminal outcome that the creator UI can verify. For a marketplace auto-tagging li...</description>
+            <title>How long to crack a password? My Mac guessed 16 million a second</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:45 +0700</pubDate>
+            <description>Originally published on tabishapps.com. The test: I measured how many password guesses an Apple M3 Pro Mac can check per second, using a fast hash (MD5), a slow hash (PBKDF2 with 600,000 rounds) and scrypt. Then I worked out how long common password types last. The result: with a...</description>
         </item>
         <item>
-            <title>t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:35:01 +0700</pubDate>
-            <description>Sources indicate that theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. That framing matters. t3os is not a newly introduced Linux distribution. It is...</description>
+            <title>Tech Report: How to Use Codex — No Coding Needed</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:45 +0700</pubDate>
+            <description>By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her fo...</description>
         </item>
         <item>
-            <title>Industry News: How Audio Delay Works: Time, Feedback, and Mix Explained for Developers</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-how-audio-delay-works-time-feedback-and-mix-explain-257.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-how-audio-delay-works-time-feedback-and-mix-explain-257.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:34:49 +0700</pubDate>
-            <description>According to recent reports, delay is one of the simplest audio effects to understand. It is also one of the easiest to build badly. In a recent development, the idea is plain. Take the sound. Wait a short time. Play it again, a little quieter. That is an echo. Three controls dec...</description>
+            <title>Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:36 +0700</pubDate>
+            <description>TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't. Sources indicate that teacher: GPT...</description>
         </item>
         <item>
-            <title>Connected claims: closing the gaps between FNOL and settlement with events</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-258.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-258.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:34:25 +0700</pubDate>
-            <description>By Sukanya Dey, Content Team at Neutrinos. In a recent development, an insurance claim rarely lives in one system. The first notice of loss (FNOL) arrives through a portal or a call centre. The policy sits in a core system. A surveyor works from an app, a repairer sends invoices ...</description>
+            <title>Tech Report: Don't Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:00 +0700</pubDate>
+            <description>In a recent development, there’s nothing cozier than a wood fire in winter, and sitting in front of the flickering flames is even more enjoyable when you know you can use the leftover wood ash as a soil fix in your garden. Whether you use a wood-burning stove or a fireplace, wood...</description>
         </item>
         <item>
-            <title>Low-Latency Workloads with AWS Local Zones &amp; Outposts</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/low-latency-workloads-with-aws-local-zones-outposts-259.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/low-latency-workloads-with-aws-local-zones-outposts-259.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:34:23 +0700</pubDate>
-            <description>Most enterprise applications run comfortably in a standard AWS Region. Yet some workloads simply cannot tolerate a 40–100 ms round trip back to a distant Region—or legally cannot let customer data leave national borders. High-frequency trading, real-time multiplayer gaming, live ...</description>
+            <title>Breaking: How to Test Whether Your CLAUDE.md Is Too Long</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/breaking-how-to-test-whether-your-claudemd-is-too-long-332.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-how-to-test-whether-your-claudemd-is-too-long-332.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:24:05 +0700</pubDate>
+            <description>Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down...</description>
         </item>
         <item>
-            <title>Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M &amp; AudioSet to S3/GCS/R2</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--260.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--260.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:33:55 +0700</pubDate>
-            <description>Published by the FlashData engineering team. Full reference: canonical guide on flashdata.dev. Automated media extraction applies strictly to content you own or hold permission to process. Sources indicate that internVid, HowTo100M, HD-VILA-100M, AudioSet, YouTube-8M, and LAION-B...</description>
+            <title>Industry News: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-fixing-canonicals-redirects-and-sitemaps-in-headles-333.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-fixing-canonicals-redirects-and-sitemaps-in-headles-333.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:23:30 +0700</pubDate>
+            <description>In a recent development, A hypothetical scenario worth planning for: a decoupled site introduces fast, then search traffic drops because its pages point crawlers at the wrong host. Decoupling moves metadata rendering from PHP templates into JavaScript, while WordPress keeps gener...</description>
         </item>
         <item>
-            <title>Routing Algorithms: Distance Vector, Link State, OSPF</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/routing-algorithms-distance-vector-link-state-ospf-261.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/routing-algorithms-distance-vector-link-state-ospf-261.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:33:49 +0700</pubDate>
-            <description>First published on CodeKairo, where the figures in this note are animated step by step. In a recent development, in short: Routing is how a network decides the path packets take from one network to another. Routers build routing tables, either configured by hand (static routing) ...</description>
+            <title>Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexago-334.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexago-334.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:23:27 +0700</pubDate>
+            <description>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that dawnCAD CAD Agent is an open-source (MIT OR Apache-2.0) mechanical CAD design agent. You describe a part in millimetres, and the agent writes a DawnCAD Co...</description>
         </item>
         <item>
-            <title>10 Darkest Santa Claus Comics</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/10-darkest-santa-claus-comics-240.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/10-darkest-santa-claus-comics-240.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:30:18 +0700</pubDate>
-            <description>Sources indicate that history knows Santa Claus as the warm gift-bearing patron of childhood wonder and yuletide goodwill. But in relatively recent literature, particularly comic books, Santa Claus has been many things. The most common are a brutal Viking warrior, a corrupt dicta...</description>
+            <title>How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:23:13 +0700</pubDate>
+            <description>This guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor PPC Ads (No Login), so I'm t...</description>
         </item>
         <item>
-            <title>Industry News: Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-bozoma-saint-john-returns-to-los-angeles-after-thre-237.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-bozoma-saint-john-returns-to-los-angeles-after-thre-237.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:25:15 +0700</pubDate>
-            <description>Bozoma Saint John has returned to Los Angeles after she fell three stories on her honeymoon and “suffered devastating and severe injuries to [her] entire body.”. It has been revealed that in a video posted to her Instagram Stories on Christmas Eve, the marketing exec and Real Hou...</description>
+            <title>Your Leo Monthly Horoscope for January 2027</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/your-leo-monthly-horoscope-for-january-2027-310.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/your-leo-monthly-horoscope-for-january-2027-310.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:20:03 +0700</pubDate>
+            <description>According to recent reports, everything might feel like a bit of a grind, Leo. The month begins with the Sun traveling through Capricorn, asking you to hone in on your daily life and habits. Those habits you’ve been meaning to break and keep putting off? Now is the time. You migh...</description>
         </item>
         <item>
-            <title>First Boeing 737 MAX Delivered To Brand-Fresh Australian Airline Taking On Qantas &amp; Virgin</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/first-boeing-737-max-delivered-to-brand-fresh-australian-airline--251.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/first-boeing-737-max-delivered-to-brand-fresh-australian-airline--251.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:23:10 +0700</pubDate>
-            <description>Aaron is an aviation and travel journalist with 14 years of experience in the travel and tourism industry. His background spans airport operations, aviation infrastructure, and travel consulting, having worked with global organizations across New Zealand, Europe, and North Americ...</description>
+            <title>A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--320.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--320.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:20:00 +0700</pubDate>
+            <description>Before you hire a tax preparer, look up their credentials in the IRS’s free directory and ask what they charge. Walk away from anyone who won’t sign your return, wants a share of your refund, or offers to have it sent to their own account. Sources indicate that when a paid tax pr...</description>
         </item>
         <item>
-            <title>The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-241.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-241.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:22:12 +0700</pubDate>
-            <description>A good mystery keeps its audience on their toes, slowly unveiling clues and suspects before pulling it all together when the answer's finally revealed. A good comedy knows when to deploy its jokes, waiting until just the right moment to sideswipe a viewer with something that's ut...</description>
+            <title>5 Masterpiece Fantasy Books Better Than Their TV Adaptations</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-291.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-291.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:16:12 +0700</pubDate>
+            <description>Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking n...</description>
         </item>
         <item>
-            <title>Tech Report: Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-apple-tvs-3-season-sci-fi-epic-deserves-a-second-chan-244.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-apple-tvs-3-season-sci-fi-epic-deserves-a-second-chan-244.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:18:12 +0700</pubDate>
-            <description>In a recent development, apple TV in recent years has become the go-to destination for innovative sci-fi series. In addition to Severance and For All Mankind, there was the 2019 series See, which sadly did not get the respect that it deserved. See is a sci-fi weekend binge that r...</description>
+            <title>Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-283.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-283.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:16:01 +0700</pubDate>
+            <description>By Stefon Walters – Dec 26, 2026 at 7:16AM EST. 10 stocks we like better than Target ›. Sources indicate that although Target's (TGT -1.52%) stock is up over 64% this year (as of Dec. 22), an underrated part of investing in it is its dividend. With a 2.9% dividend yield, it's one...</description>
         </item>
         <item>
-            <title>25 Years Later, Toonami's Most Underrated Mech Anime Is Aging Better Than Fine Wine</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-242.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-242.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:15:17 +0700</pubDate>
-            <description>Industry observers note that toonami's earliest years of success as a specialized Cartoon Network block may have been defined by a pair of massive shonen and shojo anime with Dragon Ball Z and Sailor Moon, but it also rapidly carved a mecha niche for those craving action featurin...</description>
+            <title>Best deals on gaming laptops</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/best-deals-on-gaming-laptops-299.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/best-deals-on-gaming-laptops-299.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:06 +0700</pubDate>
+            <description>As we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be found for the discerning s...</description>
         </item>
         <item>
-            <title>Billionaire Who Confessed Love Child In Newspaper Just Paid His Ex-Wife $707 Million In A Single Day</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-262.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-262.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:15:00 +0700</pubDate>
-            <description>South Korea's Supreme Court on Thursday ordered Chey Tae-won, the billionaire chairman of the group behind AI memory giant SK Hynix, to pay his ex-wife 944 billion won, or $707 million, in cash. He paid the whole thing the same day. Sources indicate that the ruling carried 5% ann...</description>
+            <title>Your Cancer Monthly Horoscope for January 2027</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/your-cancer-monthly-horoscope-for-january-2027-311.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/your-cancer-monthly-horoscope-for-january-2027-311.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:03 +0700</pubDate>
+            <description>It has been revealed that you’re focused on the people in your life who make you feel complete, Cancer! The month starts out with the Sun moving through Capricorn, shining a light on your closest relationships. Singles might take dating more seriously and couples are focused on i...</description>
         </item>
         <item>
-            <title>Breaking: Prime Video Officially Says Goodbye to John Wayne's Masterpiece Western Epic 'Red River'</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/breaking-prime-video-officially-says-goodbye-to-john-waynes-maste-246.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-prime-video-officially-says-goodbye-to-john-waynes-maste-246.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:09:12 +0700</pubDate>
-            <description>Classic Westerns are having a moment these days, as older audiences flock back to the horse operas of their youth and younger generations seek out the romance and excitement from these fictitious accounts of America's mythic past — and John Wayne continues to be the face of the g...</description>
+            <title>Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-330.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-330.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
+            <description>In a recent development, alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) s...</description>
         </item>
         <item>
-            <title>Werwulf Ending’s Potential Connection To The Witch Clarified By Director Robert Eggers</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-243.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-243.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:06:47 +0700</pubDate>
-            <description>In a recent development, matthew brings more than a decade of experience writing about pop culture, movies, TV shows, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer...</description>
+            <title>5 ways to optimize your latest Apple watch for sleep tracking — to make sure your sleep score is accurate</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/5-ways-to-optimize-your-latest-apple-watch-for-sleep-tracking-to--286.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/5-ways-to-optimize-your-latest-apple-watch-for-sleep-tracking-to--286.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
+            <description>It has been revealed that unwrapped an Apple Watch this Christmas and heading into the new year with serious health goals? You're in the right place. As well as looking at how you can get the most out of Apple Watch sleep and health data here, we've also got advice from two sleep...</description>
         </item>
         <item>
-            <title>Latest Fallout Tabletop Set Releasing June 2027</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/latest-fallout-tabletop-set-releasing-june-2027-247.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/latest-fallout-tabletop-set-releasing-june-2027-247.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:00:17 +0700</pubDate>
-            <description>Sources indicate that fallout has proven to be an immensely popular IP with the enormous success of the hit Amazon Prime TV series. Indeed, the inception of stated show saw the player count of Fallout 4 skyrocket. It was an unsurprising turn of events considering that fans and ne...</description>
+            <title>Premier League form table updated ahead of 17th round of 2026-27 EPL matches</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--278.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--278.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:11:26 +0700</pubDate>
+            <description>This is how the Premier League form table looks ahead of the seventeenth round of EPL matches, which include Newcastle United v Manchester City. Matthias Jaissle and his Newcastle United team are in action on Saturday. An 8pm kick-off at St James’ Park. Newcastle United facing Ma...</description>
         </item>
         <item>
-            <title>HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/hbos-14-episode-thriller-series-with-stellar-rt-score-is-the-whit-245.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/hbos-14-episode-thriller-series-with-stellar-rt-score-is-the-whit-245.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:00:17 +0700</pubDate>
-            <description>HBO has a neat roster of thriller indicates, and among them is a star-studded series that manages to combine elements of two of HBO's best series to date, The White Lotus and Sharp Objects. HBO has become a synonym for premium TV shows, with a level of consistency that others onl...</description>
+            <title>Your Gemini Monthly Horoscope for January 2027</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/your-gemini-monthly-horoscope-for-january-2027-312.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/your-gemini-monthly-horoscope-for-january-2027-312.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:10:03 +0700</pubDate>
+            <description>Industry observers note that it’s time to feel the feelings you’ve avoided, Gemini! The month begins with the Sun moving through Capricorn, exposing some fears, guilt, shame, and worries that you tend to repress or skip over. This is a season of engaging with the parts of yoursel...</description>
         </item>
         <item>
-            <title>2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-238.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-238.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:00:02 +0700</pubDate>
-            <description>By Keithen Drury – Dec 25, 2026 at 11:00PM EST. 10 stocks we like better than Broadcom ›. One organization that's not discussed often enough in terms of its AI potential is Broadcom (AVGO -0.32%). Broadcom has a wide variety of products, but its biggest grower right now is custom...</description>
+            <title>Tech Report: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-would-you-pay-9x-sales-for-a-defense-stock-because-th-284.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-would-you-pay-9x-sales-for-a-defense-stock-because-th-284.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:07:01 +0700</pubDate>
+            <description>By Rich Smith – Dec 26, 2026 at 7:07AM EST. It's a strange time to be a defense investor in the second quarter of the 21st century. Industry observers note that for the longest time -- basically from the fall of the Soviet Union to a week before Tuesday -- defense investing was s...</description>
         </item>
         <item>
-            <title>Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--239.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--239.html</guid>
-            <pubDate>Sat, 26 Dec 2026 10:52:02 +0700</pubDate>
-            <description>By Daniel Sparks – Dec 25, 2026 at 10:52PM EST. 10 stocks we like better than Corning ›. Sources indicate that in 2023, Corning (GLW -1.82%) paid out more in dividends than it generated in non-GAAP (adjusted) free cash flow. During the first nine months of this year, the specialt...</description>
+            <title>Breaking: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/breaking-how-long-do-you-have-to-return-that-outdoor-gift-a-quick-319.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-how-long-do-you-have-to-return-that-outdoor-gift-a-quick-319.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:05:12 +0700</pubDate>
+            <description>Industry observers note that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. An REI store in Long Island (Photo: 	Newsday LLC / Contributor via G...</description>
         </item>
         <item>
-            <title>American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-252.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-252.html</guid>
-            <pubDate>Sat, 26 Dec 2026 10:50:16 +0700</pubDate>
-            <description>United Airlines has named Vasu Raja, the former Chief Commercial Officer of American Airlines, as the upcoming leader of its MileagePlus loyalty program. The appointment was made on Wednesday, December 16 in an internal memo from United Chief Commercial Officer Andrew Nocella, as...</description>
+            <title>Your Taurus Monthly Horoscope for January 2027</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/your-taurus-monthly-horoscope-for-january-2027-313.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/your-taurus-monthly-horoscope-for-january-2027-313.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:05:03 +0700</pubDate>
+            <description>You’re craving more novelty in your life, Taurus! The month starts out with the Sun moving through Capricorn, reminding you that the sky is the limit. You’re in a more curious mood, and this is a great time to finally dust off the books collecting dust on your nightstand and comm...</description>
         </item>
         <item>
-            <title>Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/netflixs-new-6-part-thriller-is-taking-over-harlan-cobens-new-yea-248.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/netflixs-new-6-part-thriller-is-taking-over-harlan-cobens-new-yea-248.html</guid>
-            <pubDate>Sat, 26 Dec 2026 10:50:12 +0700</pubDate>
-            <description>According to recent reports, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exc...</description>
+            <title>7 Muscle Cars With 6-Cylinder Engines</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/7-muscle-cars-with-6-cylinder-engines-304.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/7-muscle-cars-with-6-cylinder-engines-304.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:05:00 +0700</pubDate>
+            <description>It has been revealed that in the American automotive consciousness, talk of muscle cars is dominated by veneration for the beloved V8. This isn't without reason. Muscle cars of the day — namely the Fords and Chevys — offered a wide variety of trims and engine options, but the mos...</description>
         </item>
         <item>
-            <title>Tech Report: Japan-China Automotive Venture Sets EV Kei Car for 2027 launch</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-japan-china-automotive-venture-sets-ev-kei-car-for-20-250.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-japan-china-automotive-venture-sets-ev-kei-car-for-20-250.html</guid>
-            <pubDate>Sat, 26 Dec 2026 10:46:00 +0700</pubDate>
-            <description>CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. Recent findings suggest that EMT Co., which operates the...</description>
+            <title>Latest Update: United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-united-airlines-co-pilot-incapacitated-captain-call-305.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-united-airlines-co-pilot-incapacitated-captain-call-305.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:04:34 +0700</pubDate>
+            <description>It has been revealed that “I’m just too busy up here by myself.” That’s what the captain of United Airlines flight 800 told Denver Approach. He was descending through 16,500 feet with 206 people on board. His first officer was incapacitated and he was alone in the cockpit. Meanwh...</description>
         </item>
         <item>
-            <title>'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--249.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--249.html</guid>
-            <pubDate>Sat, 26 Dec 2026 10:40:12 +0700</pubDate>
-            <description>Recent findings suggest that in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance s...</description>
+            <title>2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/2027-movies-that-could-break-box-office-records-including-avenger-295.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/2027-movies-that-could-break-box-office-records-including-avenger-295.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:01:18 +0700</pubDate>
+            <description>In a recent development, 2026 was a massive year for movies, with the likes of The Mandalorian and Grogu, Supergirl, and Spider-Man: Brand Newly introduced Day all releasing this past year, the latter of which actually became the highest-grossing movie of all time domestically. E...</description>
         </item>
         <item>
-            <title>If Venus ever had oceans, its own atmosphere may have helped boil them away</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/if-venus-ever-had-oceans-its-own-atmosphere-may-have-helped-boil--224.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/if-venus-ever-had-oceans-its-own-atmosphere-may-have-helped-boil--224.html</guid>
-            <pubDate>Sat, 26 Dec 2026 05:28:37 +0700</pubDate>
-            <description>Latest simulations suggest that if Venus once had oceans, tides in its atmosphere may have sped up its spin and weakened the clouds that kept it cool. Sources indicate that why did Venus turn out so hot when it’s nearly the same size as Earth? Part of the answer may be how fast t...</description>
+            <title>Industry News: 5 Best Disney+ TV Shows Of 2026</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-5-best-disney-tv-shows-of-2026-293.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-5-best-disney-tv-shows-of-2026-293.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:01:18 +0700</pubDate>
+            <description>In a recent development, it's been a major year for Disney+. Though there are fewer purely Disney+ originals than on other platforms like Netflix and Prime Video, major franchises like Star Wars and Marvel have continued to test the limits of their creative boundaries in 2026, re...</description>
         </item>
         <item>
-            <title>Breaking: Gary Trent Jr. expected to be released by Bucks after NBA punishment, will sign with Blazers, per report</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/breaking-gary-trent-jr-expected-to-be-released-by-bucks-after-nba-195.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-gary-trent-jr-expected-to-be-released-by-bucks-after-nba-195.html</guid>
-            <pubDate>Sat, 26 Dec 2026 05:26:00 +0700</pubDate>
-            <description>It has been revealed that the Milwaukee Bucks have terminated Gary Trent Jr.'s contract, the team announced Friday. Trent's release comes after an NBA investigation into cap circumvention regarding the four-year, $64 million deal he signed to return to the Bucks this summer resul...</description>
+            <title>Pokémon Winds &amp; Waves Starter Evolution Clues Leaked</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-290.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-290.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:01:18 +0700</pubDate>
+            <description>Sources indicate that the reveal of Pokémon Winds and Waves was probably the most exciting part of the franchise's 30th anniversary celebrations, and there was certainly some stiff competition in that regard. TCG fans were very well serviced with their specific set, while there h...</description>
         </item>
         <item>
-            <title>Check a Model Grant Payload Before the Editor Defaults It</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/check-a-model-grant-payload-before-the-editor-defaults-it-227.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/check-a-model-grant-payload-before-the-editor-defaults-it-227.html</guid>
-            <pubDate>Sat, 26 Dec 2026 05:24:22 +0700</pubDate>
-            <description>It has been revealed that A hand-edited model authorization payload can pass validation even when one of its list keys never arrives. If the consumer then replaces missing lists with [], an intentional empty list and a misspelled key become impossible to tell apart from the loade...</description>
+            <title>Latest Update: Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-bitcoin-etf-inflows-return-with-record-short-intere-302.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-bitcoin-etf-inflows-return-with-record-short-intere-302.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:31 +0700</pubDate>
+            <description>US spot Bitcoin ETFs saw weekly net withdrawals erased on Christmas Eve as Bitcoin recovered toward $50,000. According to recent reports, the 12 funds attracted $281.7 million on Dec. 24, reversing $274.1 million in net withdrawals over the preceding three sessions and leaving th...</description>
         </item>
         <item>
-            <title>Neutrino-2: Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows</title>
-            <link>https://slametalbarkah.github.io/modif2/artikel/neutrino-2-local-reasoning-engines-and-apple-silicon-optimization-228.html</link>
-            <guid>https://slametalbarkah.github.io/modif2/artikel/neutrino-2-local-reasoning-engines-and-apple-silicon-optimization-228.html</guid>
-            <pubDate>Sat, 26 Dec 2026 05:23:51 +0700</pubDate>
-            <description>TL;DR Fermion Research released Neutrino-2, packing a compressed reasoning model into 4.8 GB for local execution. Inferrax introduced an open inference engine for Apple Silicon, dramatically cutting memory footprints for Mixture-of-Experts architectures. Meanwhile, new research d...</description>
+            <title>How a 19th-Century Farmer Photographed the First-Ever Snowflake</title>
+            <link>https://slametalbarkah.github.io/modif2/artikel/how-a-19th-century-farmer-photographed-the-first-ever-snowflake-324.html</link>
+            <guid>https://slametalbarkah.github.io/modif2/artikel/how-a-19th-century-farmer-photographed-the-first-ever-snowflake-324.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:18 +0700</pubDate>
+            <description>Photography has unlocked so many of life’s secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the “Snowflake Man.”. Born in 1865, Bentley was an American farmer from Jericho, Vermont, who was obsessed with the wea...</description>
         </item>
 </channel>
 </rss>

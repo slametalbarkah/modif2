@@ -5,9 +5,58 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:41:37 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 11:41:37 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:30:42 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 19:30:42 +0700</pubDate>
     
+            <item>
+                <title>Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:25:59 +0700</pubDate>
+                <description>The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves to...</description>
+            </item>
+            <item>
+                <title>Breaking: How to Test Whether Your CLAUDE.md Is Too Long</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/breaking-how-to-test-whether-your-claudemd-is-too-long-332.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-how-to-test-whether-your-claudemd-is-too-long-332.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:24:05 +0700</pubDate>
+                <description>Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down...</description>
+            </item>
+            <item>
+                <title>How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:23:13 +0700</pubDate>
+                <description>This guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor PPC Ads (No Login), so I'm t...</description>
+            </item>
+            <item>
+                <title>Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-330.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-330.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
+                <description>In a recent development, alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) s...</description>
+            </item>
+            <item>
+                <title>Your Gemini Monthly Horoscope for January 2027</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/your-gemini-monthly-horoscope-for-january-2027-312.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/your-gemini-monthly-horoscope-for-january-2027-312.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:10:03 +0700</pubDate>
+                <description>Industry observers note that it’s time to feel the feelings you’ve avoided, Gemini! The month begins with the Sun moving through Capricorn, exposing some fears, guilt, shame, and worries that you tend to repress or skip over. This is a season of engaging with the parts of yoursel...</description>
+            </item>
+            <item>
+                <title>Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/got-1000-2-magnificent-ai-stocks-to-buy-before-2027-285.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/got-1000-2-magnificent-ai-stocks-to-buy-before-2027-285.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:02 +0700</pubDate>
+                <description>By Patrick Sanders – Dec 26, 2026 at 7:00AM EST. 10 stocks we like better than Amazon ›. This has been a challenging year for artificial intelligence (AI) stocks, as a downturn in the sector has taken a lot of wind out of their sails in the second half of the year. But I believe ...</description>
+            </item>
+            <item>
+                <title>Inflation-weary shoppers turn to AI agents to spot discounts</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-344.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-344.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
+                <description>Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in users of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. It’s midafternoon, and an e-mail lands in your inbox with the subject line “CRUCIAL” and a red siren-light emoji....</description>
+            </item>
             <item>
                 <title>t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html</link>
@@ -63,34 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-sakana-ai-selected-for-nedos-physical-ai-model-deve-174.html</guid>
                 <pubDate>Fri, 25 Dec 2026 19:56:02 +0700</pubDate>
                 <description>Sources indicate that japan’s New Energy and Industrial Technology Development Organization has selected Sakana AI for a research project that will use AI agents to improve the language and world models needed for physical AI, in which systems perceive and act in the real world. ...</description>
-            </item>
-            <item>
-                <title>AI labs’ own safety group adds Nvidia and SpaceX as its role grows</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/ai-labs-own-safety-group-adds-nvidia-and-spacex-as-its-role-grows-120.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/ai-labs-own-safety-group-adds-nvidia-and-spacex-as-its-role-grows-120.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:53:03 +0700</pubDate>
-                <description>Jensen Huang, then Nvidia’s CEO, speaks as President Donald Trump looks on at an ‘Investing in America’ event in the Cross Hall of the White House, 30 April 2025. It has been revealed that nvidia and SpaceX’s AI unit have joined the Frontier Model Forum, the group that big AI com...</description>
-            </item>
-            <item>
-                <title>Industry News: 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-2-bargain-artificial-intelligence-ai-chip-stocks-to-110.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-2-bargain-artificial-intelligence-ai-chip-stocks-to-110.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:44:01 +0700</pubDate>
-                <description>By Adam Levy – Dec 25, 2026 at 7:44AM EST. 10 stocks we like better than Broadcom ›. Semiconductor stocks have had a rough fourth quarter. Growing concerns about the AI build-out, coupled with heightened export controls following reports of Nvidia (NVDA +0.72%) CEO Jensen Huang's...</description>
-            </item>
-            <item>
-                <title>AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar notes</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/ai-agents-posed-as-an-air-force-colonel-on-a-pentagon-site-socrad-124.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/ai-agents-posed-as-an-air-force-colonel-on-a-pentagon-site-socrad-124.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:39:38 +0700</pubDate>
-                <description>The Pentagon, headquarters of the US Department of Defense, in September 2018. AI hacking agents signed up to a Pentagon software platform by pretending to be a US Air Force colonel, according to security firm SOCRadar. The tech giant studied five servers that attackers had left ...</description>
-            </item>
-            <item>
-                <title>Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-econo-180.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-econo-180.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:37:27 +0700</pubDate>
-                <description>In a recent development, congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, AI technology, and more. According to NBC News, President Donald Trump criticized the bill, saying that it would hurt the economy, especially as ...</description>
             </item>
 </channel>
 </rss>

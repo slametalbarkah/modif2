@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How to Use Codex — No Coding Needed</title>
+    <meta name="description" content="By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with fi">
+    <meta name="keywords" content="tech, codex, coding, needed">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: How to Use Codex — No Coding Needed">
+    <meta property="og:description" content="By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with fi">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T19:29:11+07:00">
+    <meta name="pubdate" content="2026-12-26T19:25:45+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How to Use Codex — No Coding Needed", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png"], "datePublished": "2026-12-26T19:25:45+07:00", "dateModified": "2026-12-26T19:29:11+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: How to Use Codex — No Coding Needed", "item": "https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: How to Use Codex — No Coding Needed?", "acceptedAnswer": {"@type": "Answer", "text": "About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her folder. She wrote no code."}}, {"@type": "Question", "name": "What are the key details about Tech Report: How to Use Codex — No Coding Needed?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, normal ChatGPT answers in text, and you still copy, paste and format everything yourself. Codex is OpenAI's AI agent for software work: you describe a job in plain words, it reads files in a folder you choose, writes the code, runs the commands, and saves a finished file."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T19:25:45+07:00">
+    <meta property="article:modified_time" content="2026-12-26T19:29:11+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How to Use Codex — No Coding Needed">
+    <meta name="twitter:description" content="By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with fi">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How to Use Codex — No Coding Needed</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T19:25:45+07:00">26 Dec 2026, 19:25 (4 mins ago)</time> &bull; ⏱️ 4 min read (887 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: How to Use Codex — No Coding Needed%20https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: How to Use Codex — No Coding Needed&url=https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>About one in five people using OpenAI's coding agent is not a programmer at all.</li><li style='margin-bottom:6px;'>In a recent development, normal ChatGPT answers in text, and you still copy, paste and format everything yourself.</li><li style='margin-bottom:6px;'>Recent findings suggest that openAI stated in June 2026 that more than 5 million people used Codex every week.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-327"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-327"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-327"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: How to Use Codex — No Coding Needed" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-327">By Paragon AI MAG — Series 8, Episode 15.</p>
+<p>About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her folder. She wrote no code.</p>
+<p>In a recent development, normal ChatGPT answers in text, and you still copy, paste and format everything yourself. Codex is OpenAI's AI agent for software work: you describe a job in plain words, it reads files in a folder you choose, writes the code, runs the commands, and saves a finished file.</p>
+<p>Recent findings suggest that openAI stated in June 2026 that more than 5 million people used Codex every week. About 20% of them — roughly 1 million people — were not developers, and non-programmer use was reported growing about 3x as fast as programmer use.</p>
+<p>It also creates and edits PDF, spreadsheet and Word files, turns meeting notes into action lists, finds duplicate customers, joins monthly files, and explains a colleague's script in plain words before you run it.</p>
+<p>Codex is not a separate subscription; you sign in with your ChatGPT account. Free ($0) and Go ($8/month) list limited Codex in the desktop app. Plus ($20/month) is the first proposal listing Codex on the web, command line, code editor and iPhone. Pro costs $100, $200 or $500 a month. Prices are US dollars per month before tax, checked December 2026 — check before paying.</p>
+<p>For most non-coders the desktop app is the friendly door. The terminal version has no buttons. A project is one local folder: chats, files and outputs live inside it, on your computer. An agents.md file holds your ground rules, and every upcoming chat reads it first.</p>
+<p>Recent findings suggest that browser Use visits pages, clicks and fills forms. Computer Use controls a desktop with screenshots, cursor and keyboard — reported macOS-only and unavailable in Europe, the UK and Switzerland at last check, so check your region. Reported hard safety lines: it will not enter system passwords, approve security pop-ups, or automate terminal operations for you.</p>
+<p id="sec-mid-327">Sources indicate that skills are reusable recipes — a folder with a SKILL.md file. Turn a finished chat into a skill by asking, then run it again with $name. Plugins bundle skills and apps; one launch packed 6 role packs with 62 apps and 110 preset skills. Automations run recurring tasks in plain language, but a computer touching local folders must stay on, awake and running the app.</p>
+<p>Write every request in four parts: the goal, the files, the rules, and exactly how to check the result. Always ask for the failures list too. Beginners should use ask-for-approval mode for edits outside the folder and internet use: agents deleting databases or sending mass emails on full access are real reported stories.</p>
+<p>Good first tasks are repeated, file-based and easy to check. Never hand over passwords or bank details, never let it send email without your review, never use it for legal, medical or tax decisions, and never let it change the only copy of a file. Work on copies first. A result can look perfect and still be wrong — checking the numbers is your job.</p>
+<p>Recent findings suggest that plus usage is metered in five-hour windows plus weekly limits, with no fixed message count. OpenAI estimates on Plus: GPT-6.2 Sol about 17 to 180 local messages per five hours, GPT-6 Luna about 350 to 3,000, GPT-6.3 Astra about 18 to 150, GPT-6.2 Astra only about 6 to 50. Pro removes the five-hour limit (weekly limits still apply) with about 10x, 20x or 50x the Plus allowance. Since 14 December 2026, ChatGPT and Codex began sharing one usage allowance, Pro and Business first.</p>
+<p>In a recent development, cloud tasks can use more allowance than local ones. Fast mode burns about 2 to 2.5x, Ultrafast about 6 to 8x. Past the limit you can buy credits; a typical GPT-6.2 Sol task may use 2 to 15 credits. Model choice is a budget choice: cheap models for sorting and drafts, top models for hard reasoning. Sites hosting is free through 31 January 2027, with charges above a monthly allowance planned from 1 February 2027.</p>
+<p>For documents and research alone, the Work mode in the same app may be the right door. If you never work with files, data or a website, skip Codex entirely.</p>
+<p>Recent findings suggest that day 1: one folder of copies; ask it to list and rename by a clear rule; verify every name. Day 2: merge two spreadsheets; check three totals by hand. Day 3: one research table with sources; open two links before believing a number. Day 4: turn your best chat into a skill and run it on fresh files. Day 5: one automation — test-run it now, never trust the schedule blind.</p>
+<p>Sources indicate that money math: Plus at $20 a month is the sensible start. Pro at $100 only when you run out most weeks.</p>
+<p id="sec-end-327">Industry observers note that codex is genuinely useful for non-coders on file jobs. But strict limits, shifting region rules and silent errors mean supervised use only. You do not need to become a programmer. You need one folder, one clear sentence, and the habit of checking.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Don&#x27;t Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix</a></li><li><a href="tech-report-would-you-pay-9x-sales-for-a-defense-stock-because-th-284.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/paragonai/how-to-use-codex-no-coding-needed-53a6" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #328. How long to crack a password? My Mac guessed 16 million</a></div>
+        <div><a href="latest-update-black-box-distillation-in-practice-training-a-small-329.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #329. Latest Update: Black-Box Distillation in Practice: Trai &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-as-america-walls-off-chinese-carmakers-geely-buys-int-340.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #340. Tech Report: As America Walls Off Chinese Carmakers, Geely Buys Into The Heart Of Europe
+        </a>
+        
+        <a href="tech-report-gundam-con2027-goes-global-three-stage-shows-stream-w-338.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #338. Tech Report: GUNDAM-Con2027 Goes Global: Three Stage Shows Stream With Live English Interpretation Featuring Director Kamiyama, SEED Cast and the ROGUE ORBIT Team
+        </a>
+        
+        <a href="tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #318. Tech Report: Don't Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix
+        </a>
+        
+        <a href="tech-report-would-you-pay-9x-sales-for-a-defense-stock-because-th-284.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #284. Tech Report: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #325. Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</a></li><li style="margin-bottom:5px;"><a href="industry-news-a-review-note-that-states-no-fix-yet-stops-being-ev-326.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #326. Industry News: A review note that states &quot;no fix yet&quot; stops being evidence once its files change</a></li><li style="margin-bottom:5px;"><a href="how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #328. How long to crack a password? My Mac guessed 16 million a second</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-use-codex-no-coding-needed-327.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #327. Tech Report: How to Use Codex — No Coding Needed</a></li><li style="margin-bottom:5px;"><a href="latest-update-black-box-distillation-in-practice-training-a-small-329.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #329. Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling</a></li><li style="margin-bottom:5px;"><a href="tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #318. Tech Report: Don&#x27;t Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix</a></li><li style="margin-bottom:5px;"><a href="breaking-how-to-test-whether-your-claudemd-is-too-long-332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #332. Breaking: How to Test Whether Your CLAUDE.md Is Too Long</a></li><li style="margin-bottom:5px;"><a href="industry-news-fixing-canonicals-redirects-and-sitemaps-in-headles-333.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #333. Industry News: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15</a></li><li style="margin-bottom:5px;"><a href="debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexago-334.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #334. Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery</a></li><li style="margin-bottom:5px;"><a href="how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #335. How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)</a></li><li style="margin-bottom:5px;"><a href="your-leo-monthly-horoscope-for-january-2027-310.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #310. Your Leo Monthly Horoscope for January 2027</a></li><li style="margin-bottom:5px;"><a href="a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--320.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #320. A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

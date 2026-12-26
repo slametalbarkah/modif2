@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling</title>
+    <meta name="description" content="TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distributi">
+    <meta name="keywords" content="black, distillation, practice, training, small, model">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling">
+    <meta property="og:description" content="TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distributi">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T19:29:12+07:00">
+    <meta name="pubdate" content="2026-12-26T19:25:36+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gaine", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg"], "datePublished": "2026-12-26T19:25:36+07:00", "dateModified": "2026-12-26T19:29:12+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gaine", "item": "https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: Black-Box Distillation in Practice: Training a Small Model on Clo?", "acceptedAnswer": {"@type": "Answer", "text": "TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't."}}, {"@type": "Question", "name": "What are the key details about Latest Update: Black-Box Distillation in Practice: Training a Small Model on Clo?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that teacher: GPT-4o (closed, text output only). Student: Qwen2.5-1.5B-Instruct. Dataset: 5,000 samples covering math reasoning, code generation, and instruction following. Training: LoRA, rank 64, all linear layers, lr 1e-4, 3 epochs."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T19:25:36+07:00">
+    <meta property="article:modified_time" content="2026-12-26T19:29:12+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling">
+    <meta name="twitter:description" content="TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distributi">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T19:25:36+07:00">26 Dec 2026, 19:25 (5 mins ago)</time> &bull; ⏱️ 5 min read (992 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling%20https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling&url=https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks.</li><li style='margin-bottom:6px;'>Sources indicate that teacher: GPT-4o (closed, text output only).</li><li style='margin-bottom:6px;'>This is not a reproduction of white-box distillation.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-329"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-329"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-329"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-329">TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't.</p>
+<p>Sources indicate that teacher: GPT-4o (closed, text output only). Student: Qwen2.5-1.5B-Instruct. Dataset: 5,000 samples covering math reasoning, code generation, and instruction following. Training: LoRA, rank 64, all linear layers, lr 1e-4, 3 epochs.</p>
+<p>This is not a reproduction of white-box distillation. Logits, hidden activations, attention distributions — none of that is available. You have exactly one channel: send a prompt, receive a string.</p>
+<p>- Pitfall 1: Teacher "tone" ≠ teacher "quality.".</p>
+<p>In a black-box setting, the teacher sounds equally confident when it's wrong. White-box gives you distribution entropy as a confidence signal; black-box gives you nothing. My workaround: sample each question 3 times at different temperatures, cluster by similarity, keep high-agreement samples. But the Spearman correlation between agreement rate and correctness was only +0.27 — far weaker than I expected. Consistency voting is a useful filter, not a truth oracle.</p>
+<p>- Pitfall 2: Off-policy exposure bias.</p>
+<p>You SFT the student on teacher-generated text. At training time, every prefix the student sees is teacher-generated. At inference time, the student generates its own prefixes — and once it drifts off the teacher's trajectory, errors compound. In black-box distillation you can't correct this with logits-based on-policy methods. Your only levers are more data or curriculum design (easy samples first, then harder). I chose the latter: instruction following → code → math.</p>
+<p>Industry observers note that **- Pitfall 3: Training template and inference template must match. **This is the sneakiest bug. Plenty of reasoning-distillation notebooks train on a bare template but run inference through the model's chat template. The model is never asked the question it was taught to answer. My fix: training, evaluation, and inference all go through the same template, and loss is computed only on the assistant turn. Without train_on_responses_only, most of your gradient goes into restating the question — which is always given at inference time anyway.</p>
+<p>Industry observers note that internal eval sets, base vs. distilled:.</p>
+<p>Industry observers note that task    Base Qwen2.5-1.5B   Distilled   Delta
+Instruction following (format compliance)   62% 89% +27pp
+Code generation (pass@1, easy)  31% 58% +27pp
+Math reasoning (GSM8K subset)   44% 51% +7pp
+Out-of-distribution instructions (unseen formats)   55% 48% -7pp
+Instruction following and simple code gain the most. Both are "pattern-imitable" tasks. Format, phrasing, structure — the student copies the teacher and scores. Research calls this behavior alignment rather than factual memorization: even with flawed training data, the reasoning pattern can still be inherited.</p>
+<p>Sources indicate that math only moves 7 points. This matches the information ceiling of black-box distillation. Math needs precision in intermediate steps, but text output gives you only the final answer plus a natural-language explanation. Without per-token probability distributions, you can't teach the student where to hesitate. Experiments show a student distilled from GPT-4 text output alone can underperform one distilled from a much smaller white-box teacher.</p>
+<p>According to recent reports, OOD instructions drop 7 points. This is the degradation worth watching. The student excels on formats covered by teacher data, but on unseen instruction structures it has learned to imitate the teacher's style rather than understand the instruction's intent. A Llama-3.2-3B distillation experiment on HuggingFace saw the same thing: GSM8K dropped from 75% to 65% while output length doubled and reflective markers increased — "the style changed, it didn't get better.".</p>
+<p id="sec-mid-329">I ran a control: strip all reasoning chains from the training data, keep only final answers and actions. Train the student on empty reasoning blocks, then enable thinking at inference.</p>
+<p>Recent findings suggest that result: success rate on AppWorld-style tasks rose from 7% to 18% (Qwen3-4B scale). A study distilling action data from Qwen3.6-27B into Qwen3-4B observed the same thing — they call it cross-format transfer: the student learns the teacher's policy from "actions only," thinks in its own style at inference, but its behavior follows the teacher.</p>
+<p>The more aggressive version: append a short summary of the teacher's reasoning after the empty block (not the full CoT). Qwen3-4B on AppWorld climbed from 18% to 35%. Distilling GPT-5.6 Luna's visible output plus reasoning summaries took Qwen3-4B from 7% to 48%, and SWE-bench Verified from 3% to 28%.</p>
+<p>It has been revealed that this suggests something: the ceiling of black-box distillation may not be that you can't get logits — it's that you can't get the teacher's hidden reasoning chain. If the API doesn't even return a reasoning summary, you can only distill actions and the efficiency drops. If it returns a summary (even a partial CoT), distillation efficiency improves markedly.</p>
+<p>GPT-4o pricing: $2.50/M input tokens, $10.00/M output tokens. Generating 5,000 teacher samples at ~500 input tokens and ~800 output tokens each:.</p>
+<p>Input: 5,000 × 500 / 1,000,000 × $2.50 ≈ $6.25.</p>
+<p>Output: 5,000 × 800 / 1,000,000 × $10.00 ≈ $40.00.</p>
+<p>Training: LoRA on Qwen2.5-1.5B, 2–4 hours on a T4 at $1–2/hr = $2–8.</p>
+<p>Recent findings suggest that total around $50. Compare: white-box distillation requires you to host a sufficiently strong teacher (say QwQ-32B), and just running inference on 5,000 samples costs far more in GPU time. Black-box distillation's economic advantage is obvious — the price is information loss.</p>
+<p>Black-box distillation quickly pulls a general small model up to usable levels on specific tasks. Instruction following, format compliance, simple code — the "pattern-imitable" abilities — see 20+ point gains from 5,000 samples, $50, and a few hours of training.</p>
+<p>It cannot replicate the teacher's reasoning depth. Math moves single digits; OOD instructions regress. The more fundamental limit: without per-token uncertainty from the teacher, you can't teach the student when to be careful. Without the hidden reasoning chain, you can only distill visible behavior.</p>
+<p id="sec-end-329">Recent findings suggest that one line to close: Distillation is compression, not copying. Black-box distillation is a stress test of the compression limit.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="2027-movies-that-could-break-box-office-records-including-avenger-295.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars</a></li><li><a href="tis-the-season-where-to-stream-nba-christmas-day-games-118.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">‘Tis the Season: Where to Stream NBA Christmas Day Games</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/ai-spinachlab/black-box-distillation-in-practice-training-a-small-model-on-closed-api-outputs-what-i-gained-4pk7" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-how-to-use-codex-no-coding-needed-327.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #327. Tech Report: How to Use Codex — No Coding Needed</a></div>
+        <div><a href="tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #318. Tech Report: Don&#x27;t Throw Away Fireplace Ash This Christ &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="2027-movies-that-could-break-box-office-records-including-avenger-295.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #295. 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars
+        </a>
+        
+        <a href="polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-231.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #231. Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)
+        </a>
+        
+        <a href="check-a-model-grant-payload-before-the-editor-defaults-it-227.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #227. Check a Model Grant Payload Before the Editor Defaults It
+        </a>
+        
+        <a href="anthropic-delays-its-next-model-six-weeks-after-claude-cracks-pos-181.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #181. Anthropic Delays Its Next Model Six Weeks After Claude Cracks Post-Quantum Math
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #325. Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</a></li><li style="margin-bottom:5px;"><a href="industry-news-a-review-note-that-states-no-fix-yet-stops-being-ev-326.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #326. Industry News: A review note that states &quot;no fix yet&quot; stops being evidence once its files change</a></li><li style="margin-bottom:5px;"><a href="how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #328. How long to crack a password? My Mac guessed 16 million a second</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-use-codex-no-coding-needed-327.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #327. Tech Report: How to Use Codex — No Coding Needed</a></li><li style="margin-bottom:5px;"><a href="latest-update-black-box-distillation-in-practice-training-a-small-329.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #329. Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling</a></li><li style="margin-bottom:5px;"><a href="tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #318. Tech Report: Don&#x27;t Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix</a></li><li style="margin-bottom:5px;"><a href="breaking-how-to-test-whether-your-claudemd-is-too-long-332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #332. Breaking: How to Test Whether Your CLAUDE.md Is Too Long</a></li><li style="margin-bottom:5px;"><a href="industry-news-fixing-canonicals-redirects-and-sitemaps-in-headles-333.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #333. Industry News: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15</a></li><li style="margin-bottom:5px;"><a href="debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexago-334.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #334. Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery</a></li><li style="margin-bottom:5px;"><a href="how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #335. How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)</a></li><li style="margin-bottom:5px;"><a href="your-leo-monthly-horoscope-for-january-2027-310.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #310. Your Leo Monthly Horoscope for January 2027</a></li><li style="margin-bottom:5px;"><a href="a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--320.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #320. A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
