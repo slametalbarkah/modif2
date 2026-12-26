@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:30:42 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 19:30:42 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:27:49 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 04:27:49 +0700</pubDate>
     
+            <item>
+                <title>How to check an x402 endpoint before your AI agent pays it: lessons from 234 paid calls</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-420.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-420.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:23:37 +0700</pubDate>
+                <description>Before your agent pays an x402 endpoint, request it once without paying and compare the price, network and payTo in its 402 with the listing. That catches a lot, but it can't tell you whether the answer you pay for will be right. In a recent development, in October we tested that...</description>
+            </item>
+            <item>
+                <title>Debugging Context Rot &amp; Broken Tool Calls in a Local Ollama AI Agent with Sentry Agent Tracing</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/debugging-context-rot-broken-tool-calls-in-a-local-ollama-ai-agen-421.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/debugging-context-rot-broken-tool-calls-in-a-local-ollama-ai-agen-421.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:22:44 +0700</pubDate>
+                <description>Sentry Agent Tracing Challenge Submission. Sources indicate that releasePulse Agent is a local release and dependency triage assistant. A developer asks it, across a three-turn conversation, to inspect a sample repository (acme-payments-api), check security advisories, read the c...</description>
+            </item>
+            <item>
+                <title>Tech Report: Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-beyond-agent-harnesses-why-reliable-ai-engineering-mu-423.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-beyond-agent-harnesses-why-reliable-ai-engineering-mu-423.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:22:09 +0700</pubDate>
+                <description>It has been revealed that AI coding agents are becoming increasingly capable of planning tasks, modifying repositories, invoking tools, inspecting outputs, and operating across extended execution sessions. Yet reliable engineering cannot be reduced to model capability or agent-ha...</description>
+            </item>
+            <item>
+                <title>Tech Report: Designing Web Interfaces with ChatGPT: A Practical Workflow</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-designing-web-interfaces-with-chatgpt-a-practical-wor-425.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-designing-web-interfaces-with-chatgpt-a-practical-wor-425.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:20:24 +0700</pubDate>
+                <description>ChatGPT does not produce visual raster mockups or design canvas files directly. Instead, it operates across the foundational layers of interface design: information architecture, visual layout specifications, design token generation, and front-end component code. When developers ...</description>
+            </item>
+            <item>
+                <title>Nursing home software PointClickCare confirms a security incident</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-381.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-381.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:14:19 +0700</pubDate>
+                <description>According to recent reports, pointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The organization switched the platform off on Christmas Day. On Saturday, it remarked it was bringing it back in phases, according to its status p...</description>
+            </item>
+            <item>
+                <title>Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a Newly introduced Position in This AI Chip Stock Instead</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-379.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-379.html</guid>
+                <pubDate>Sun, 27 Dec 2026 03:30:02 +0700</pubDate>
+                <description>By Adam Levy – Dec 26, 2026 at 3:30PM EST. 10 stocks we like better than Broadcom ›. Michael Burry surprised investors when he disclosed that he had closed his bearish put options on Nvidia (NVDA +0.72%) and bought long-dated out-of-the-money call options on the stock instead. Bu...</description>
+            </item>
             <item>
                 <title>Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-231.html</guid>
                 <pubDate>Sat, 26 Dec 2026 05:22:06 +0700</pubDate>
                 <description>Industry observers note that UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standar...</description>
-            </item>
-            <item>
-                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--216.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--216.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
-                <description>As we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming services rising, the sci-fi genre ha...</description>
-            </item>
-            <item>
-                <title>Anthropic Delays Its Next Model Six Weeks After Claude Cracks Post-Quantum Math</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/anthropic-delays-its-next-model-six-weeks-after-claude-cracks-pos-181.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/anthropic-delays-its-next-model-six-weeks-after-claude-cracks-pos-181.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>According to recent reports, frontier AI labs rarely give rivals a free head start when model releases sit only months apart. Yet over the first two days of December 2026, Anthropic landed in the center of two interlocking stories about AI capability outrunning safeguards: CEO Da...</description>
-            </item>
-            <item>
-                <title>Tech Report: Salesforce Agentforce explained: AI agents that manage your sales conversations</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-salesforce-agentforce-explained-ai-agents-that-manage-179.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-salesforce-agentforce-explained-ai-agents-that-manage-179.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>The SDR agent replies to your lead at 2 AM. Sales Coach role-plays objections against the live deal data in your CRM. Salesforce runs 32,000 conversations a week with 83% resolution on its own product. Here is how it actually works. In a recent development, it's 2 AM, and your be...</description>
-            </item>
-            <item>
-                <title>AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795-byte-qr-code-178.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795-byte-qr-code-178.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code. Scanning the QR code opens a web page that can speak text with no model download needed. The model, called sanoTTS — “sano” is Nepali for “small” — is only 2,795 bytes and 8,97...</description>
-            </item>
-            <item>
-                <title>Tech Report: All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-all-seos-want-for-christmas-6-more-things-from-google-162.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-all-seos-want-for-christmas-6-more-things-from-google-162.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>At the end of our Thanksgiving article, we asked Google for one thing and gave it until next Thanksgiving. We wanted Search Console to count the clicks from Google’s AI features separately from the rest of our clicks. Five days later, Search Console started to show clicks from AI...</description>
-            </item>
-            <item>
-                <title>Latest Update: Sakana AI Selected for NEDO’s Physical AI Model Development Project</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-sakana-ai-selected-for-nedos-physical-ai-model-deve-174.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-sakana-ai-selected-for-nedos-physical-ai-model-deve-174.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:56:02 +0700</pubDate>
-                <description>Sources indicate that japan’s New Energy and Industrial Technology Development Organization has selected Sakana AI for a research project that will use AI agents to improve the language and world models needed for physical AI, in which systems perceive and act in the real world. ...</description>
             </item>
 </channel>
 </rss>

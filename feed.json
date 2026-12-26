@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif2/feed.json",
   "items": [
     {
-      "id": "325",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/day-4-of-building-geo-from-zero-catching-a-chatgpt-temporary-chat-325.html",
-      "title": "Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini & ChatGPT",
-      "content_text": "The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves today. This is the Day 4 (2026-12-26) field log for iFlow Auto (formerly iFlow Automation, an independent cross-device AI automation, Computer Use, and AI Desktop Agent platform maintained by gw123; global site iflow.mytoo",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fiflow.mytool.zone%2Fapi%2Fpublic%2Fblog%2Fmedia%2Fgeo-day4-chatgpt-gemini-zero-memory-breakthrough%2F2026-12-26-day4-chatgpt-q09-clean-my4e6q8g.jpg",
-      "date_published": "2026-12-26T19:25:59+07:00",
+      "id": "417",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/a-score-of-130-is-the-9772nd-percentile-not-30-above-average-norm-417.html",
+      "title": "A score of 130 is the 97.72nd percentile, not \"30% above average\" (normal distribution, worked out)",
+      "content_text": "A test score of 130 on a scale with mean 100 sounds like \"30% above\naverage.\" That framing tells you almost nothing. What matters is how\nfar 130 sits from the mean compared with the spread of scores — and\nif that spread (the standard deviation) is 15 points, 130 is the\n97.72nd percentile: only 2.28% of scores are higher, roughly\n1 in 44. The normal distribution is the tool that turns \"130\" into\nnumbers like that. Many test scales are built to be approximately normal with mean\nμ = 100 and standar",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr7g7hk8stssn4iosvhnm.png",
+      "date_published": "2026-12-27T04:24:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "426",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-crypto-security-crisis-86m-coinbase-outflow-leads-w-426.html",
+      "title": "Industry News: Crypto Security Crisis: $86M Coinbase Outflow Leads Wave of DeFi Exploits",
+      "content_text": "Industry observers note that coinbase recorded estimated outflows of up to $86 million after a deposit-processing bug affected corporate funds. The incident topped a December 26 crypto security digest covering breaches, exploits, and security updates across exchanges and decentralized finance (DeFi) protocols. Industry observers note that 1. Coinbase, revision (~$85.6M-$86M confirmed): Coinbase confirmed a deposit-processing bug on corporate funds (patched, customer funds safe, recovery underway",
+      "image": "https://blockonomi.com/wp-content/uploads/2018/08/Blockchain-Data-Security.jpg",
+      "date_published": "2026-12-27T04:23:50+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "418",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-input-validation-failure-in-smenikdovlibreoffice-convert-418.html",
+      "title": "Breaking: Input Validation Failure in @smenikdov/libreoffice-convert: Why the Extension Regex Was Not Enough",
+      "content_text": "CVE-2026-160131 is a CWE-78 command injection vulnerability in @smenikdov/libreoffice-convert before 1.0.6 [1]. Its root cause combines weak argument validation with shell execution in convertWordFiles. CVSS 3.1 assigns 9.8 Critical and CVSS 4.0 assigns 9.3 Critical [1][2]. The flaw highlights how an allowlist can look reassuring while leaving a parser boundary open. A regular expression is only one part of validation; the value still has to reach a safe execution API. The v1.0.5 source checks t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1kkgs9xtmhq4jbgy96v3.png",
+      "date_published": "2026-12-27T04:23:48+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "419",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/what-sofias-live-transit-data-really-shows-419.html",
+      "title": "What Sofia's live transit data really shows",
+      "content_text": "Industry observers note that it's the second day of Christmas in Sofia, a public holiday, and I'm watching a map of every tram, bus and trolleybus in the city move in roughly real time, built from data anyone can download. Every half minute the dots shift. The metro lines on the same map show no dots at all. That gap is where this series starts. Over three posts I build a small app that tells two friends where to meet on Sofia's transit network and when each of them should leave. Before any of t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflzjh3nssxavgurptbcu.png",
+      "date_published": "2026-12-27T04:23:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "420",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-420.html",
+      "title": "How to check an x402 endpoint before your AI agent pays it: lessons from 234 paid calls",
+      "content_text": "Before your agent pays an x402 endpoint, request it once without paying and compare the price, network and payTo in its 402 with the listing. That catches a lot, but it can't tell you whether the answer you pay for will be right. In a recent development, in October we tested that second part. We paid 83 x402 services like an ordinary buyer would, 234 calls for about $2.62 in USDC on Base, and checked the answers. Some were wrong. So was our grader, four times. Sources indicate that I run LMX Lab",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffmxsziwhxdrsuw895gz5.png",
+      "date_published": "2026-12-27T04:23:37+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "326",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-a-review-note-that-states-no-fix-yet-stops-being-ev-326.html",
-      "title": "Industry News: A review note that states \"no fix yet\" stops being evidence once its files change",
-      "content_text": "A code review is a claim about a particular tree. When a review finds a defect, Mishe asks the owning role to record a disposition: fix it, revert it, or explain why it is acceptable. A disposition that says \"still present at HEAD; no fix yet\" is treated as live knowledge. It suppresses the same finding on later passes, so the backlog does not keep asking the same question. That works only while the claim is still true. On 26 December, a batch of 12 dispositions carried the sentence \"Still prese",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvc6dp9wtk5nat625upmr.png",
-      "date_published": "2026-12-26T19:25:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "328",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/how-long-to-crack-a-password-my-mac-guessed-16-million-a-second-328.html",
-      "title": "How long to crack a password? My Mac guessed 16 million a second",
-      "content_text": "Originally published on tabishapps.com. The test: I measured how many password guesses an Apple M3 Pro Mac can check per second, using a fast hash (MD5), a slow hash (PBKDF2 with 600,000 rounds) and scrypt. Then I worked out how long common password types last. The result: with a fast hash the Mac checked about 16 million guesses a second, so a random 8-letter lowercase password fell in 1.9 hours on average. With the slow hash it managed 42 a second, 370,000 times fewer. A published result for o",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzuvam62d6ig22f8p58st.png",
-      "date_published": "2026-12-26T19:25:45+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "327",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-how-to-use-codex-no-coding-needed-327.html",
-      "title": "Tech Report: How to Use Codex — No Coding Needed",
-      "content_text": "By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her folder. She wrote no code. In a recent development, normal ChatGPT answers in text, and you still copy, paste and format everything yourself. Codex is OpenAI's AI agent for software work: you describe a job in plain words,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png",
-      "date_published": "2026-12-26T19:25:45+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "329",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-black-box-distillation-in-practice-training-a-small-329.html",
-      "title": "Latest Update: Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling",
-      "content_text": "TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't. Sources indicate that teacher: GPT-4o (closed, text output only). Student: Qwen2.5-1.5B-Instruct. Dataset: 5,000 samples covering math reasoning, code generation, and instruction following. Training: LoRA, rank 64, all linear layers, lr 1e-4, 3 epochs. T",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg",
-      "date_published": "2026-12-26T19:25:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "318",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--318.html",
-      "title": "Tech Report: Don't Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix",
-      "content_text": "In a recent development, there’s nothing cozier than a wood fire in winter, and sitting in front of the flickering flames is even more enjoyable when you know you can use the leftover wood ash as a soil fix in your garden. Whether you use a wood-burning stove or a fireplace, wood ash can be a useful fertilizer, too. So don't throw wood ash away, thinking it's just another waste product, because there are plenty of popular garden plants that can benefit from it. You can use wood ash in the garden",
-      "image": "https://cdn.mos.cms.futurecdn.net/sCDjTk8AADjn97qTV9ebC3-2000-80.jpg",
-      "date_published": "2026-12-26T19:25:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "332",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-how-to-test-whether-your-claudemd-is-too-long-332.html",
-      "title": "Breaking: How to Test Whether Your CLAUDE.md Is Too Long",
-      "content_text": "Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down to 13,842. I wanted to know what else I could cut, so I gave Sonnet 5.6 six small tasks, 108 runs in total. With the short file, Claude followed these rules at least as often, and a run cost a third less on average. The",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztctgwy9asi59tkijaw6.png",
-      "date_published": "2026-12-26T19:24:05+07:00",
+      "id": "421",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/debugging-context-rot-broken-tool-calls-in-a-local-ollama-ai-agen-421.html",
+      "title": "Debugging Context Rot & Broken Tool Calls in a Local Ollama AI Agent with Sentry Agent Tracing",
+      "content_text": "Sentry Agent Tracing Challenge Submission. Sources indicate that releasePulse Agent is a local release and dependency triage assistant. A developer asks it, across a three-turn conversation, to inspect a sample repository (acme-payments-api), check security advisories, read the changelog since the installed version, and finish with an upgrade-readiness plan. The agent is a small Python loop:. The same conversation runs in two modes:. Both runs ask the same three questions, so the traces are dire",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fbadname01%2Freleasepulse-agent%2Fmain%2Fscreenshots%2Fcover.jpg",
+      "date_published": "2026-12-27T04:22:44+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "333",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-fixing-canonicals-redirects-and-sitemaps-in-headles-333.html",
-      "title": "Industry News: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15",
-      "content_text": "In a recent development, A hypothetical scenario worth planning for: a decoupled site introduces fast, then search traffic drops because its pages point crawlers at the wrong host. Decoupling moves metadata rendering from PHP templates into JavaScript, while WordPress keeps generating SEO metadata from the backend. If those backend URLs reach public pages unchanged, crawlers can index the CMS host instead of the frontend. Six pieces need handling on purpose: canonicals, redirects, sitemaps, prev",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwvydn2ynigsksczk3s40.jpg",
-      "date_published": "2026-12-26T19:23:30+07:00",
+      "id": "422",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-drawing-a-hummingbird-with-65536-dots-422.html",
+      "title": "Latest Update: Drawing a hummingbird with 65,536 dots",
+      "content_text": "In a recent development, this hummingbird is made of 65,536 dots, and JavaScript never touches a single one of them. Here's how it works, and how to start on a smaller one yourself. I work on SansaUI, where this piece lives. The article first appeared on our blog and was written with the help of AI (Claude). The numbers and the formula come from the component's own code. In a recent development, A graphics card likes to work on pictures, so the positions of the dots are stored as one: 256 pixels",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg8qhqwkplr1jidqoe1oj.jpg",
+      "date_published": "2026-12-27T04:22:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "334",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexago-334.html",
-      "title": "Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery",
-      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that dawnCAD CAD Agent is an open-source (MIT OR Apache-2.0) mechanical CAD design agent. You describe a part in millimetres, and the agent writes a DawnCAD ConstructionScript JSON object instead of raw CAD code. A deterministic toolchain validates the script against the shared Pydantic contract (dawn_cad_agent.contracts.construction), compiles it with OpenCascade (cadquery-oc",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkrfewslwg3k6euapx9lv.png",
-      "date_published": "2026-12-26T19:23:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "335",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads--335.html",
-      "title": "How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)",
-      "content_text": "This guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor PPC Ads (No Login), so I'm the one who gets paid when it runs. Every row count, format breakdown and field below is from live runs on 2026-12-18, 2026-12-19 and 2026-12-26 (UTC). Requests are form-encoded f.req=. There is no HTML parsing and no hea",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxeaipict6ji2danhfg87.png",
-      "date_published": "2026-12-26T19:23:13+07:00",
+      "id": "423",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-beyond-agent-harnesses-why-reliable-ai-engineering-mu-423.html",
+      "title": "Tech Report: Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric",
+      "content_text": "It has been revealed that AI coding agents are becoming increasingly capable of planning tasks, modifying repositories, invoking tools, inspecting outputs, and operating across extended execution sessions. Yet reliable engineering cannot be reduced to model capability or agent-harness sophistication. A harness coordinates execution. It does not, by itself, establish what a project has authorized, which project knowledge remains authoritative, whether a change is consistent with the current basel",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2eaj7c6ah27fnidiwpyi.webp",
+      "date_published": "2026-12-27T04:22:09+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "310",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/your-leo-monthly-horoscope-for-january-2027-310.html",
-      "title": "Your Leo Monthly Horoscope for January 2027",
-      "content_text": "According to recent reports, everything might feel like a bit of a grind, Leo. The month begins with the Sun traveling through Capricorn, asking you to hone in on your daily life and habits. Those habits you’ve been meaning to break and keep putting off? Now is the time. You might also take on more responsibilities—either in your personal life or at work—and learn some lessons about setting necessary boundaries in that process. This is not the time to overdo it, even if there’s a lot to do. You ",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/8996eeda-5ba1-4028-ace6-1848ca568077.jpg?crop=1xw:0.5xh;0xw,0.235xh&resize=1200:*",
-      "date_published": "2026-12-26T19:20:03+07:00",
+      "id": "424",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/five-days-to-germanys-e-invoice-mandate-a-d-5-readiness-plan-for--424.html",
+      "title": "Five days to Germany's e-invoice mandate: a D-5 readiness plan for XRechnung and ZUGFeRD, and a 34-check batch triage (part 38)",
+      "content_text": "Sources indicate that today is Sunday 27 December 2026. On Friday 1 January 2027 the issuing side of Germany's e-invoice mandate starts: a German business that issued more than 800,000 euros of invoices in the previous year has to send structured e-invoices to domestic business customers from that day. Receiving has been mandatory since 1 January 2025, and businesses under the threshold follow on 1 January 2028. The e-invoice for this purpose is XRechnung (UBL or CII XML) or ZUGFeRD / Factur-X f",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi9veeh0ghvn1wgp4clfo.png",
+      "date_published": "2026-12-27T04:21:47+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "320",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--320.html",
-      "title": "A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee",
-      "content_text": "Before you hire a tax preparer, look up their credentials in the IRS’s free directory and ask what they charge. Walk away from anyone who won’t sign your return, wants a share of your refund, or offers to have it sent to their own account. Sources indicate that when a paid tax preparer gets your return wrong, you owe any extra tax, not the preparer. The IRS holds you accountable for every item on the return. According to recent reports, in most states, all it takes to charge for doing returns is",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/tax-preparer-pen-signature-price-tag.webp",
-      "date_published": "2026-12-26T19:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "291",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-291.html",
-      "title": "5 Masterpiece Fantasy Books Better Than Their TV Adaptations",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/w_203_unit_04736_rt.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T19:16:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "283",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-283.html",
-      "title": "Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends",
-      "content_text": "By Stefon Walters – Dec 26, 2026 at 7:16AM EST. 10 stocks we like better than Target ›. Sources indicate that although Target's (TGT -1.52%) stock is up over 64% this year (as of Dec. 22), an underrated part of investing in it is its dividend. With a 2.9% dividend yield, it's one of the higher-yielding stocks in the S&P 500. It's also nearly three times the yield you'd receive from an S&P 500 exchange-traded fund (ETF). Right now, Target's annualized dividend is $4.64 per share, so to receive $1",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F322a53e69f12e44a0332df3ad49a6cb731b6cbba-1280x720.png&w=1200&op=resize",
-      "date_published": "2026-12-26T19:16:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "299",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/best-deals-on-gaming-laptops-299.html",
-      "title": "Best deals on gaming laptops",
-      "content_text": "As we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be found for the discerning shopper. Sources indicate that below, we've curated a selection of the best gaming laptop deals we've spotted online at different price levels. Remember that this list isn't exhaustive, but these are the gaming laptop dea",
-      "image": "https://cdn.mos.cms.futurecdn.net/g9z5AxmPWDfZuwquynZPyP-1920-80.jpg",
-      "date_published": "2026-12-26T19:15:06+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "311",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/your-cancer-monthly-horoscope-for-january-2027-311.html",
-      "title": "Your Cancer Monthly Horoscope for January 2027",
-      "content_text": "It has been revealed that you’re focused on the people in your life who make you feel complete, Cancer! The month starts out with the Sun moving through Capricorn, shining a light on your closest relationships. Singles might take dating more seriously and couples are focused on investing energy into their connection—whether it’s hashing out issues or dreaming up future plans. This can also be a busy time for collaborations and upcoming contracts in your life, people are drawn to your talent! It’",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/942dda1d-1b6e-488f-9b20-a35b67a9eec7.jpg?crop=1xw:0.5xh;0xw,0.282xh&resize=1200:*",
-      "date_published": "2026-12-26T19:15:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "330",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-330.html",
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
-      "content_text": "In a recent development, alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU, a licensed feature typically relegated to enterprise cards, for free. Courbot called Rasmusson’s email “nonsensical LLM word salad,” and the latter replied by saying there’s a conflict of interest f",
-      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg",
-      "date_published": "2026-12-26T19:15:00+07:00",
+      "id": "425",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-designing-web-interfaces-with-chatgpt-a-practical-wor-425.html",
+      "title": "Tech Report: Designing Web Interfaces with ChatGPT: A Practical Workflow",
+      "content_text": "ChatGPT does not produce visual raster mockups or design canvas files directly. Instead, it operates across the foundational layers of interface design: information architecture, visual layout specifications, design token generation, and front-end component code. When developers seek to use ChatGPT for website design, the most effective workflow treats the model as an interface architect. Rather than asking for a finished site in a single request, you can use the model to define visual hierarchi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpromptedsite.com%2Fsonar-media%2F5c9427f8a399fa49e63f56794ef90669eabcba2ed28c62a8ccaabc8b403dc305.png",
+      "date_published": "2026-12-27T04:20:24+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "286",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/5-ways-to-optimize-your-latest-apple-watch-for-sleep-tracking-to--286.html",
-      "title": "5 ways to optimize your latest Apple watch for sleep tracking — to make sure your sleep score is accurate",
-      "content_text": "It has been revealed that unwrapped an Apple Watch this Christmas and heading into the new year with serious health goals? You're in the right place. As well as looking at how you can get the most out of Apple Watch sleep and health data here, we've also got advice from two sleep experts. Industry observers note that the Apple Watch 12 ranks among the best sleep trackers you can buy in 2026, according to our tech reviewers. By day its going to count your steps, log your workouts, and send vital ",
-      "image": "https://cdn.mos.cms.futurecdn.net/ikuhFezZHepk9UscDYxBPo-1920-80.jpg",
-      "date_published": "2026-12-26T19:15:00+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "278",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--278.html",
-      "title": "Premier League form table updated ahead of 17th round of 2026-27 EPL matches",
-      "content_text": "This is how the Premier League form table looks ahead of the seventeenth round of EPL matches, which include Newcastle United v Manchester City. Matthias Jaissle and his Newcastle United team are in action on Saturday. An 8pm kick-off at St James’ Park. Newcastle United facing Manchester City. The visitors arrive at a point in time when they are making more headlines for events off the pitch, than on it. Premier League form table on the morning of Saturday 26 December 2026. The last six PL resul",
-      "image": "https://www.themag.co.uk/assets/pre-match-manchester-united-december-2026-newcastle-nufc.jpg",
-      "date_published": "2026-12-26T19:11:26+07:00",
+      "id": "363",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-vinicius-imminent-departure-363.html",
+      "title": "Tech Report: Vinicius, imminent departure?",
+      "content_text": "It has been revealed that vinicius Junior’s status has changed radically. Hero of Real Madrid in 2024, he allowed the club to conquer its 15th Champions League and came close to winning the Ballon d’Or the same year. But since the arrival of Kylian Mbappé the following summer, everything has become complicated. The understanding between the two players is far from obvious, both on and off the field, and the Brazilian’s performances are in free fall. This year, it is the arrival of Yan Diomandé w",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2026/12/Vinicius-imminent-departure.jpg",
+      "date_published": "2026-12-27T04:20:22+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "312",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/your-gemini-monthly-horoscope-for-january-2027-312.html",
-      "title": "Your Gemini Monthly Horoscope for January 2027",
-      "content_text": "Industry observers note that it’s time to feel the feelings you’ve avoided, Gemini! The month begins with the Sun moving through Capricorn, exposing some fears, guilt, shame, and worries that you tend to repress or skip over. This is a season of engaging with the parts of yourself you’d rather ignore, but also knowing that you’re investing in your future and allowing healing to take place. Certain relationships can grow deeper as you explore trust and intimacy in latest ways, and the theme of re",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/71a36d1b-dfde-4e32-a598-e3f29c0eebf9.jpg?crop=1xw:0.5xh;0xw,0.248xh&resize=1200:*",
-      "date_published": "2026-12-26T19:10:03+07:00",
+      "id": "357",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-assistant-referee-apologised-over-joe-gomez-controversy--357.html",
+      "title": "Breaking: Assistant referee apologised over Joe Gomez controversy in Liverpool’s draw with Hull, says Andoni Iraola",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The assistant referee apologised after a controversial incident involving Liverpool’s Joe Gomez led to Hull City’s equaliser at the MKM Stadium on Boxing Day. Gomez appeared to have been fouled during a collision midway through the second half, and the incident sent him tumbling to the turf in pain. Referee Darren England decided to stop the game so that Gomez could be tended",
+      "image": "https://static.independent.co.uk/2026/12/26/19/2026-12-26T192743Z_1686773969_UP1EMCQ1I25SD_RTRMADP_3_SOCCER-ENGLAND-HUL-LIV.JPG?trim=72,0,72,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-27T04:20:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "354",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/rugby-star-charlie-willett-confirms-divorce-in-twist-christmas-po-354.html",
+      "title": "Rugby Star Charlie Willett Confirms Divorce in \"Twist\" Christmas Post",
+      "content_text": "Charlie Willett won't be sidelined by a breakup. In fact, the retired rugby pro—who married Alex Holland in July—is facing this fresh chapter head-on, announcing their split in a surprise holiday message. \"Merry Christmas,\" the 31-year-old wrote on Instagram over a wedding photo, \"I'm getting divorced.\". The Irish athlete shared more details about her breakup with the Australian physiotherapist in the caption. Industry observers note that \"Alex has made the decision to end our marriage,\" she exp",
+      "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/98bee8f8-d7e2-4a71-8197-57d6adcbc354_1798315989.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+      "date_published": "2026-12-27T04:18:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "384",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/avengers-secret-wars-will-resolve-biggest-doctor-doom-issue-after-384.html",
+      "title": "Avengers: Secret Wars Will Resolve Biggest Doctor Doom Issue After Doomsday's Negative Reviews",
+      "content_text": "The article contains spoilers for Avengers: Doomsday. Avengers: Secret Wars could fix one of Doomsday's biggest story issues. Before the movie hit theaters, many theories lingered about Doomsday, especially about the identity of three Latverian witches. Many viewers speculated that the trio, known as the Haazareth Three, were Marvel superheroes captured or controlled by Doctor Doom (Robert Downey Jr.), with names like the Scarlet Witch (Elizabeth Olsen), Loki variant Sylvie (Sophia Di Martino), ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/magneto-trying-to-remove-doctor-doom-s-mask-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T04:17:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "353",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goa-353.html",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "content_text": "Referee Darren England and Andoni Iraola were involved in a lengthy discussion after the final whistle. Andoni Iraola noted referee Darren England made \"a lot of mistakes in a row\" leading up to Hull City's controversial equaliser against Liverpool. John Egan's leveller in the 1-1 draw came while Joe Gomez was off the pitch, with the Reds captain having been instructed to leave the field after going down under a challenge by Matt Crooks. Gomez had stayed down for five seconds after the clash, wh",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+      "date_published": "2026-12-27T04:16:32+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "367",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/derek-mcinnes-identifies-key-area-rangers-must-improve-and-explai-367.html",
+      "title": "Derek McInnes identifies key area Rangers must improve and explains what he ‘loves’ about red-hot goal-getter",
+      "content_text": "Derek McInnes has warned Rangers against allowing complacency to creep into their title challenge after extending their advantage over Celtic to four points with a convincing 4-1 victory against Kilmarnock. The Ibrox side capitalised on their Old Firm rivals dropping points against Motherwell to strengthen their position at the summit of the Premiership, with Manny Fernandez, Ryan Naderi, Minsu Kim and a Cathal McCarthy own goal securing maximum points at Rugby Park. Did you know with a Digital ",
+      "image": "https://www.scotsman.com/jpim-static/image/2026/12/26/21/11/PA-86923236.jpeg?width=1200&auto=webp&quality=75&trim=0,7,35,0&crop=",
+      "date_published": "2026-12-27T04:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "347",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/5-of-the-most-valuable-vintage-gadgets-ever-sold-347.html",
+      "title": "5 of the most valuable vintage gadgets ever sold",
+      "content_text": "Old tech can fetch astronomical prices, especially landmark devices like these. In a recent development, it's fascinating how seemingly every type of product has a community dedicated to some bygone era. This is deep-rooted in tech, as entire cottage industries have sprouted from every corner in an effort to maintain retro goods. As you'd expect, the world of vintage electronics has levels to it, ranging from modest sums for old game consoles to astronomical purchases for one-of-a-kind devices. ",
+      "image": "https://www.engadget.com/img/gallery/5-of-the-most-valuable-vintage-gadgets-ever-sold/l-intro-1797610780.jpg",
+      "date_published": "2026-12-27T04:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "346",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-heres-how-much-siriusxm-cost-in-2020-vs-2026-346.html",
+      "title": "Industry News: Here's how much SiriusXM cost in 2020 vs. 2026",
+      "content_text": "The price has gone up, but there are still ways to save. For example, in 2020, $10.99 used to afford access to virtually all the commercial-free music channels. For $16.99 per month, you could add comedy, news, college sports, traffic and weather. Upgrading to the top All Access plan for $21.99 per month added Howard Stern's channels along with play-by-play coverage of professional sports. The trick is that many people paid promotional pricing by renewing at the right time and negotiating a deal",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg",
+      "date_published": "2026-12-27T04:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "381",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-381.html",
+      "title": "Nursing home software PointClickCare confirms a security incident",
+      "content_text": "According to recent reports, pointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The organization switched the platform off on Christmas Day. On Saturday, it remarked it was bringing it back in phases, according to its status page. Many nursing homes in the US and Canada use the platform to keep residents’ health records and to track their medicines. PointClickCare has not remarked what happened, who was behind it, or whether anyone reached re",
+      "image": "https://media.thenextweb.com/2026/12/pointclickcare-meeting-room-presentation-screen.jpg",
+      "date_published": "2026-12-27T04:14:19+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "284",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-would-you-pay-9x-sales-for-a-defense-stock-because-th-284.html",
-      "title": "Tech Report: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
-      "content_text": "By Rich Smith – Dec 26, 2026 at 7:07AM EST. It's a strange time to be a defense investor in the second quarter of the 21st century. Industry observers note that for the longest time -- basically from the fall of the Soviet Union to a week before Tuesday -- defense investing was simple. Post-Cold War consolidation reduced the number of massive defense prime contractors to a mere handful. If you knew Boeing, General Dynamics, Huntington Ingalls, Lockheed Martin, and Northrop Grumman, you basically",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecebe7edaf47f796adb480914c54a18530c83f11-5500x3500.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T19:07:01+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "319",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-how-long-do-you-have-to-return-that-outdoor-gift-a-quick-319.html",
-      "title": "Breaking: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.",
-      "content_text": "Industry observers note that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. An REI store in Long Island (Photo: \tNewsday LLC / Contributor via Getty). According to recent reports, we’ll be the first to acknowledge that shopping for a hiker is a hard thing to do—especially for people who don’t hike. Between constantly evolving categories, like tents and shoes, an",
-      "image": "https://cdn.backpacker.com/wp-content/uploads/2024/11/REI-long-island.jpg",
-      "date_published": "2026-12-26T19:05:12+07:00",
+      "id": "392",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-christopher-nolan-weighed-in-on-the-die-hard-christmas-m-392.html",
+      "title": "Breaking: Christopher Nolan Weighed In On The Die Hard Christmas Movie Debate, And His Take Aligns With Mine",
+      "content_text": "Somehow every holiday season we ask each other, is Die Hard a Christmas movie? Personally, I don’t know how we’re still having this debate, since the film takes place on Christmas Eve with a holiday party and seasonal music as off-duty police detective John McClane (Bruce Willis) fights terrorists to reunite with his family. But don’t take my word for it, as now even director Christopher Nolan has weighed in on the topic. It seems like since the 1988 action movie Die Hard first hit theaters, the",
+      "image": "https://cdn.mos.cms.futurecdn.net/5AL2GZMDnh5UAo2NBMjeFN-2000-80.jpg",
+      "date_published": "2026-12-27T04:08:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "313",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/your-taurus-monthly-horoscope-for-january-2027-313.html",
-      "title": "Your Taurus Monthly Horoscope for January 2027",
-      "content_text": "You’re craving more novelty in your life, Taurus! The month starts out with the Sun moving through Capricorn, reminding you that the sky is the limit. You’re in a more curious mood, and this is a great time to finally dust off the books collecting dust on your nightstand and commit to soaking up fresh information. You’re craving new experiences, adventures and vistas, so follow your curiosities and let the Universe bring breakthroughs when you’re trying, or learning, something new. Conversations",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/38d30cd1-c1b8-48db-9bfe-efa272989088.jpg?crop=1xw:0.5xh;0xw,0.217xh&resize=1200:*",
-      "date_published": "2026-12-26T19:05:03+07:00",
+      "id": "407",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/infinity-comes-in-different-sizes-and-mathematicians-just-found-a-407.html",
+      "title": "Infinity comes in different sizes, and mathematicians just found a surprisingly simple way to sort them",
+      "content_text": "A mathematician highlights that under a rule called determinacy, the sizes of many infinite sets fit on a map rather than a ladder. Infinity comes in different sizes. Under the standard rules of mathematics, those sizes can all be ranked in one line, like the rungs of a ladder. It has been revealed that A mathematician in Vienna has shown that under a different set of rules, a large class of those sizes fits on a two-dimensional map instead. Each size is a point with two coordinates, and some pa",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26125251/5278-william-chan.jpg",
+      "date_published": "2026-12-27T04:08:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "304",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/7-muscle-cars-with-6-cylinder-engines-304.html",
-      "title": "7 Muscle Cars With 6-Cylinder Engines",
-      "content_text": "It has been revealed that in the American automotive consciousness, talk of muscle cars is dominated by veneration for the beloved V8. This isn't without reason. Muscle cars of the day — namely the Fords and Chevys — offered a wide variety of trims and engine options, but the most ferocious ones were V8s that chugged gasoline like it was water and they were dying of thirst. The heyday of muscle cars was also the heyday of major-block V8s and of ringing out every last ounce of power from an engin",
-      "image": "https://www.jalopnik.com/img/gallery/7-muscle-cars-with-6-cylinder-engines/l-intro-1798002342.jpg",
-      "date_published": "2026-12-26T19:05:00+07:00",
+      "id": "410",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-beauty-marks-the-best-beauty-looks-of-the-week-410.html",
+      "title": "Industry News: Beauty Marks: The Best Beauty Looks of the Week",
+      "content_text": "In a recent development, welcome back to Beauty Marks: Vogue’s weekly edition of the best moments in celebrity beauty, from Vogue editors’ IG feeds, and all the glam of the fashion and pop culture landscapes. Each week, we curate the nail art to pin for your next nail appointment, upcoming recruits to ‘Team Bob’, and major red carpet moments from the week’s most glamorous affairs. As always, it’s as much about celebrity beauty as it is about the makeup artists, hairstylists, and nail artists, as",
+      "image": "https://assets.vogue.com/photos/6b302833ddeb4e35a60b5f61/16:9/w_1280,c_limit/brycescarlett_1796944151_4049382083214130758_5216917.png",
+      "date_published": "2026-12-27T04:07:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "305",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-united-airlines-co-pilot-incapacitated-captain-call-305.html",
-      "title": "Latest Update: United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’",
-      "content_text": "It has been revealed that “I’m just too busy up here by myself.” That’s what the captain of United Airlines flight 800 told Denver Approach. He was descending through 16,500 feet with 206 people on board. His first officer was incapacitated and he was alone in the cockpit. Meanwhile, according to a Denver Fire dispatch transcript, rescuers on the ground were trying to find out whether the first officer was breathing. The captain couldn’t find another pilot on the Boston to Denver flight, so he b",
-      "image": "https://viewfromthewing.com/wp-content/uploads/2016/10/IMG_1424.jpg",
-      "date_published": "2026-12-26T19:04:34+07:00",
+      "id": "383",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/we-officially-ranked-the-10-best-sci-fi-horror-movies-of-all-time-383.html",
+      "title": "We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time",
+      "content_text": "Many sci-fi films play up the extravagant and joyous possibilities of technological advancement and the vast reaches of space, with icons like E.T. the Extra Terrestrial and Guardians of the Galaxy making use of the fast amounts of fun that the genre can provide. However, for every film that presents sci-fi concepts with joy and optimism, there are those that utilize the genre's strengths to create stories of sheer terror and nightmarish horrors. From killer aliens to destructive futuristic tech",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/annihilation.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T04:05:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "295",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/2027-movies-that-could-break-box-office-records-including-avenger-295.html",
-      "title": "2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars",
-      "content_text": "In a recent development, 2026 was a massive year for movies, with the likes of The Mandalorian and Grogu, Supergirl, and Spider-Man: Brand Newly introduced Day all releasing this past year, the latter of which actually became the highest-grossing movie of all time domestically. Even in light of the negative reviews of Avengers: Doomsday, that movie, too, represented a major blockbuster of 2026—and, notably, one that has a thrilling sequel rolling out in 2027. According to recent reports, in fact",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-lord-of-the-rings-gollum.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T19:01:18+07:00",
+      "id": "405",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/putting-the-muscle-car-era-in-perspective-net-horsepower-ratings--405.html",
+      "title": "Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s",
+      "content_text": "The golden age of American muscle cars gave us some seriously potent offerings, and today, many are cherished classics. It's not unusual to see top-tier, rare, and numbers-matching models commanding six-figure purchase prices. Popular engines in these classics include, but aren't limited to, the 454 LS6 big-block in the '70 Chevrolet Chevelle SS and powerful Mopar products with the legendary 426 Hemi engine, such as the '70 Dodge Challenger. The '70s saw power sapped away from them, with the swi",
+      "image": "https://www.jalopnik.com/img/gallery/putting-the-muscle-car-era-in-perspective-net-horsepower-ratings-of-7-legendary-v8s/l-intro-1797973027.jpg",
+      "date_published": "2026-12-27T04:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "368",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/dean-holden-on-ill-sergej-jakirovics-crucial-role-in-liverpool-dr-368.html",
+      "title": "Dean Holden on ill Sergej Jakirovic's crucial role in Liverpool draw",
+      "content_text": "The former Bosnia international disappeared from the touchline during the first half of the game, reappearing shortly before the break. And Holden stated the coach did some crucial work at the interval. Did you know with a Digital subscription to Yorkshire Post, you can get access to all of our premium content, as well as benefiting from fewer ads, loyalty rewards and much more. Hull went in trailing to Alexis Mac Allister's header in first-haf stoppage-time but were more aggressive in possessio",
+      "image": "https://www.yorkshirepost.co.uk/webimg/b25lY21zOmUyOTM5MDBlLTljYjItNGMxMS1iODU2LTk4ZDJlMTNjMDgxMTowMmU2YTJhOS02OWI2LTQ5NTEtODEyYy1iZTk1Y2VmNjMxMGM=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+      "date_published": "2026-12-27T04:04:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "293",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-5-best-disney-tv-shows-of-2026-293.html",
-      "title": "Industry News: 5 Best Disney+ TV Shows Of 2026",
-      "content_text": "In a recent development, it's been a major year for Disney+. Though there are fewer purely Disney+ originals than on other platforms like Netflix and Prime Video, major franchises like Star Wars and Marvel have continued to test the limits of their creative boundaries in 2026, releasing brand-new series that showcase the best of what these fantastical worlds have to offer, experimenting with genres, characters, and formats. Industry observers note that from political citywide unrest to powerful ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-bettany-as-vision-in-visionquest.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T19:01:18+07:00",
+      "id": "369",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/david-gray-sounds-kilmarnock-january-transfer-sos-as-rangers-expo-369.html",
+      "title": "David Gray sounds Kilmarnock January transfer SOS as Rangers expose defensive soft centre",
+      "content_text": "David Gray conceded Kilmarnock were beaten by a superior team after Rangers condemned his side to a 4-1 Premiership defeat, insisting costly individual errors and missed opportunities proved their biggest downfall. The frustrated Rugby Park boss has warned his players they cannot afford to keep shooting themselves in the foot if they are to move off away from the relegation zone after mistakes at both end of the pitch halted their recent resurgence. Did you know with a Digital Subscription to Th",
+      "image": "https://www.scotsman.com/jpim-static/image/2026/12/26/21/07/PA-86923513.jpeg?width=1200&auto=webp&quality=75&trim=0,36,0,36&crop=",
+      "date_published": "2026-12-27T04:04:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "290",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-290.html",
-      "title": "Pokémon Winds & Waves Starter Evolution Clues Leaked",
-      "content_text": "Sources indicate that the reveal of Pokémon Winds and Waves was probably the most exciting part of the franchise's 30th anniversary celebrations, and there was certainly some stiff competition in that regard. TCG fans were very well serviced with their specific set, while there have been a myriad of physical releases and other products for fans to mark the occasion. Sources indicate that all of that aside, the upcoming release of Winds and Waves is a huge moment for Pokémon as a whole for a numb",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/pokemon.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T19:01:18+07:00",
+      "id": "360",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/andoni-iraola-reveals-linesmans-5-word-message-after-hull-goal-co-360.html",
+      "title": "Andoni Iraola Reveals Linesman’s 5-Word Message After Hull Goal Controversy vs Liverpool",
+      "content_text": "Andoni Iraola has revealed what the linesman told the Liverpool boss in response to Hull City's controversial equaliser in a 1-1 draw at MKM Stadium on Boxing Day. Sources indicate that referee Darren England came under fire from Iraola and his staff after ordering Joe Gomez to leave the pitch for one minute following a challenge by Hull's Matt Crooks. The defender remained on the ground for a period the official felt constituted leaving the field of play if he wasn't to receive treatment on it.",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-26-dec-2026-08-41-pm-5103.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T04:02:57+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "302",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-bitcoin-etf-inflows-return-with-record-short-intere-302.html",
-      "title": "Latest Update: Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
-      "content_text": "US spot Bitcoin ETFs saw weekly net withdrawals erased on Christmas Eve as Bitcoin recovered toward $50,000. According to recent reports, the 12 funds attracted $281.7 million on Dec. 24, reversing $274.1 million in net withdrawals over the preceding three sessions and leaving them with $7.6 million in weekly inflows. Industry observers note that fidelity's FBTC led Thursday's inflows with $140.8 million, followed by BlackRock's IBIT with $135.7 million, according to Farside Investors. Bitwise's",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-christmas-inflows.webp",
-      "date_published": "2026-12-26T19:00:31+07:00",
+      "id": "396",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/cyberpunk-2077-mod-adds-latest-stealth-mechanic-396.html",
+      "title": "Cyberpunk 2077 Mod Adds Latest Stealth Mechanic",
+      "content_text": "Throwing knives is satisfying, silenced weapons hit like trucks, and the optical camo lets you dash behind cover and vanish right in front of the enemy, but there's one thing missing from Cyberpunk 2077 that really makes for a good stealth game: hiding in a stupid place. In a recent development, metal Gear Solid sees you pop a cardboard box over your head and turn into a Looney Toons character, and Hitman lets you crawl into the dumpster away from prying eyes. Cyberpunk 2077 isn't nearly as robu",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/v-hiding-in-a-dumpster-in-cyberpunk-2077.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T04:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "324",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/how-a-19th-century-farmer-photographed-the-first-ever-snowflake-324.html",
-      "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
-      "content_text": "Photography has unlocked so many of life’s secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the “Snowflake Man.”. Born in 1865, Bentley was an American farmer from Jericho, Vermont, who was obsessed with the weather and, in particular, snowflakes. Unable to attend school because the dairy farm he lived on was too remote, he relied on his mother, who instilled in him a love of learning. According to a recent Guinness World Recor",
-      "image": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
-      "date_published": "2026-12-26T19:00:18+07:00",
+      "id": "390",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/10-best-indie-games-of-2026-390.html",
+      "title": "10 Best Indie Games Of 2026",
+      "content_text": "In a recent development, thanks to the rising prices of AAA titles and a general discontent with large studios, gamers have turned to indie game devs for a better (and more affordable) experience. And the devs haven't disappointed: 2026 has been a great year for indie games. There were so many hits to come out of this year's roster of indie games that it's hard to narrow them down into a list of just the top 10. According to recent reports, indie developers can take more risks and try new things",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/alabaster-dawn-character-standing-in-front-of-a-beautiful-pink-tree.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T04:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "387",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/kristen-bells-beloved-mystery-series-is-making-a-netflix-exit-in--387.html",
+      "title": "Kristen Bell’s Beloved Mystery Series Is Making A Netflix Exit In January",
+      "content_text": "Recent findings suggest that kristen Bell has quickly become one of Netflix’s most valuable stars with her leading role alongside Adam Brody in the delightful romcom series Nobody Wants This. Bell and Brody are perfectly matched as the ultimate will-they-or-won’t-they couple, and they’ve kept these two characters lovable and utterly watchable without shying away from their flaws or the problems in their relationship. The series has captured love in all its complexity — the good, the bad, and the",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/joanne-making-a-toast-in-nobody-wants-this.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T04:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
