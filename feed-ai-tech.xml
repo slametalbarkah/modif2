@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:27:49 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 04:27:49 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:25:23 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 11:25:23 +0700</pubDate>
     
+            <item>
+                <title>Latest Update: 🏆 The HYNAWEB OSS Showcase Winner: How a 13-Year-Old Built a Multi-Model AI Engine on a $160 Laptop</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-the-hynaweb-oss-showcase-winner-how-a-13-year-old-b-450.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-the-hynaweb-oss-showcase-winner-how-a-13-year-old-b-450.html</guid>
+                <pubDate>Sun, 27 Dec 2026 11:20:50 +0700</pubDate>
+                <description>According to recent reports, A few weeks ago, HYNAWEB hosted our first community event: The OSS Showcase. We asked the community to bring their favorite hidden gems—tools built by solo devs, students, and indie hackers who just wanted to solve a problem without the bloat. The res...</description>
+            </item>
             <item>
                 <title>How to check an x402 endpoint before your AI agent pays it: lessons from 234 paid calls</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-420.html</link>
@@ -105,13 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-256.html</guid>
                 <pubDate>Sat, 26 Dec 2026 11:35:01 +0700</pubDate>
                 <description>Sources indicate that theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. That framing matters. t3os is not a newly introduced Linux distribution. It is...</description>
-            </item>
-            <item>
-                <title>Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-231.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-231.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:22:06 +0700</pubDate>
-                <description>Industry observers note that UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standar...</description>
             </item>
 </channel>
 </rss>
