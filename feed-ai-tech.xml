@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:45:06 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 19:45:06 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:57:33 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 04:57:33 +0700</pubDate>
     
+            <item>
+                <title>Iterate, Don't Regenerate: Improving an AI-Built Website One Section at a Time</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/iterate-dont-regenerate-improving-an-ai-built-website-one-section-614.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/iterate-dont-regenerate-improving-an-ai-built-website-one-section-614.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:47:05 +0700</pubDate>
+                <description>Industry observers note that the fastest way to ruin a decent AI-generated website is to regenerate the whole thing every time one part disappoints you. The hero improves, but the pricing section you liked disappears. The newly introduced layout looks cleaner, but the contact for...</description>
+            </item>
+            <item>
+                <title>EU AI Act Risk Tiers: Why a Bank's Credit-Scoring Model Is High-Risk</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/eu-ai-act-risk-tiers-why-a-banks-credit-scoring-model-is-high-ris-616.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/eu-ai-act-risk-tiers-why-a-banks-credit-scoring-model-is-high-ris-616.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:46:56 +0700</pubDate>
+                <description>The AI Act sorts systems into four tiers — prohibited, high-risk, limited transparency, minimal. Credit scoring sits in the high-risk list, and that brings a heavy compliance load. The EU AI Act (Regulation (EU) 2024/1689) sorts AI systems by risk:. Under the EU AI Act, which ris...</description>
+            </item>
+            <item>
+                <title>White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-618.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-618.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:33:18 +0700</pubDate>
+                <description>The White House warned Republican lawmakers that the AI chip bill made a Chinese attack on Taiwan “inevitable.” Axios published the warning on December 27 after obtaining a holiday message sent on President Donald Trump’s behalf. Trump sought emergency talks with House and Senate...</description>
+            </item>
+            <item>
+                <title>Latest Update: ChatGPT arrived after young workers had already lost ground in AI-exposed jobs</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-chatgpt-arrived-after-young-workers-had-already-los-594.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-chatgpt-arrived-after-young-workers-had-already-los-594.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:00:12 +0700</pubDate>
+                <description>Young US workers were losing ground in occupations now considered most exposed to artificial intelligence before ChatGPT arrived. In the most AI-exposed occupations, the ratio of workers aged 20 to 24 to those aged 35 to 44 was 15% below its 2014–2019 average in 2022. By 2025, it...</description>
+            </item>
             <item>
                 <title>Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-chin-525.html</link>
@@ -63,48 +91,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-the-hynaweb-oss-showcase-winner-how-a-13-year-old-b-450.html</guid>
                 <pubDate>Sun, 27 Dec 2026 11:20:50 +0700</pubDate>
                 <description>According to recent reports, A few weeks ago, HYNAWEB hosted our first community event: The OSS Showcase. We asked the community to bring their favorite hidden gems—tools built by solo devs, students, and indie hackers who just wanted to solve a problem without the bloat. The res...</description>
-            </item>
-            <item>
-                <title>How to check an x402 endpoint before your AI agent pays it: lessons from 234 paid calls</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-420.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-420.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:23:37 +0700</pubDate>
-                <description>Before your agent pays an x402 endpoint, request it once without paying and compare the price, network and payTo in its 402 with the listing. That catches a lot, but it can't tell you whether the answer you pay for will be right. In a recent development, in October we tested that...</description>
-            </item>
-            <item>
-                <title>Debugging Context Rot &amp; Broken Tool Calls in a Local Ollama AI Agent with Sentry Agent Tracing</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/debugging-context-rot-broken-tool-calls-in-a-local-ollama-ai-agen-421.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/debugging-context-rot-broken-tool-calls-in-a-local-ollama-ai-agen-421.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:22:44 +0700</pubDate>
-                <description>Sentry Agent Tracing Challenge Submission. Sources indicate that releasePulse Agent is a local release and dependency triage assistant. A developer asks it, across a three-turn conversation, to inspect a sample repository (acme-payments-api), check security advisories, read the c...</description>
-            </item>
-            <item>
-                <title>Tech Report: Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-beyond-agent-harnesses-why-reliable-ai-engineering-mu-423.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-beyond-agent-harnesses-why-reliable-ai-engineering-mu-423.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:22:09 +0700</pubDate>
-                <description>It has been revealed that AI coding agents are becoming increasingly capable of planning tasks, modifying repositories, invoking tools, inspecting outputs, and operating across extended execution sessions. Yet reliable engineering cannot be reduced to model capability or agent-ha...</description>
-            </item>
-            <item>
-                <title>Tech Report: Designing Web Interfaces with ChatGPT: A Practical Workflow</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-designing-web-interfaces-with-chatgpt-a-practical-wor-425.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-designing-web-interfaces-with-chatgpt-a-practical-wor-425.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:20:24 +0700</pubDate>
-                <description>ChatGPT does not produce visual raster mockups or design canvas files directly. Instead, it operates across the foundational layers of interface design: information architecture, visual layout specifications, design token generation, and front-end component code. When developers ...</description>
-            </item>
-            <item>
-                <title>Nursing home software PointClickCare confirms a security incident</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-381.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-381.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:14:19 +0700</pubDate>
-                <description>According to recent reports, pointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The organization switched the platform off on Christmas Day. On Saturday, it remarked it was bringing it back in phases, according to its status p...</description>
-            </item>
-            <item>
-                <title>Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a Newly introduced Position in This AI Chip Stock Instead</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-379.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-379.html</guid>
-                <pubDate>Sun, 27 Dec 2026 03:30:02 +0700</pubDate>
-                <description>By Adam Levy – Dec 26, 2026 at 3:30PM EST. 10 stocks we like better than Broadcom ›. Michael Burry surprised investors when he disclosed that he had closed his bearish put options on Nvidia (NVDA +0.72%) and bought long-dated out-of-the-money call options on the stock instead. Bu...</description>
             </item>
 </channel>
 </rss>
