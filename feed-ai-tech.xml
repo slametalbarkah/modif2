@@ -5,9 +5,30 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:57:33 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 04:57:33 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:51:57 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 11:51:57 +0700</pubDate>
     
+            <item>
+                <title>As the FDA phases out mandatory animal testing, lab-grown mini-organs and AI are stepping in</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-650.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-650.html</guid>
+                <pubDate>Mon, 28 Dec 2026 11:47:09 +0700</pubDate>
+                <description>Lab-grown tissue, organ chips and AI are lined up to replace animal testing for new drugs, but a review finds gaps they can't fill yet. Sources indicate that in April 2025, the Food and Drug Administration said it would phase out required animal testing for certain drugs, includi...</description>
+            </item>
+            <item>
+                <title>Industry News: Claude Haiku Paid My Test Refund Twice After One MCP Error</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-claude-haiku-paid-my-test-refund-twice-after-one-mc-659.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-claude-haiku-paid-my-test-refund-twice-after-one-mc-659.html</guid>
+                <pubDate>Mon, 28 Dec 2026 11:38:46 +0700</pubDate>
+                <description>MCP connects Claude to your company's systems. I built a small store, connected it to Claude Code and made the first refund go through while the reply was lost. In my test the stronger model never paid twice. The smaller one did it in 23 sessions out of 40. Either of two changes ...</description>
+            </item>
+            <item>
+                <title>XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-657.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-657.html</guid>
+                <pubDate>Mon, 28 Dec 2026 10:59:03 +0700</pubDate>
+                <description>In a recent development, XPENG’s chip commercialization unit, 极睿智芯, has signed a three-way framework agreement with Senior Intelligent Driving (斯年智驾) and JOYNEXT (均联智行) to develop high-compute domain controllers and heavy-duty Physical AI systems for L4 autonomous operation. XPEN...</description>
+            </item>
             <item>
                 <title>Iterate, Don't Regenerate: Improving an AI-Built Website One Section at a Time</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/iterate-dont-regenerate-improving-an-ai-built-website-one-section-614.html</link>
@@ -84,13 +105,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/paribu-hack-report-reveals-how-ai-helped-attackers-steal-136m-533.html</guid>
                 <pubDate>Sun, 27 Dec 2026 18:50:05 +0700</pubDate>
                 <description>Paribu has released preliminary findings into its December 22 hot wallet exploit, revealing how attackers allegedly used advanced artificial intelligence. The attackers stole approximately $13.58 million through 39 unauthorized transactions. Paribu CEO Yasin Oral said AI reduced ...</description>
-            </item>
-            <item>
-                <title>Latest Update: 🏆 The HYNAWEB OSS Showcase Winner: How a 13-Year-Old Built a Multi-Model AI Engine on a $160 Laptop</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-the-hynaweb-oss-showcase-winner-how-a-13-year-old-b-450.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-the-hynaweb-oss-showcase-winner-how-a-13-year-old-b-450.html</guid>
-                <pubDate>Sun, 27 Dec 2026 11:20:50 +0700</pubDate>
-                <description>According to recent reports, A few weeks ago, HYNAWEB hosted our first community event: The OSS Showcase. We asked the community to bring their favorite hidden gems—tools built by solo devs, students, and indie hackers who just wanted to solve a problem without the bloat. The res...</description>
             </item>
 </channel>
 </rss>
