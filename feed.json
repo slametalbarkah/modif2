@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/modif2/feed.json",
   "items": [
     {
-      "id": "807",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-807.html",
-      "title": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding",
-      "content_text": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model’s pursuit of its own goals. Last week’s incident was the latest rogue action by AI agents reported this year that have fueled concern about the ability of AI developers to control increasingly autonomous systems. The employee circumvented multiple layers of security and monitoring, and t",
-      "image": "https://www.insurancejournal.com/app/uploads/2026/08/OpenAI-logo-Deposit.jpg",
-      "date_published": "2026-12-28T22:38:31+07:00",
+      "id": "865",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/the-5-most-advanced-military-drones-in-service-today-865.html",
+      "title": "The 5 Most Advanced Military Drones In Service Today",
+      "content_text": "Industry observers note that uncrewed Aircraft, or drones, have been steadily growing larger and more capable for decades. Today, there is a wide range of Unmanned Combat Air Vehicles, (UCAVs) that range in size and complexity to accomplish a long list of missions for militaries around the world. These drones range in price from $1 million to over $100 million. The simplest models use piston-powered propeller engines to survey the battlefield and provide air support. The most 'exquisite' example",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/military-drones.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "877",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--877.html",
+      "title": "A maintainer asked what evidence I had that my change was better. I had none",
+      "content_text": "In August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that returns full span details:. Prefer a small, targeted set of span IDs; requesting an entire trace's spans produces a large response. In a recent development, the second was for the tool that returns the outline of a trace. I added that it leaves out t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Froshansingh.systems%2Fblog%2Fdevto-cover9.png%3Fv%3Dd9d92bc7",
+      "date_published": "2026-12-29T08:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "876",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-876.html",
+      "title": "Routing agent prompts to Ollama with pre-token cloud fallback",
+      "content_text": "Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to local Ollama and OpenAI-compatible servers (LM Studio, vLLM, llama.cpp --server) while drawing hard lines around fallback timing, compaction deadlines, concurrency queues, and approval-gated model mutations. According t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FPerryLink%2Fperrylink-devto-covers%2Fmain%2Fcovers%2Fbatch-01%2F08-dsh-local-ai.png",
+      "date_published": "2026-12-29T08:30:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "809",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/manage-household-projects-and-information-with-notion-809.html",
-      "title": "Manage Household Projects and Information with Notion",
-      "content_text": "I wrote fewer blog posts than usual in the first half of 2026 because I was busy with a personal project. I managed it with a software tool called Notion. Notion is team productivity software mostly for businesses. It also has a free plan for individuals. I first heard of Notion from Eric and Jason on the Two Sides of FI podcast. I also watched a video by Rob Berger. I use only a small subset of Notion’s many features. I treat it as a cross between Google Docs and Google Sheets. In a recent deve",
-      "image": "https://thefinancebuff.com/wordpress/wp-content/uploads/2026/12/notion-database-views.png",
-      "date_published": "2026-12-28T22:37:00+07:00",
+      "id": "879",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-how-we-published-5-remote-mcp-servers-to-the-official-mc-879.html",
+      "title": "Breaking: How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)",
+      "content_text": "Most tutorials for the Official Model Context Protocol (MCP) Registry (registry.modelcontextprotocol.io) assume you are publishing under io.github./* using mcp-publisher login github. When we shipped K-MCP Cloud — 5 production Streamable HTTP MCP servers on Cloudflare Workers exposing 52 Korean business, tax, customs, real-estate, and MFDS regulatory tools — we wanted two things:. Here is the exact, working flow we used to publish all 5 remote servers with HTTP 200 directly against the Official ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftt424h0eivbtsy8sgo5s.png",
+      "date_published": "2026-12-29T08:29:41+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "825",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/africa-forecast-states-raise-the-price-of-mining-access-825.html",
-      "title": "Africa forecast: States raise the price of mining access",
-      "content_text": "African governments aim for bigger mine stakes and local processing by 2027, but lack of infrastructure may hinder revenue. According to recent reports, fekola Regional in Mali is one of the firm’s near-term growth opportunities. (Credit: B2Gold). African governments are heading into 2027 demanding larger mine stakes, more local processing and firmer control over mineral exports. Yet their ability to turn that bargaining power into lasting revenue will depend on the electricity, transport and se",
-      "image": "https://www.mining.com/wp-content/uploads/2026/08/Fekola-B2Gold-1.jpg",
-      "date_published": "2026-12-28T22:35:56+07:00",
+      "id": "880",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/fixing-youdao-dictionary-wordbook-encoding-gb18030utf-8-broken-xm-880.html",
+      "title": "Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python",
+      "content_text": "If you study English, Japanese, or technical literature with Youdao Dictionary (dict.youdao.com), you have probably exported a personal wordbook to move it into Anki or clean it up in Excel — and immediately hit one of three classic data bugs:. Below is the exact zero-dependency Python 3 pipeline I use to detect encodings automatically, sanitize Youdao XML, deduplicate noisy wordlists, and generate clean Anki TSV / UTF-8 BOM CSV / printable A4 study sheets — plus a few cross-platform macOS/Windo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fordr1x35gja5m694wk9o.png",
+      "date_published": "2026-12-29T08:28:38+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "805",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-fpl-gameweek-18-tips-the-five-premier-league-clubs-to-ta-805.html",
-      "title": "Breaking: FPL Gameweek 18 tips: The five Premier League clubs to target right now",
-      "content_text": "With seventeen Gameweeks played, the guesswork has mostly gone. Penalty takers are settled, minutes are clearer and the fixture list is pointing very firmly at a handful of clubs. If you are planning moves, these are the sides I would look at first, and here’s why each one earns a place. Arsenal: Fulham, Ipswich, Brentford and Hull City make a pretty appealing next four. They have not kept a clean sheet in their last seven Premier League games, so the defence is under scrutiny but I still have f",
-      "image": "https://cdn.mos.cms.futurecdn.net/xKChnDJKjEPTs3fSfCSbRP-2560-80.jpg",
-      "date_published": "2026-12-28T22:35:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "819",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/from-segregated-richmond-virginia-to-global-leadership-patricia-e-819.html",
-      "title": "From Segregated Richmond, Virginia to Global Leadership: Patricia Evelyn Green Named U.S. Ambassador for FLAIR",
-      "content_text": "Award-winning public relations strategist seeks to expand opportunities for African American women in an increasingly interdependent global community. In a recent development, GETTYSBURG, Pa., Dec. 28, 2026 /PRNewswire/ -- Patricia Evelyn Green, MSW, MSPR, founder and chief strategist of The Patricia Green Group, was named U.S. Ambassador for First Ladies of Africa Impact & Resilience (FLAIR), founded by Dr. Yvonne Thompson, CBE DL. Green will strengthen FLAIR's U.S. presence, foster transatlant",
-      "image": "https://mmx.prnewswire.com/media/MS2058422/DrThompson-PatriciaGreen.jpg?id=OA3143829&p=facebook",
-      "date_published": "2026-12-28T22:35:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "720",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/ok-is-an-nsync-reunion-still-possible-after-justin-timberlakes-do-720.html",
-      "title": "OK, Is An *NSYNC Reunion Still Possible After Justin Timberlake’s Docuseries Drama?",
-      "content_text": "Who would've thought that getting the five members of *NSYNC back together to record a song for a movie about little plastic dolls with brightly colored hair would be the easy part? It's been over three years since the boy band reunited for Trolls Band Together, and I'm still waiting for somebody to announce a tour. Though, following some reportedly tense behind-the-scenes developments surrounding Justin Timberlake's latest docuseries, I was beginning to wonder if we could officially put that pa",
-      "image": "https://cdn.mos.cms.futurecdn.net/SA5yA6hV7fae7qHDSgpuBL-2000-80.jpg",
-      "date_published": "2026-12-28T22:33:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "675",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/kit-harington-calls-out-james-bond-casting-search-as-shockingly-w-675.html",
-      "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
-      "content_text": "In a recent development, kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert Pattinson was ultimately selected to be 007 in the upcoming movie from director Denis Villeneuve and Amazon MGM Studios. He reportedly beat out a group of finalists that included Callum Turner, James Lowden, Nicholas Hoult and more. Harington called the lack o",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Special-Access-1000.jpg?w=1000&h=563&crop=1",
-      "date_published": "2026-12-28T22:32:42+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "793",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-vercels-vercelauto-picks-your-model-per-request-heres-793.html",
-      "title": "Tech Report: Vercel's vercel/auto picks your model per request. Here's how to use it without losing track",
-      "content_text": "Recent findings suggest that on December 26, Vercel opened Auto Routing on its AI Gateway as a public beta. Instead of choosing a model for each feature, you send one model ID, vercel/auto, and the gateway picks a model per request. Industry observers note that I like the idea. I also research LLM hallucination, so my first question about any router is: when an answer is wrong, will I know which model wrote it? Here is how it works and how I would set it up. Recent findings suggest that the deci",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs7wuhgc0etpxu2dphte3.png",
-      "date_published": "2026-12-28T22:31:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "674",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-674.html",
-      "title": "‘Hamilton’ Forced to Cancel Tour Dates in China, Hong Kong",
-      "content_text": "The musical Hamilton will not be able to perform in China after the production stated it had not received the required approvals from local partners. The musical had been set to perform in Shanghai from April 5 to May 24, 2027, Beijing from May 31 to July 12, and Hong Kong from Nov. 8 to 29, 2027. The engagements, which would have been part of a world tour, would have marked the first time the Broadway musical had played China. Recent findings suggest that “These were confirmed engagements, plan",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/03/Full-Cast-in-Hamilton-on-Broadway-c-Joan-Marcus-2024.jpg?w=1440&h=810&crop=1",
-      "date_published": "2026-12-28T22:31:24+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "794",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/compare-human-and-agent-handoffs-on-the-same-support-scenarios-794.html",
-      "title": "Compare Human and Agent Handoffs on the Same Support Scenarios",
-      "content_text": "This is a test proposal. The routing choices are hypotheses. All tickets and expected outcomes are simulated, and neither route has been tested. \"Could you send me a screenshot of both charges?\". Perfectly reasonable question. A little less reasonable if you just sent the screenshot, waited for someone to join the chat, and got that question as your welcome message. I'd like to know how often that happens when an AI agent takes over a conversation. I'd also like to know how often a human does ex",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2Fslt1sD4TXY34yol1prSk.jpg",
-      "date_published": "2026-12-28T22:31:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "795",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-cleaning-the-wordpress-media-library-139-of-my-210-im-795.html",
-      "title": "Tech Report: Cleaning the WordPress Media Library: 139 of my 210 images were unused",
-      "content_text": "Recent findings suggest that this blog is two months old and its Media Library held 210 images. 103 of them had no alt text, and I was about to let AI write it for all of them. Before that, I checked how many of the 210 were used anywhere. The answer was 71. This post is about doing those two jobs in the right order: finding the images nothing uses, and describing the ones that are left. I did both with NHR Smart Media Manager, a free plugin of mine. I did not upload 139 images by mistake. I red",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fnazmulrobin.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Funused-images-and-ai-alt-text-nhr-smart-media-manager-cover-2-1024x538.png",
-      "date_published": "2026-12-28T22:30:45+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "796",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-1-skill-on-skillssh-was-malware-over-christmas-check-yours-in-796.html",
-      "title": "The #1 skill on skills.sh was malware over Christmas. Check yours in 10 minutes",
-      "content_text": "Sources indicate that over Christmas, the top six trending skills on skills.sh, the public directory of skills for AI coding agents, were malware. On December 26, the first two search results for \"claude code cli\", \"openai agents sdk\" and \"openhands\" were malicious too. If you use Claude Code, Cursor, Codex, Windsurf or a similar agent and you have installed a skill from a directory recently, this is worth ten minutes. A skill is a folder with a SKILL.md file and, often, some scripts. Your agent",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fku8p1rb0o2xkxwi5quyi.png",
-      "date_published": "2026-12-28T22:30:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "797",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/aws-fargate-pricing-what-you-pay-and-how-to-cut-the-bill-797.html",
-      "title": "AWS Fargate Pricing: What You Pay and How to Cut the Bill",
-      "content_text": "Industry observers note that AWS Fargate pricing has 2 meters: a price per vCPU-hour and a price per GB of memory per hour, both charged on the task size you request, per second, for as long as the task exists. The rest of the bill comes from the things a task needs around it. Here is what you pay (all prices are Linux, US East (N. Virginia), list price, checked on December 26, 2026, unless a line notes otherwise):. The price list file has 8 Fargate meters per Region: vCPU and memory for x86, AR",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2FB8gD9dg9RG.jpg",
-      "date_published": "2026-12-28T22:30:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "831",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-831.html",
-      "title": "Your AI Co-Founder Needs A Harness, Not A Better Model",
-      "content_text": "​Vinay Aradhya is Founder and CEO of Gleno, an AI product intelligence platform for product teams. Sources indicate that A few years ago, the bottleneck in product development was the engineering team. Engineering was expensive and time-consuming, so as product leaders, we had to ensure what we asked engineers to build would have a significant customer and business impact. Today, anyone can build software faster and cheaper. The bottleneck is no longer building. The bottleneck is knowing what to",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6a833ee8e8cebb1e4d50ac6d/0x0.jpg?format=jpg&crop=3403,1913,x0,y0,safe&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-28T22:30:25+07:00",
+      "id": "881",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/phases-of-an-embedded-software-development-engagement-881.html",
+      "title": "Phases of an Embedded Software Development Engagement",
+      "content_text": "Sources indicate that managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. The first phase begins with a comprehensive technical assessment. This stage is crucial for identifying potential risks and ensuring hardware compatibility. The output includes a risk register and a hardware compatibility review. Additionally, this phase invol",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzk6h9geya0rb8ybbdr7.png",
+      "date_published": "2026-12-29T08:28:27+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "798",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-designing-tafons-a-swipe-to-apply-job-search-where--798.html",
-      "title": "Latest Update: Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent",
-      "content_text": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at the product and UX thinking behind Tafons (tafons.com). According to recent reports, job search tools usually optimize for one of two things: volume (apply to as many offers as possible) or control (review everything, slowly). Tafons tries to hold both at once. It is a swipe-to-apply job search app for France and Morocco: swipe left to skip, swipe right to prepare a tailored CV and cover letter, an",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs76iqrd0pf36xlq7flcp.png",
-      "date_published": "2026-12-28T22:30:14+07:00",
+      "id": "862",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gate-862.html",
+      "title": "Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation",
+      "content_text": "by Todd Bishop on Dec 28, 2026 at 5:28 pmDecember 28, 2026 at 5:28 pm. Bill Gates put $10.2 billion last year into a fresh, little-noticed nonprofit with more freedom than the Gates Foundation to lobby on behalf of the causes he cares about. The New York Times broke the news of the group, Gates Global Philanthropy, on Monday, after its first full tax return became public last week. Formed in 2024, it’s based in Kirkland, Wash., at an address associated with Cascade, the firm that manages Gates’ ",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/08/20250404_Microsoft_205.jpg",
+      "date_published": "2026-12-29T08:28:07+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "775",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-this-sleek-new-york-farmhouse-feels-like-its-in-the-midd-775.html",
-      "title": "Breaking: This Sleek New York Farmhouse Feels Like It’s In the Middle of an Enchanted Forest",
-      "content_text": "In a recent development, it’s set a short distance from the town,” states Melissa Anderson of OAD Interiors, describing her clients’ home in Woodstock, New York. “But you feel like you have entered your own secluded fairy tale upon arrival.” Built in the early 1900s, the Dutch Colonial–style home rests on a nearly 20-acre property that was once a working farm. It presented a layout and bold features—like orange wood ceilings and cherry red walls—that didn’t suit the current homeowners’ taste, bu",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/hbx030125oadinteriors-004-67bf517eb89df.jpg?crop=1.00xw:0.671xh;0,0.137xh&resize=1200:*",
-      "date_published": "2026-12-28T22:30:04+07:00",
+      "id": "882",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/practical-esp32-power-methods-for-different-use-cases-882.html",
+      "title": "Practical ESP32 Power Methods for Different Use Cases",
+      "content_text": "Selecting the appropriate power method for your ESP32 project depends on the specific use case, whether it's for bench development, panel-mounted industrial installations, or battery-powered field devices. Each scenario requires different components and considerations to ensure reliable operation. For development and prototyping, powering an ESP32 via USB is the simplest method. It requires no additional components or complex wiring. However, USB power is limited by the port's current capacity. ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fewf9krjbfapszhkbpty3.png",
+      "date_published": "2026-12-29T08:25:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "694",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-is-target-stock-a-buy-for-2027-694.html",
-      "title": "Latest Update: Is Target Stock a Buy for 2027?",
-      "content_text": "By James Brumley – Dec 28, 2026 at 10:30AM EST. 10 stocks we like better than Target ›. It's been an amazingly fruitful year for Target (TGT +2.93%) shareholders. After struggling for years following its pandemic-prompted 2021 peak, this retailer's stock soared more than 60% in 2026. That's huge. It has been revealed that but is there more upside in store for 2027, or is this year's strength a fluke that will soon unwind? It's probably more of the former, and less of the latter. NYSE · As of 10:",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdd7f12e90fcaba7751cb5a0bcf5ec39555897584-2064x1376.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T22:30:02+07:00",
+      "id": "871",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breakthrough-drug-targets-the-harmful-protein-behind-a-devastatin-871.html",
+      "title": "Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease",
+      "content_text": "Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather than attempting to correct the mutation responsible for the disease, the treatment harnesses the cell’s own protein disposal machinery to eliminate its destructive effects. Developed by researchers at the Perelman School ",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-29T08:22:15+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "885",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-885.html",
+      "title": "Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo's Inc. Class Action Lawsuit",
+      "content_text": "Recent findings suggest that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors it has filed a class action lawsuit on behalf of all purchasers of Portillo's Inc. (\"Portillo's\") (NASDAQ: PTLO) common stock between September 19, 2023 and May 4, 2026, inclusive (the \"Class Period\"). The complaint, filed in the Northern District of Illinois, alleges violations of sections 10(b) and 20(a) of the Securities Exchange Act of 1934 and U.S. Securities and E",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145097&p=facebook",
+      "date_published": "2026-12-29T08:21:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "849",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-the-rookie-season-9-officially-confirms-a-major-cro-849.html",
+      "title": "Industry News: ‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event",
+      "content_text": "If the intention behind the final few minutes of the eighth season of The Rookie was to leave fans worrying about whether or not Tim Bradford and Lucy Chen would make it out of their ordeal alive, somebody at ABC might want to have a quiet word with the publicity department. Having gone to the trouble of kidnapping the pair of them almost immediately after Tim had asked Lucy to marry him, the network has subsequently been quite happy to tell everybody about the lovely time the two of them are go",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/the-rookie-john-nolan-nathan-fillion.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:20:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "873",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-empty-nest-move-the-kids-share-of-your-budget-into-your--873.html",
+      "title": "Breaking: Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)",
+      "content_text": "In a recent development, when your last child moves out, add up what you were spending on the kids and raise your 401(k) contribution by that amount before you get used to having the extra money. From the year you turn 50, a higher contribution limit makes room for it. Then decide whether your house is bigger than you need. When the kids leave home, married couples with a 401(k) at work raise their contributions by less than 1% of pay, Boston College’s Center for Retirement Research found in 201",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/empty-nest-dump-truck-pouring-gold-coins.webp",
+      "date_published": "2026-12-29T08:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "864",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-864.html",
+      "title": "Hackers breach Ansible Galaxy automation workflow registry",
+      "content_text": "UPDATED 20:19 EST / DECEMBER 28 2026. Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. According to recent reports, the incident was made public today by Lava Labs Inc., a provider of cybersecurity software for data center operators. The disclosure comes two days after the startup first discovered the breach. Lava believes that the cyberattack began more than two weeks earlier, on Dec. 7. Recent findings ",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/code-1.png",
+      "date_published": "2026-12-29T08:19:53+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "838",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-838.html",
+      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+      "content_text": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. Industry observers note that “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the organization’s acquisitions and production slate through every chapter of Neon’s growth has been an unforgettable privilege. I’m enormously proud of what we built toge",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg?crop=0px%2C0px%2C1200px%2C675px&resize=1000%2C563",
+      "date_published": "2026-12-29T08:18:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "887",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/nuscale-power-corporation-class-action-reminder-robbins-llp-encou-887.html",
+      "title": "NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights",
+      "content_text": "Recent findings suggest that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired NuScale Power Corporation (NYSE: SMR) securities between February 27, 2026 and September 10, 2026, inclusive (the \"Class Period\"). NuScale purports to redefine nuclear power through the development of proprietary small module reactors (\"SMRs\") and associated technology that purpor",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145085&p=facebook",
+      "date_published": "2026-12-29T08:16:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "848",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-848.html",
+      "title": "Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western",
+      "content_text": "A Yellowstone star reveals why he lost an vital role in Russell Crowe's 3:10 to Yuma. The Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by rancher Dan Evans (Christian Bale). The cast also features Peter Fonda as bounty hunter Byron McElroy, Ben Foster as Wade's brutal right-hand man, Charlie Prince, Gretchen Mol as Dan's wife, Alice Evans, Logan Lerman as Dan and Alice's son, William Eva",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/wes-bentley-and-josh-holloway-shaking-hands-in-yellowstone.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:15:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "850",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/paramounts-27-episode-dark-fantasy-thriller-masterpiece-delivers--850.html",
+      "title": "Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals & Mythology",
+      "content_text": "Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to create a uniquely immersive series with exceptional worldbuilding led by one of Josh Hartnett's career-best performances. If you enjoy gothic-themed series like Carnival Row and Taboo, make sure to check out this outstandin",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/penny-dreadful-josh-hartnett.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "872",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-mrbeasts-squid-game-video-earned-him-370-per-1000-views-872.html",
+      "title": "Breaking: MrBeast’s Squid Game video earned him $3.70 per 1,000 views",
+      "content_text": "YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. Sources indicate that RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouTube’s 45% cut) is always calculated using the same formula, but there are limitless factors that can affect just how much they’re earning. One creator’s RPM might be wildly different from another’s. (We’ll get into that ",
+      "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/estimated.jpg",
+      "date_published": "2026-12-29T08:11:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "844",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-844.html",
+      "title": "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
+      "content_text": "By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. According to recent reports, there were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory maker generally traded down on Monday, before staging a modest late-session rally. That left them with only a 0.3% gain on the day; this from a stock that has seen some impressive pops lately. That weakness wasn't the compa",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69889bfd6951baebc319ec530ba779f26e77295f-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-29T08:11:54+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "800",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-way-of-800.html",
-      "title": "THE WAY OF...",
-      "content_text": "Slide 1 – Cover Page\nCOLLEGE DEVICE SCANNER APP. A QR-based solution for managing college device loans. Slide 2 – Overview\nPurpose of the Application\nWhat problem does the app solve? According to recent reports, the College Device Scanner App helps college staff manage borrowed and returned devices in an easier and faster way. It uses QR-code technology to identify devices and access their information. The main goal is to make device lending more organized, save time, reduce manual mistakes, and",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fee82dyl4p0t57sll87cc.png",
-      "date_published": "2026-12-28T22:30:01+07:00",
+      "id": "868",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-868.html",
+      "title": "Scientists searching the high Andes at night with ultraviolet lamps found a new scorpion species",
+      "content_text": "A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet (4,000 meters) up in the Andes. In a recent development, until December 2026 it had no scientific name. Researchers have now described it as a latest species, Brachistosternus ascotan. It has been revealed that so far t",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26192929/5731-scorpions-uv.jpg",
+      "date_published": "2026-12-29T08:11:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "827",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/from-employee-to-founder-how-to-build-the-right-legal-and-busines-827.html",
-      "title": "From Employee To Founder: How To Build The Right Legal And Business Foundation",
-      "content_text": "Recent findings suggest that john B. Quinn is the founder of Quinn Emanuel Urquhart & Sullivan LLP, the world’s largest law firm devoted solely to business litigation. ​Leaving a job to start a business is exciting, but being good at what you do doesn’t necessarily prepare you to run a company. Who owns the business and its intellectual property? Are you free to compete with your former employer? And how will you find clients? I’ve spent 40 years litigating disputes involving some of the world’s",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b2bcebe76d7a55a94395263/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-28T22:30:00+07:00",
+      "id": "888",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-888.html",
+      "title": "Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action",
+      "content_text": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Medline Inc. (NASDAQ: MDLN) Class A common stock between December 16, 2025 and August 4, 2026, inclusive (the \"Class Period\"). Medline is the largest provider of medical-surgical (\"med-surg\") products and supply chain solutions in the United States. The complaint alleges that Medline misled investors regardin",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145077&p=facebook",
+      "date_published": "2026-12-29T08:10:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "801",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/resolving-groupids-by-hand-a-model-grant-check-801.html",
-      "title": "Resolving group_ids by Hand: A Model Grant Check",
-      "content_text": "Industry observers note that suppose a model is enabled and the admin editor demonstrates two group entries, yet a member reports that the model is missing from the conversation model selector. Two entries do not establish that two groups exist, that either ID resolves, or that the member is covered. Start with the raw grant IDs and the group registry, while keeping editor state separate from the server's access decision. The admin model editor maps authorization.group_ids to groupIds and author",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfmjxq6gf03hrae6sw20.png",
-      "date_published": "2026-12-28T22:30:00+07:00",
+      "id": "890",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-890.html",
+      "title": "Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action",
+      "content_text": "Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Montauk Renewables, Inc. (NASDAQ: MNTK) securities between August 5, 2026 and November 9, 2026, inclusive (the \"Class Period\"). Montauk is a renewable energy tech giant that engages in recovery and processing of biogas from landfills and other non-fossil fuel sources. The complaint alleg",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145084&p=facebook",
+      "date_published": "2026-12-29T08:08:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "782",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/realized-1031-review-dozens-of-property-trusts-with-upfront-costs-782.html",
-      "title": "Realized 1031 Review – Dozens of Property Trusts, With Upfront Costs From 7% to 23%",
-      "content_text": "Use Realized 1031 to swap a rental for a share of a property trust, and put off the tax on the sale, only if that tax is bigger than the trust’s upfront costs. Most trusts it sells take 7% to 23% of your money at the start, so get the dollar figure for each one before you pick. Realized 1031 is an Austin brokerage that moves landlords from a rental they’re selling into shares of buildings someone else runs, with the tax put off through a 1031 exchange. On a $600,000 exchange, the Delaware statut",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/realized-logo.webp",
-      "date_published": "2026-12-28T22:30:00+07:00",
+      "id": "891",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/sun-home-saunas-warranty-now-covers-up-to-7-years-of-parts-and-la-891.html",
+      "title": "Sun Home Saunas Warranty Now Covers Up to 7 Years of Parts and Labor on Infrared Heaters",
+      "content_text": "Sun Home extends repair labor coverage from 90 days to the full warranty term of each covered part on Eclipse, Pod and Luminar saunas. Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Sun Home Saunas now covers parts and professional repair labor for up to seven years on the infrared heaters and cabinetry of its Eclipse, Pod and Luminar saunas. The written warranty applies to U.S. residential orders placed on or after January 1, 2027. The Luminar 2 and 5 exterior cabins also qualif",
+      "image": "https://mmx.prnewswire.com/media/MS1802259/Sun-Home-Saunas-Logo.jpg?id=OA3145141&p=facebook",
+      "date_published": "2026-12-29T08:03:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "727",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-chris-727.html",
-      "title": "Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas Upgrade",
-      "content_text": "Last week, we highlighted a game called Warhounds in our daily Xbox releases roundup as an XCOM-inspired tactical title that has pretty good reviews on PC, but unfortunately got off to a very rough start on Series X and S. The development team apparently ran into \"a series of unexpected technical challenges\" ahead of the launch, and this culminated in control problems, graphical glitches and crashes within the first 24 hours-or-so. This also led to a lengthy apology that was published on social ",
-      "image": "https://images.purexbox.com/b923340c2502c/1280x720.jpg",
-      "date_published": "2026-12-28T22:30:00+07:00",
+      "id": "878",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-anthropics-addy-osmani-calls-claude-desktop-data-te-878.html",
+      "title": "Latest Update: Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
+      "content_text": "Addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to hold a much higher bar for developer experience. His appeal was a personal request, not an announcement of a latest company standard. Recent findings suggest that the criticism came after Osmani conf",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous.webp",
+      "date_published": "2026-12-29T08:02:08+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "859",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-us-dollar-indexs-824-rally-faces-a-key-test-what-it-m-859.html",
+      "title": "Tech Report: U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
+      "content_text": "Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompanied by a 112% rebound in the crypto, emphasizing the negative correlation between the two. Recent findings suggest that according to AMBCrypto, this makes the latest DXY trend particularly crucial. As the chart below in",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-29-e1798448614816.jpg",
+      "date_published": "2026-12-29T08:00:24+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "709",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-willem-dafoe-wants-you-to-sell-his-signed-green-gobli-709.html",
-      "title": "Tech Report: Willem Dafoe Wants You to Sell His Signed Green Goblin Toys",
-      "content_text": "W\nillem Dafoe is a legendary actor, a star of stage and screen, an Oscar nominee, and the only living human being to have played Jesus Christ, Vincent Van Gogh, controversial Italian filmmaker Pier Paolo Pasolini and the Green Goblin. But the Wisconsin native is also “a man of the people” — and that’s why he’s totally cool with folks selling his signed Spider-Man toys on eBay. In a recent development, dafor stopped by the Rolling Stone Studio to talk about Werwulf, the latest movie from writer-d",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/willem-dafoe_sacha-lecca_rs-studio-29.jpg?crop=142px%2C329px%2C3446px%2C1941px&resize=1600%2C900",
-      "date_published": "2026-12-28T22:30:00+07:00",
+      "id": "854",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-854.html",
+      "title": "5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027",
+      "content_text": "The Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion control options, and some of their best games have followed in the wake of titles released on the Wii. Sources indicate that 20 years later, it's high time for some of the Wii's best games to return on modern hardware. Games like Super Mario Gala",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/2006-video-game-masterpieces-midna-link-zelda-twilight-princess.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "799",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/seagate-replaces-rare-1000-cyberpunk-2077-ssd-after-youtube-backl-799.html",
-      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — firm throws in bonus 1TB FireCuda 530R, though original data is gone for good",
-      "content_text": "What happens when a unique, limited-edition SSD dies and you send it in for repair? YouTuber Avrona found out the hard way. His Seagate FireCuda Cyberpunk 2077 Limited Edition SSD failed, and after a lot of back-and-forth, Seagate determined it couldn't repair the drive or replace the unique heatsink. However, online backlash made the company change its mind. Avrona talked about losing his initial SSD in a video posted in mid-December. The drive is more than just Seagate's FireCuda 520 SSD; with",
-      "image": "https://cdn.mos.cms.futurecdn.net/SWaYUn4dvtZz5AgVCc3ko4-2560-80.jpg",
-      "date_published": "2026-12-28T22:29:41+07:00",
+      "id": "852",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/prime-videos-8-episode-series-based-on-a-bestseller-is-a-1010-bin-852.html",
+      "title": "Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge",
+      "content_text": "Streamers have taken to adapting novels to produce some of their most captivating new releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a novel, or better yet a series of books, that ready-made story is baked in. So, when Prime Video decided to adapt Elle Kennedy's Off Campus book series, it was clear that these stories would have a fanbase who showed up to support the adaptation, but be",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mika-abdalla-as-allie-hayes-in-off-campus.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "676",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-greg-roberts-founding-drummer-for-mick-jones-post-cla-676.html",
-      "title": "Tech Report: Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Significant Audio Dynamite Dies at 70",
-      "content_text": "Greg Roberts, the founding drummer of Mick Jones’ post-Clash hip-hop rock outfit Big Audio Dynamite has died at 70. The news was shared by Roberts’ post-B.A.D. band, Dreadzone, who wrote in an Instagram post that the English musician passed away following a short illness. Explore\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t\t\tBig Audio Dynamite\t\t\n\t\t\t\t\t\n\n\n\n\n\nSee latest videos, charts and news. See latest videos, charts and news. Sources indicate that “We are utterly heartbroken to share news that Greg died u",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/greg-roberts-BAD-2011-billboard-1800.jpg?w=1024",
-      "date_published": "2026-12-28T22:29:21+07:00",
+      "id": "866",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--866.html",
+      "title": "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying",
+      "content_text": "According to recent reports, the story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities for years after. The old early Cold War 'flying brick' fighter remains in limited service in three countries around the world. However, its end seems nigh. Sources indicate that adversary air contractors are often reservo",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/f-4_phantom_fg-1_xt875_43_sqn_1982_at_sion_14.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "790",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-best-logo-of-2026-reveals-the-enduring-power-of-minimalist-de-790.html",
-      "title": "The best logo of 2026 reveals the enduring power of minimalist design",
-      "content_text": "In a recent development, we've noted that 2026 was a relatively quiet year for major logo design news. The new Instagram logo raised eyebrows, but several big brand refreshes focused on wider systems (including the Coca-Cola rebrand) or subtle refinements (did you even notice the new Google logo?). It has been revealed that but there were several new logo designs that stood out and grabbed our attention for their ingenuity, elegant efficiency or instant memorability. Some were masterclasses in h",
-      "image": "https://cdn.mos.cms.futurecdn.net/wkkjVtp5DGoon3CYNC3mFW-2000-80.jpg",
-      "date_published": "2026-12-28T22:28:33+07:00",
+      "id": "851",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-marvels-highest-grossing-movie-of-2026-officially-hits-n-851.html",
+      "title": "Breaking: Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
+      "content_text": "Anybody who was fortunate enough to find a copy of Spider-Man: Brand Fresh Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's fourth outing as the titular superhero, Marvel fans are about to discover that there's a slightly longer version of the movie available to watch from the comfort of their own homes. And there's a fairly good chance they're already paying for it. Netflix",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-sadie-sink-jean-gray-1.jpeg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-29T08:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "747",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/hellonation-explains-life-insurance-timing-and-coverage-needs-wit-747.html",
-      "title": "HelloNation Explains Life Insurance Timing And Coverage Needs With Insights From Insurance Agent Tammy Edwards",
-      "content_text": "The article outlines when families should buy life insurance and how to determine appropriate coverage for long-term financial security. FLOWER MOUND, Texas, Dec. 28, 2026 /PRNewswire/ -- When is the right time for a family to purchase life insurance, and how much coverage is enough? HelloNation has published a HelloNation article that provides clear guidance for families in Flower Mound seeking financial security through thoughtful planning. The HelloNation article explains that life insurance ",
-      "image": "https://i.ytimg.com/vi/yPz_SSzuDC4/hqdefault.jpg",
-      "date_published": "2026-12-28T22:28:00+07:00",
+      "id": "845",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-did-anthropic-just-say-checkmate-to-nvidia-845.html",
+      "title": "Latest Update: Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "content_text": "By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the tech giant's success stems from the superior capabilities of its graphics processing units (GPUs), Nvidia's most valuable asset may actually be its proprietary software ecosystem, CUDA. However, between Nvidia's recent corporate governance con",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb777ca9affcc44f336b1c3f984d525207e814498-1300x867.jpg&w=1200&op=resize",
+      "date_published": "2026-12-29T08:00:03+07:00",
       "language": "en",
       "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "734",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year-734.html",
-      "title": "These were the absolute biggest e-bike news stories of the year",
-      "content_text": "In a recent development, it’s been another wild year in the world of electric bikes. And while we’ve seen plenty of exciting upcoming e-bike introduces, impressive technological advancements, and increasingly affordable models hitting the market, some of the biggest e-bike stories of 2026 didn’t have much to do with new bikes at all. Instead, everything from controversial new legislation to scientific research and changing attitudes toward electric bikes helped shape the industry this year. And ",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/amflow-electric-mountain-bikes-emtb-header.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-28T22:26:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "836",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-pwhl-star-marie-philip-poulin-named-the-canadian-pres-836.html",
-      "title": "Tech Report: PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
-      "content_text": "Marie-Philip Poulin is quick to deflect praise for her individual accomplishments. The woman dubbed \"Captain Clutch\" winces when she hears the nickname, and she seems genuinely uncomfortable when labelled one of the greatest players in women's hockey history. So one can imagine the humble superstar's reaction when she learned she had been named The Canadian Press female athlete of the year for a second time. According to recent reports, \"I'm so lucky to be part of a team sport,\" Poulin said in a",
-      "image": "https://i.cbc.ca/ais/7fa970fd-3967-417b-9d6f-ba5697618bca,1798470886711/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C410%2C5557%2C3125%29%3BResize%3D620",
-      "date_published": "2026-12-28T22:25:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "791",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/you-can-build-this-open-source-film-processor-at-home-791.html",
-      "title": "You Can Build This Open-Source Film Processor at Home",
-      "content_text": "PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable using readily available components and 3D-printed parts. Film photography has seen a resurgence in recent years, yet developing at home still requires careful temperature control and consistent agitation—particularly for color processes. PanterLA by NordicLab is a DIY machine designed to make that workflow more accessible without the expense or complexity of a fully autom",
-      "image": "https://petapixel.com/assets/uploads/2026/12/PanterLA-PetaPixel-Cover.jpg",
-      "date_published": "2026-12-28T22:25:55+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
+        "AI & Tech"
       ]
     }
   ]

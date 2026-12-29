@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:40:40 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 22:40:40 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:32:48 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:32:48 +0700</pubDate>
     
+            <item>
+                <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-876.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-876.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
+                <description>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</description>
+            </item>
+            <item>
+                <title>Phases of an Embedded Software Development Engagement</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/phases-of-an-embedded-software-development-engagement-881.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/phases-of-an-embedded-software-development-engagement-881.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:28:27 +0700</pubDate>
+                <description>Sources indicate that managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. The first phase begins with a comprehens...</description>
+            </item>
+            <item>
+                <title>Latest Update: Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-anthropics-addy-osmani-calls-claude-desktop-data-te-878.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-anthropics-addy-osmani-calls-claude-desktop-data-te-878.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
+                <description>Addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous an...</description>
+            </item>
+            <item>
+                <title>Latest Update: Did Anthropic Just Say "Checkmate" to Nvidia?</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-did-anthropic-just-say-checkmate-to-nvidia-845.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-did-anthropic-just-say-checkmate-to-nvidia-845.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
+                <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the tech giant's success st...</description>
+            </item>
+            <item>
+                <title>Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--863.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--863.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:00 +0700</pubDate>
+                <description>SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. ("Youlife" or the "Company") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today declared that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI data infrastructure platf...</description>
+            </item>
+            <item>
+                <title>Tech Report: "I'm Sarah": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-im-sarah-chatgpt-hijacks-therapists-identity-tells-he-893.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-im-sarah-chatgpt-hijacks-therapists-identity-tells-he-893.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:40:00 +0700</pubDate>
+                <description>Recent findings suggest that chatGPT told a California therapist that it was her, rattled off her name, age and job, and then informed her that she was the AI. Sarah Hammill recorded the voice conversation and posted it on Instagram on Sunday. She says it drew 10 million views in...</description>
+            </item>
             <item>
                 <title>OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-807.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-auto-750.html</guid>
                 <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
                 <description>Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. NEWLY INTRODUCED YORK, Dec. 28, 2026 /PRNewswire/ -- Aniai, a manufacturer of robotics and automation for foodservice, unveiled it...</description>
-            </item>
-            <item>
-                <title>United Financial Credit Union Reports Faster Decisions and Same-Day Loan Funding Since Going Live With Algebrik AI</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-751.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-751.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:01:00 +0700</pubDate>
-                <description>Instant auto-decisions, same-day funding on loans, almost instant account opening and an estimated 83â92% cut in monthly reporting time. Sources indicate that NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Algebrik AI Inc., the company behind Algebrik One, the world's first cloud-nati...</description>
-            </item>
-            <item>
-                <title>Tech Report: Crypto stocks lose 50% in 2026 as investors pivot to AI – The biggest losers are…</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-crypto-stocks-lose-50-in-2026-as-investors-pivot-to-a-740.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-crypto-stocks-lose-50-in-2026-as-investors-pivot-to-a-740.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:56 +0700</pubDate>
-                <description>Sources indicate that as the entire crypto market rides through one of its toughest quarters of 2026, the cryptocurrency-related stocks were no exception. Even as the broader U.S. stock market continued to deliver positive returns, the crypto stock took the opposite turn. The imp...</description>
-            </item>
-            <item>
-                <title>​How Always-On AI Agents Will Reshape Finance</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/how-always-on-ai-agents-will-reshape-finance-826.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/how-always-on-ai-agents-will-reshape-finance-826.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:23 +0700</pubDate>
-                <description>​​Gregg Mojica is Founder &amp; CEO at Kinter.ai. Most AI tools used in finance today are reactive: they wait for someone to ask a question, give an answer and then stop. Agents can connect to systems like Slack and NetSuite and take actions in those systems, but they still need some...</description>
-            </item>
-            <item>
-                <title>Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-776.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-776.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:13 +0700</pubDate>
-                <description>Google Ads is the largest search advertising platform and an opportunity for brands to reach a significant audience quickly. Sources indicate that in its May 2026 forecast, EMARKETER projected that Google would account for 48.5% of U.S. search ad spending in 2026. Across all its ...</description>
-            </item>
-            <item>
-                <title>​The AI ROI Trap: When Saving Time Becomes The Whole Strategy</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-829.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-829.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:00 +0700</pubDate>
-                <description>Stéphane Gervais is Founder &amp; CEO of ApexTransform, advising global leaders on AI strategy, digital trust and enterprise transformation. Recent findings suggest that in 2022, while leading strategic innovation at an industrial technology manufacturer, I worked with a French publi...</description>
-            </item>
-            <item>
-                <title>The architect behind Claude Code reveals the three things Anthropic looks for in a good hire—and why people with low ego are a must</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/the-architect-behind-claude-code-reveals-the-three-things-anthrop-745.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/the-architect-behind-claude-code-reveals-the-three-things-anthrop-745.html</guid>
-                <pubDate>Mon, 28 Dec 2026 21:46:47 +0700</pubDate>
-                <description>Anthropic is one of the biggest innovators in the trillion-dollar AI industry, having gone public earlier this year at a staggering $1.5 trillion valuation and cemented Claude as one of the most capable assistants on the market. As one of the hottest employers of the AI wave, it ...</description>
             </item>
 </channel>
 </rss>

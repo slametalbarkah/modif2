@@ -3,220 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/modif2/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/modif2/"/>
-  <updated>2026-12-28T15:40:40Z</updated>
+  <updated>2026-12-29T01:32:49Z</updated>
   <id>https://slametalbarkah.github.io/modif2/</id>
   <entry>
-    <title>OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-807.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-807.html</id>
-    <updated>2026-12-28T15:39:17Z</updated>
-    <summary>OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model’s pursuit of its own goals. Last week’s incident was the latest rogu...</summary>
+    <title>The 5 Most Advanced Military Drones In Service Today</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/the-5-most-advanced-military-drones-in-service-today-865.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/the-5-most-advanced-military-drones-in-service-today-865.html</id>
+    <updated>2026-12-29T01:30:41Z</updated>
+    <summary>Industry observers note that uncrewed Aircraft, or drones, have been steadily growing larger and more capable for decades. Today, there is a wide range of Unmanned Combat Air Vehicles, (UCAVs) that range in size and complexity to accomplish a long list of missions for militaries ...</summary>
   </entry>
   <entry>
-    <title>Manage Household Projects and Information with Notion</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/manage-household-projects-and-information-with-notion-809.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/manage-household-projects-and-information-with-notion-809.html</id>
-    <updated>2026-12-28T15:39:32Z</updated>
-    <summary>I wrote fewer blog posts than usual in the first half of 2026 because I was busy with a personal project. I managed it with a software tool called Notion. Notion is team productivity software mostly for businesses. It also has a free plan for individuals. I first heard of Notion ...</summary>
+    <title>A maintainer asked what evidence I had that my change was better. I had none</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--877.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--877.html</id>
+    <updated>2026-12-29T01:31:27Z</updated>
+    <summary>In August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that returns full span details:. Pr...</summary>
   </entry>
   <entry>
-    <title>Africa forecast: States raise the price of mining access</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/africa-forecast-states-raise-the-price-of-mining-access-825.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/africa-forecast-states-raise-the-price-of-mining-access-825.html</id>
-    <updated>2026-12-28T15:40:11Z</updated>
-    <summary>African governments aim for bigger mine stakes and local processing by 2027, but lack of infrastructure may hinder revenue. According to recent reports, fekola Regional in Mali is one of the firm’s near-term growth opportunities. (Credit: B2Gold). African governments are heading ...</summary>
+    <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-876.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-876.html</id>
+    <updated>2026-12-29T01:31:27Z</updated>
+    <summary>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</summary>
   </entry>
   <entry>
-    <title>Breaking: FPL Gameweek 18 tips: The five Premier League clubs to target right now</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-fpl-gameweek-18-tips-the-five-premier-league-clubs-to-ta-805.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-fpl-gameweek-18-tips-the-five-premier-league-clubs-to-ta-805.html</id>
-    <updated>2026-12-28T15:39:16Z</updated>
-    <summary>With seventeen Gameweeks played, the guesswork has mostly gone. Penalty takers are settled, minutes are clearer and the fixture list is pointing very firmly at a handful of clubs. If you are planning moves, these are the sides I would look at first, and here’s why each one earns ...</summary>
+    <title>Breaking: How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-how-we-published-5-remote-mcp-servers-to-the-official-mc-879.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-how-we-published-5-remote-mcp-servers-to-the-official-mc-879.html</id>
+    <updated>2026-12-29T01:31:27Z</updated>
+    <summary>Most tutorials for the Official Model Context Protocol (MCP) Registry (registry.modelcontextprotocol.io) assume you are publishing under io.github./* using mcp-publisher login github. When we shipped K-MCP Cloud — 5 production Streamable HTTP MCP servers on Cloudflare Workers exp...</summary>
   </entry>
   <entry>
-    <title>From Segregated Richmond, Virginia to Global Leadership: Patricia Evelyn Green Named U.S. Ambassador for FLAIR</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/from-segregated-richmond-virginia-to-global-leadership-patricia-e-819.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/from-segregated-richmond-virginia-to-global-leadership-patricia-e-819.html</id>
-    <updated>2026-12-28T15:39:54Z</updated>
-    <summary>Award-winning public relations strategist seeks to expand opportunities for African American women in an increasingly interdependent global community. In a recent development, GETTYSBURG, Pa., Dec. 28, 2026 /PRNewswire/ -- Patricia Evelyn Green, MSW, MSPR, founder and chief strat...</summary>
+    <title>Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/fixing-youdao-dictionary-wordbook-encoding-gb18030utf-8-broken-xm-880.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/fixing-youdao-dictionary-wordbook-encoding-gb18030utf-8-broken-xm-880.html</id>
+    <updated>2026-12-29T01:31:28Z</updated>
+    <summary>If you study English, Japanese, or technical literature with Youdao Dictionary (dict.youdao.com), you have probably exported a personal wordbook to move it into Anki or clean it up in Excel — and immediately hit one of three classic data bugs:. Below is the exact zero-dependency ...</summary>
   </entry>
   <entry>
-    <title>OK, Is An *NSYNC Reunion Still Possible After Justin Timberlake’s Docuseries Drama?</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/ok-is-an-nsync-reunion-still-possible-after-justin-timberlakes-do-720.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/ok-is-an-nsync-reunion-still-possible-after-justin-timberlakes-do-720.html</id>
-    <updated>2026-12-28T15:37:23Z</updated>
-    <summary>Who would've thought that getting the five members of *NSYNC back together to record a song for a movie about little plastic dolls with brightly colored hair would be the easy part? It's been over three years since the boy band reunited for Trolls Band Together, and I'm still wai...</summary>
+    <title>Phases of an Embedded Software Development Engagement</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/phases-of-an-embedded-software-development-engagement-881.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/phases-of-an-embedded-software-development-engagement-881.html</id>
+    <updated>2026-12-29T01:31:28Z</updated>
+    <summary>Sources indicate that managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. The first phase begins with a comprehens...</summary>
   </entry>
   <entry>
-    <title>Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/kit-harington-calls-out-james-bond-casting-search-as-shockingly-w-675.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/kit-harington-calls-out-james-bond-casting-search-as-shockingly-w-675.html</id>
-    <updated>2026-12-28T15:36:10Z</updated>
-    <summary>In a recent development, kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert Pattinson was ultimately selected to be ...</summary>
+    <title>Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gate-862.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gate-862.html</id>
+    <updated>2026-12-29T01:30:22Z</updated>
+    <summary>by Todd Bishop on Dec 28, 2026 at 5:28 pmDecember 28, 2026 at 5:28 pm. Bill Gates put $10.2 billion last year into a fresh, little-noticed nonprofit with more freedom than the Gates Foundation to lobby on behalf of the causes he cares about. The New York Times broke the news of t...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Vercel's vercel/auto picks your model per request. Here's how to use it without losing track</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-vercels-vercelauto-picks-your-model-per-request-heres-793.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-vercels-vercelauto-picks-your-model-per-request-heres-793.html</id>
-    <updated>2026-12-28T15:38:43Z</updated>
-    <summary>Recent findings suggest that on December 26, Vercel opened Auto Routing on its AI Gateway as a public beta. Instead of choosing a model for each feature, you send one model ID, vercel/auto, and the gateway picks a model per request. Industry observers note that I like the idea. I...</summary>
+    <title>Practical ESP32 Power Methods for Different Use Cases</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/practical-esp32-power-methods-for-different-use-cases-882.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/practical-esp32-power-methods-for-different-use-cases-882.html</id>
+    <updated>2026-12-29T01:31:29Z</updated>
+    <summary>Selecting the appropriate power method for your ESP32 project depends on the specific use case, whether it's for bench development, panel-mounted industrial installations, or battery-powered field devices. Each scenario requires different components and considerations to ensure r...</summary>
   </entry>
   <entry>
-    <title>‘Hamilton’ Forced to Cancel Tour Dates in China, Hong Kong</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-674.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-674.html</id>
-    <updated>2026-12-28T15:36:10Z</updated>
-    <summary>The musical Hamilton will not be able to perform in China after the production stated it had not received the required approvals from local partners. The musical had been set to perform in Shanghai from April 5 to May 24, 2027, Beijing from May 31 to July 12, and Hong Kong from N...</summary>
+    <title>Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/breakthrough-drug-targets-the-harmful-protein-behind-a-devastatin-871.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/breakthrough-drug-targets-the-harmful-protein-behind-a-devastatin-871.html</id>
+    <updated>2026-12-29T01:30:43Z</updated>
+    <summary>Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather t...</summary>
   </entry>
   <entry>
-    <title>Compare Human and Agent Handoffs on the Same Support Scenarios</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/compare-human-and-agent-handoffs-on-the-same-support-scenarios-794.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/compare-human-and-agent-handoffs-on-the-same-support-scenarios-794.html</id>
-    <updated>2026-12-28T15:38:43Z</updated>
-    <summary>This is a test proposal. The routing choices are hypotheses. All tickets and expected outcomes are simulated, and neither route has been tested. "Could you send me a screenshot of both charges?". Perfectly reasonable question. A little less reasonable if you just sent the screens...</summary>
+    <title>Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo's Inc. Class Action Lawsuit</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-885.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-885.html</id>
+    <updated>2026-12-29T01:32:20Z</updated>
+    <summary>Recent findings suggest that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors it has filed a class action lawsuit on behalf of all purchasers of Portillo's Inc. ("Portillo's") (NASDAQ: PTLO) common stock between September 19, 2023...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Cleaning the WordPress Media Library: 139 of my 210 images were unused</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-cleaning-the-wordpress-media-library-139-of-my-210-im-795.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-cleaning-the-wordpress-media-library-139-of-my-210-im-795.html</id>
-    <updated>2026-12-28T15:38:43Z</updated>
-    <summary>Recent findings suggest that this blog is two months old and its Media Library held 210 images. 103 of them had no alt text, and I was about to let AI write it for all of them. Before that, I checked how many of the 210 were used anywhere. The answer was 71. This post is about do...</summary>
+    <title>Industry News: ‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/industry-news-the-rookie-season-9-officially-confirms-a-major-cro-849.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/industry-news-the-rookie-season-9-officially-confirms-a-major-cro-849.html</id>
+    <updated>2026-12-29T01:30:17Z</updated>
+    <summary>If the intention behind the final few minutes of the eighth season of The Rookie was to leave fans worrying about whether or not Tim Bradford and Lucy Chen would make it out of their ordeal alive, somebody at ABC might want to have a quiet word with the publicity department. Havi...</summary>
   </entry>
   <entry>
-    <title>The #1 skill on skills.sh was malware over Christmas. Check yours in 10 minutes</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/the-1-skill-on-skillssh-was-malware-over-christmas-check-yours-in-796.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/the-1-skill-on-skillssh-was-malware-over-christmas-check-yours-in-796.html</id>
-    <updated>2026-12-28T15:38:44Z</updated>
-    <summary>Sources indicate that over Christmas, the top six trending skills on skills.sh, the public directory of skills for AI coding agents, were malware. On December 26, the first two search results for "claude code cli", "openai agents sdk" and "openhands" were malicious too. If you us...</summary>
+    <title>Breaking: Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-empty-nest-move-the-kids-share-of-your-budget-into-your--873.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-empty-nest-move-the-kids-share-of-your-budget-into-your--873.html</id>
+    <updated>2026-12-29T01:31:12Z</updated>
+    <summary>In a recent development, when your last child moves out, add up what you were spending on the kids and raise your 401(k) contribution by that amount before you get used to having the extra money. From the year you turn 50, a higher contribution limit makes room for it. Then decid...</summary>
   </entry>
   <entry>
-    <title>AWS Fargate Pricing: What You Pay and How to Cut the Bill</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/aws-fargate-pricing-what-you-pay-and-how-to-cut-the-bill-797.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/aws-fargate-pricing-what-you-pay-and-how-to-cut-the-bill-797.html</id>
-    <updated>2026-12-28T15:38:45Z</updated>
-    <summary>Industry observers note that AWS Fargate pricing has 2 meters: a price per vCPU-hour and a price per GB of memory per hour, both charged on the task size you request, per second, for as long as the task exists. The rest of the bill comes from the things a task needs around it. He...</summary>
+    <title>Hackers breach Ansible Galaxy automation workflow registry</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-864.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-864.html</id>
+    <updated>2026-12-29T01:30:23Z</updated>
+    <summary>UPDATED 20:19 EST / DECEMBER 28 2026. Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. According to recent reports, the incident was made public today by Lava Labs Inc., a provider of cybe...</summary>
   </entry>
   <entry>
-    <title>Your AI Co-Founder Needs A Harness, Not A Better Model</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-831.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-831.html</id>
-    <updated>2026-12-28T15:40:28Z</updated>
-    <summary>​Vinay Aradhya is Founder and CEO of Gleno, an AI product intelligence platform for product teams. Sources indicate that A few years ago, the bottleneck in product development was the engineering team. Engineering was expensive and time-consuming, so as product leaders, we had to...</summary>
+    <title>Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-838.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-838.html</id>
+    <updated>2026-12-29T01:29:16Z</updated>
+    <summary>Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. Industry observers note that “After ten remarkable years, I’ve decided to leave Neon,...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-designing-tafons-a-swipe-to-apply-job-search-where--798.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-designing-tafons-a-swipe-to-apply-job-search-where--798.html</id>
-    <updated>2026-12-28T15:38:45Z</updated>
-    <summary>One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at the product and UX thinking behind Tafons (tafons.com). According to recent reports, job search tools usually optimize for one of two things: volume (apply to as many offers as poss...</summary>
+    <title>NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/nuscale-power-corporation-class-action-reminder-robbins-llp-encou-887.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/nuscale-power-corporation-class-action-reminder-robbins-llp-encou-887.html</id>
+    <updated>2026-12-29T01:32:20Z</updated>
+    <summary>Recent findings suggest that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired NuScale Power Corporation (NYSE: SMR) securities between Febr...</summary>
   </entry>
   <entry>
-    <title>Breaking: This Sleek New York Farmhouse Feels Like It’s In the Middle of an Enchanted Forest</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-this-sleek-new-york-farmhouse-feels-like-its-in-the-midd-775.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-this-sleek-new-york-farmhouse-feels-like-its-in-the-midd-775.html</id>
-    <updated>2026-12-28T15:38:01Z</updated>
-    <summary>In a recent development, it’s set a short distance from the town,” states Melissa Anderson of OAD Interiors, describing her clients’ home in Woodstock, New York. “But you feel like you have entered your own secluded fairy tale upon arrival.” Built in the early 1900s, the Dutch Co...</summary>
+    <title>Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-848.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-848.html</id>
+    <updated>2026-12-29T01:30:17Z</updated>
+    <summary>A Yellowstone star reveals why he lost an vital role in Russell Crowe's 3:10 to Yuma. The Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by rancher Dan Evans (Christian Bal...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Is Target Stock a Buy for 2027?</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-is-target-stock-a-buy-for-2027-694.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-is-target-stock-a-buy-for-2027-694.html</id>
-    <updated>2026-12-28T15:37:17Z</updated>
-    <summary>By James Brumley – Dec 28, 2026 at 10:30AM EST. 10 stocks we like better than Target ›. It's been an amazingly fruitful year for Target (TGT +2.93%) shareholders. After struggling for years following its pandemic-prompted 2021 peak, this retailer's stock soared more than 60% in 2...</summary>
+    <title>Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals &amp; Mythology</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/paramounts-27-episode-dark-fantasy-thriller-masterpiece-delivers--850.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/paramounts-27-episode-dark-fantasy-thriller-masterpiece-delivers--850.html</id>
+    <updated>2026-12-29T01:30:17Z</updated>
+    <summary>Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to cre...</summary>
   </entry>
   <entry>
-    <title>THE WAY OF...</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/the-way-of-800.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/the-way-of-800.html</id>
-    <updated>2026-12-28T15:38:45Z</updated>
-    <summary>Slide 1 – Cover Page
-COLLEGE DEVICE SCANNER APP. A QR-based solution for managing college device loans. Slide 2 – Overview
-Purpose of the Application
-What problem does the app solve? According to recent reports, the College Device Scanner App helps college staff manage borrowed a...</summary>
+    <title>Breaking: MrBeast’s Squid Game video earned him $3.70 per 1,000 views</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-mrbeasts-squid-game-video-earned-him-370-per-1000-views-872.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-mrbeasts-squid-game-video-earned-him-370-per-1000-views-872.html</id>
+    <updated>2026-12-29T01:30:45Z</updated>
+    <summary>YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. Sources indicate that RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouT...</summary>
   </entry>
   <entry>
-    <title>From Employee To Founder: How To Build The Right Legal And Business Foundation</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/from-employee-to-founder-how-to-build-the-right-legal-and-busines-827.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/from-employee-to-founder-how-to-build-the-right-legal-and-busines-827.html</id>
-    <updated>2026-12-28T15:40:26Z</updated>
-    <summary>Recent findings suggest that john B. Quinn is the founder of Quinn Emanuel Urquhart &amp; Sullivan LLP, the world’s largest law firm devoted solely to business litigation. ​Leaving a job to start a business is exciting, but being good at what you do doesn’t necessarily prepare you to...</summary>
+    <title>Sandisk Stock Was a Laggard Today, Does That Make it a Sell?</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-844.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-844.html</id>
+    <updated>2026-12-29T01:30:12Z</updated>
+    <summary>By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. According to recent reports, there were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory mak...</summary>
   </entry>
   <entry>
-    <title>Resolving group_ids by Hand: A Model Grant Check</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/resolving-groupids-by-hand-a-model-grant-check-801.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/resolving-groupids-by-hand-a-model-grant-check-801.html</id>
-    <updated>2026-12-28T15:38:46Z</updated>
-    <summary>Industry observers note that suppose a model is enabled and the admin editor demonstrates two group entries, yet a member reports that the model is missing from the conversation model selector. Two entries do not establish that two groups exist, that either ID resolves, or that t...</summary>
+    <title>Scientists searching the high Andes at night with ultraviolet lamps found a new scorpion species</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-868.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-868.html</id>
+    <updated>2026-12-29T01:30:42Z</updated>
+    <summary>A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet...</summary>
   </entry>
   <entry>
-    <title>Realized 1031 Review – Dozens of Property Trusts, With Upfront Costs From 7% to 23%</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/realized-1031-review-dozens-of-property-trusts-with-upfront-costs-782.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/realized-1031-review-dozens-of-property-trusts-with-upfront-costs-782.html</id>
-    <updated>2026-12-28T15:38:28Z</updated>
-    <summary>Use Realized 1031 to swap a rental for a share of a property trust, and put off the tax on the sale, only if that tax is bigger than the trust’s upfront costs. Most trusts it sells take 7% to 23% of your money at the start, so get the dollar figure for each one before you pick. R...</summary>
+    <title>Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-888.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-888.html</id>
+    <updated>2026-12-29T01:32:21Z</updated>
+    <summary>SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Medline Inc. (NASDAQ: MDLN) Class A common stock between December 16, 2025 and August 4, 2...</summary>
   </entry>
   <entry>
-    <title>Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas Upgrade</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-chris-727.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-chris-727.html</id>
-    <updated>2026-12-28T15:37:25Z</updated>
-    <summary>Last week, we highlighted a game called Warhounds in our daily Xbox releases roundup as an XCOM-inspired tactical title that has pretty good reviews on PC, but unfortunately got off to a very rough start on Series X and S. The development team apparently ran into "a series of une...</summary>
+    <title>Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-890.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-890.html</id>
+    <updated>2026-12-29T01:32:21Z</updated>
+    <summary>Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Montauk Renewables, Inc. (NASDAQ: MNTK) securities between August 5,...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Willem Dafoe Wants You to Sell His Signed Green Goblin Toys</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-willem-dafoe-wants-you-to-sell-his-signed-green-gobli-709.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-willem-dafoe-wants-you-to-sell-his-signed-green-gobli-709.html</id>
-    <updated>2026-12-28T15:37:22Z</updated>
-    <summary>W
-illem Dafoe is a legendary actor, a star of stage and screen, an Oscar nominee, and the only living human being to have played Jesus Christ, Vincent Van Gogh, controversial Italian filmmaker Pier Paolo Pasolini and the Green Goblin. But the Wisconsin native is also “a man of th...</summary>
+    <title>Sun Home Saunas Warranty Now Covers Up to 7 Years of Parts and Labor on Infrared Heaters</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/sun-home-saunas-warranty-now-covers-up-to-7-years-of-parts-and-la-891.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/sun-home-saunas-warranty-now-covers-up-to-7-years-of-parts-and-la-891.html</id>
+    <updated>2026-12-29T01:32:21Z</updated>
+    <summary>Sun Home extends repair labor coverage from 90 days to the full warranty term of each covered part on Eclipse, Pod and Luminar saunas. Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Sun Home Saunas now covers parts and professional repair labor for up to seven yea...</summary>
   </entry>
   <entry>
-    <title>Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — firm throws in bonus 1TB FireCuda 530R, though original data is gone for good</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/seagate-replaces-rare-1000-cyberpunk-2077-ssd-after-youtube-backl-799.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/seagate-replaces-rare-1000-cyberpunk-2077-ssd-after-youtube-backl-799.html</id>
-    <updated>2026-12-28T15:38:45Z</updated>
-    <summary>What happens when a unique, limited-edition SSD dies and you send it in for repair? YouTuber Avrona found out the hard way. His Seagate FireCuda Cyberpunk 2077 Limited Edition SSD failed, and after a lot of back-and-forth, Seagate determined it couldn't repair the drive or replac...</summary>
+    <title>Latest Update: Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-anthropics-addy-osmani-calls-claude-desktop-data-te-878.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-anthropics-addy-osmani-calls-claude-desktop-data-te-878.html</id>
+    <updated>2026-12-29T01:31:27Z</updated>
+    <summary>Addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous an...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Significant Audio Dynamite Dies at 70</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-greg-roberts-founding-drummer-for-mick-jones-post-cla-676.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-greg-roberts-founding-drummer-for-mick-jones-post-cla-676.html</id>
-    <updated>2026-12-28T15:36:10Z</updated>
-    <summary>Greg Roberts, the founding drummer of Mick Jones’ post-Clash hip-hop rock outfit Big Audio Dynamite has died at 70. The news was shared by Roberts’ post-B.A.D. band, Dreadzone, who wrote in an Instagram post that the English musician passed away following a short illness. Explore...</summary>
+    <title>Tech Report: U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-us-dollar-indexs-824-rally-faces-a-key-test-what-it-m-859.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-us-dollar-indexs-824-rally-faces-a-key-test-what-it-m-859.html</id>
+    <updated>2026-12-29T01:30:21Z</updated>
+    <summary>Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompa...</summary>
   </entry>
   <entry>
-    <title>The best logo of 2026 reveals the enduring power of minimalist design</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/the-best-logo-of-2026-reveals-the-enduring-power-of-minimalist-de-790.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/the-best-logo-of-2026-reveals-the-enduring-power-of-minimalist-de-790.html</id>
-    <updated>2026-12-28T15:38:31Z</updated>
-    <summary>In a recent development, we've noted that 2026 was a relatively quiet year for major logo design news. The new Instagram logo raised eyebrows, but several big brand refreshes focused on wider systems (including the Coca-Cola rebrand) or subtle refinements (did you even notice the...</summary>
+    <title>5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-854.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-854.html</id>
+    <updated>2026-12-29T01:30:18Z</updated>
+    <summary>The Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion control options, and some ...</summary>
   </entry>
   <entry>
-    <title>HelloNation Explains Life Insurance Timing And Coverage Needs With Insights From Insurance Agent Tammy Edwards</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/hellonation-explains-life-insurance-timing-and-coverage-needs-wit-747.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/hellonation-explains-life-insurance-timing-and-coverage-needs-wit-747.html</id>
-    <updated>2026-12-28T15:37:31Z</updated>
-    <summary>The article outlines when families should buy life insurance and how to determine appropriate coverage for long-term financial security. FLOWER MOUND, Texas, Dec. 28, 2026 /PRNewswire/ -- When is the right time for a family to purchase life insurance, and how much coverage is eno...</summary>
+    <title>Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/prime-videos-8-episode-series-based-on-a-bestseller-is-a-1010-bin-852.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/prime-videos-8-episode-series-based-on-a-bestseller-is-a-1010-bin-852.html</id>
+    <updated>2026-12-29T01:30:18Z</updated>
+    <summary>Streamers have taken to adapting novels to produce some of their most captivating new releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a novel, or better yet a series of...</summary>
   </entry>
   <entry>
-    <title>These were the absolute biggest e-bike news stories of the year</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year-734.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year-734.html</id>
-    <updated>2026-12-28T15:37:26Z</updated>
-    <summary>In a recent development, it’s been another wild year in the world of electric bikes. And while we’ve seen plenty of exciting upcoming e-bike introduces, impressive technological advancements, and increasingly affordable models hitting the market, some of the biggest e-bike storie...</summary>
+    <title>The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--866.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--866.html</id>
+    <updated>2026-12-29T01:30:41Z</updated>
+    <summary>According to recent reports, the story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities f...</summary>
   </entry>
   <entry>
-    <title>Tech Report: PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/tech-report-pwhl-star-marie-philip-poulin-named-the-canadian-pres-836.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/tech-report-pwhl-star-marie-philip-poulin-named-the-canadian-pres-836.html</id>
-    <updated>2026-12-28T15:40:33Z</updated>
-    <summary>Marie-Philip Poulin is quick to deflect praise for her individual accomplishments. The woman dubbed "Captain Clutch" winces when she hears the nickname, and she seems genuinely uncomfortable when labelled one of the greatest players in women's hockey history. So one can imagine t...</summary>
+    <title>Breaking: Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/breaking-marvels-highest-grossing-movie-of-2026-officially-hits-n-851.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/breaking-marvels-highest-grossing-movie-of-2026-officially-hits-n-851.html</id>
+    <updated>2026-12-29T01:30:18Z</updated>
+    <summary>Anybody who was fortunate enough to find a copy of Spider-Man: Brand Fresh Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's fourth outing as the titular supe...</summary>
   </entry>
   <entry>
-    <title>You Can Build This Open-Source Film Processor at Home</title>
-    <link href="https://slametalbarkah.github.io/modif2/artikel/you-can-build-this-open-source-film-processor-at-home-791.html"/>
-    <id>https://slametalbarkah.github.io/modif2/artikel/you-can-build-this-open-source-film-processor-at-home-791.html</id>
-    <updated>2026-12-28T15:38:32Z</updated>
-    <summary>PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable using readily available components and 3D-printed parts. Film photography has seen a resurgence in recent years, yet developing at home still requires car...</summary>
+    <title>Latest Update: Did Anthropic Just Say "Checkmate" to Nvidia?</title>
+    <link href="https://slametalbarkah.github.io/modif2/artikel/latest-update-did-anthropic-just-say-checkmate-to-nvidia-845.html"/>
+    <id>https://slametalbarkah.github.io/modif2/artikel/latest-update-did-anthropic-just-say-checkmate-to-nvidia-845.html</id>
+    <updated>2026-12-29T01:30:12Z</updated>
+    <summary>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the tech giant's success st...</summary>
   </entry>
 </feed>
