@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>try/catch Not Catching Async Errors? You Hung Up Too Soon</title>
+    <meta name="description" content="One missing word can skip your fallback. It can also refund a customer twice. It's the last shift of the year. Tara works the support desk and promises her">
+    <meta name="keywords" content="catch, catching, async, errors, hung, soon">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="try/catch Not Catching Async Errors? You Hung Up Too Soon">
+    <meta property="og:description" content="One missing word can skip your fallback. It can also refund a customer twice. It's the last shift of the year. Tara works the support desk and promises her">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcfxmingzz8pqyjn7zpxf.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T21:36:06+07:00">
+    <meta name="pubdate" content="2026-12-29T21:34:14+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "try/catch Not Catching Async Errors? You Hung Up Too Soon", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcfxmingzz8pqyjn7zpxf.png"], "datePublished": "2026-12-29T21:34:14+07:00", "dateModified": "2026-12-29T21:36:06+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "try/catch Not Catching Async Errors? You Hung Up Too Soon", "item": "https://slametalbarkah.github.io/modif2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding try/catch Not Catching Async Errors? You Hung Up Too Soon?", "acceptedAnswer": {"@type": "Answer", "text": "One missing word can skip your fallback. It can also refund a customer twice."}}, {"@type": "Question", "name": "What are the key details about try/catch Not Catching Async Errors? You Hung Up Too Soon?", "acceptedAnswer": {"@type": "Answer", "text": "It's the last shift of the year. Tara works the support desk and promises her manager, \"If a refund fails, I'll add it to the manual queue.\"."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T21:34:14+07:00">
+    <meta property="article:modified_time" content="2026-12-29T21:36:06+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="try/catch Not Catching Async Errors? You Hung Up Too Soon">
+    <meta name="twitter:description" content="One missing word can skip your fallback. It can also refund a customer twice. It's the last shift of the year. Tara works the support desk and promises her">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcfxmingzz8pqyjn7zpxf.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>try/catch Not Catching Async Errors? You Hung Up Too Soon</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T21:34:14+07:00">29 Dec 2026, 21:34 (3 mins ago)</time> &bull; ⏱️ 3 min read (673 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=try/catch Not Catching Async Errors? You Hung Up Too Soon%20https://slametalbarkah.github.io/modif2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=try/catch Not Catching Async Errors? You Hung Up Too Soon&url=https://slametalbarkah.github.io/modif2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>One missing word can skip your fallback.</li><li style='margin-bottom:6px;'>Tara works the support desk and promises her manager, "If a refund fails, I'll add it to the manual queue.".</li><li style='margin-bottom:6px;'>Recent findings suggest that A customer calls about a refund.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1024"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1024"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1024"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="try/catch Not Catching Async Errors? You Hung Up Too Soon" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcfxmingzz8pqyjn7zpxf.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1024">One missing word can skip your fallback. It can also refund a customer twice.</p>
+<p>It's the last shift of the year. Tara works the support desk and promises her manager, "If a refund fails, I'll add it to the manual queue.".</p>
+<p>Recent findings suggest that A customer calls about a refund. Tara transfers the call to billing and hangs up.</p>
+<p>It has been revealed that billing is down. The customer hears the error. Tara, the only person with the manual queue, is already eating cake.</p>
+<p>It has been revealed that guess the output before you scroll 👀 No running it first. Tara is watching.</p>
+<p>The catch never ran. It sat there all shift like a fire extinguisher still in its plastic wrap. And finally ended the call before billing had even answered.</p>
+<p>In a recent development, calling an async function gives you a promise. If it fails, the failure arrives later as a rejection.</p>
+<p>Here's what return fetchRefund(id) does, in order.</p>
+<p>According to recent reports, it isn't the only way an async error escapes. Calling an async function inside try without awaiting or returning it does it too, and so does throwing inside a setTimeout callback, where you need a try/catch inside the callback itself. Errors have more exits than an office party.</p>
+<p>It has been revealed that now Tara stays on the line, cake untouched. The function pauses inside the try, and when the promise rejects, the error is thrown right on that line.</p>
+<p>A missed catch is annoying. A lock released too early can pay a customer twice, and customers rarely call to complain about that.</p>
+<p>Here two requests try to refund order 42. The lock (from async-mutex) should let them in one at a time, like a very strict bathroom key.</p>
+<p>To run it, install async-mutex and save the code as lock.mjs.</p>
+<p>Two refunds, no error, one very happy customer and one very quiet finance meeting.</p>
+<p>The lock was released while the first payment was still running. The second request walked in, saw an empty ledger and paid again. With return await payOnce(id) you get what you meant.</p>
+<p id="sec-mid-1024">Part 1 showed a cousin of this problem: a rejected Promise.all() doesn't stop the other work. Your code moving on doesn't mean the work is over.</p>
+<p>async-mutex also has runExclusive, which holds the lock until your callback's promise settles.</p>
+<p>According to recent reports, prefer it when you can. It leaves no release() for you to get wrong.</p>
+<p>Sources indicate that an in-memory lock only protects one process. With several servers, you still need the database or payment provider to reject duplicates, for example with an idempotency key.</p>
+<p>return await also keeps your function in the async stack trace. On Node.js 22, the trace without it demonstrated only the inner function that threw. With it, the caller showed up too.</p>
+<p>Recent findings suggest that somewhere, a code reviewer is already typing "redundant await". You may remember the ESLint rule no-return-await. It's deprecated now.</p>
+<p>What matters is whether something still needs to happen around that promise. Inside try, inside a catch that has a finally, or after using or await using in the same scope, use return await. Otherwise you skip error handling or clean up too early.</p>
+<p>In ordinary code it's mostly style, though await keeps that stack frame.</p>
+<p>TypeScript projects using typescript-eslint can turn on this rule. It needs type information, which projectService provides.</p>
+<p>It asks for return await where error handling depends on it and flags it in ordinary places.</p>
+<p>If your catch or finally needs the work to be finished, await it before you leave.</p>
+<p>Sources indicate that back at the support desk, Tara's manager opens the manual queue. It's empty.</p>
+<p>Recent findings suggest that "Zero failed refunds," he indicates proudly. "Cleanest shift of the year.".</p>
+<p>According to recent reports, tara nods and takes another slice. The phone rings. She transfers it and hangs up.</p>
+<p id="sec-end-1024">Search your codebase for return inside try blocks today. What was your blind transfer guarding? Payments win the scariest story award.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="why-human-review-wont-catch-your-ais-bias-1057.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">​Why Human Review Won&#x27;t Catch Your AI&#x27;s Bias</a></li><li><a href="latest-update-the-catch-app-wants-to-help-you-find-the-right-time-939.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: The Catch App Wants to Help You Find the Right Time to Call Your Friends and Family</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return-1023.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1023. Pausing on India VIX spikes lowered my backtest&#x27;s yearl</a></div>
+        <div><a href="testing-web-performance-without-fooling-yourself-1025.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1025. Testing Web Performance Without Fooling Yourself &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="why-human-review-wont-catch-your-ais-bias-1057.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1057. ​Why Human Review Won't Catch Your AI's Bias
+        </a>
+        
+        <a href="13-trader-joes-snacks-to-try-and-4-to-skip-1022.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1022. 13 Trader Joe's Snacks To Try (And 4 To Skip)
+        </a>
+        
+        <a href="latest-update-the-catch-app-wants-to-help-you-find-the-right-time-939.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #939. Latest Update: The Catch App Wants to Help You Find the Right Time to Call Your Friends and Family
+        </a>
+        
+        <a href="wayne-rooney-names-62m-star-man-utd-should-try-swap-marcus-rashfo-924.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #924. Wayne Rooney names £62m star Man Utd should try swap Marcus Rashford for
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return-1023.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1023. Pausing on India VIX spikes lowered my backtest&#x27;s yearly return</a></li><li style="margin-bottom:5px;"><a href="trycatch-not-catching-async-errors-you-hung-up-too-soon-1024.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1024. try/catch Not Catching Async Errors? You Hung Up Too Soon</a></li><li style="margin-bottom:5px;"><a href="testing-web-performance-without-fooling-yourself-1025.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1025. Testing Web Performance Without Fooling Yourself</a></li><li style="margin-bottom:5px;"><a href="i-built-secret-check-a-small-github-action-that-catches-leaked-ke-1027.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1027. I built secret-check: a small GitHub Action that catches leaked keys in pull requests</a></li><li style="margin-bottom:5px;"><a href="man-utd-want-to-sign-argentina-striker-in-january-with-scouts-imp-913.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #913. Man Utd want to sign Argentina striker in January with scouts impressed by three things</a></li><li style="margin-bottom:5px;"><a href="industry-news-whats-new-in-the-cloudinary-product-gallery-v2-and--1029.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1029. Industry News: What&#x27;s New in the Cloudinary Product Gallery v2, and a First Look at the 2.1 Accessibility Beta</a></li><li style="margin-bottom:5px;"><a href="matt-dinnimans-next-paperback-release-is-available-for-pre-order--948.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #948. Matt Dinniman’s Next Paperback Release Is Available For Pre-Order Now</a></li><li style="margin-bottom:5px;"><a href="where-payment-fees-actually-come-from-a-map-for-engineers-who-tou-1030.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1030. Where Payment Fees Actually Come From: A Map for Engineers Who Touch Checkout</a></li><li style="margin-bottom:5px;"><a href="pochettino-wants-six-january-signings-to-transform-man-utd-as-bud-915.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #915. Pochettino wants six January signings to transform Man Utd as budget increased to £150m</a></li><li style="margin-bottom:5px;"><a href="why-does-mlflow-return-empty-spans-a-typescript-reproduction-1032.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1032. Why Does MLflow Return Empty Spans? A TypeScript Reproduction</a></li><li style="margin-bottom:5px;"><a href="industry-news-rakuten-upcoming-member-bonus-50-referral-offer-how-986.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #986. Industry News: Rakuten Upcoming Member Bonus: $50 Referral Offer &amp; How To Maximize It</a></li><li style="margin-bottom:5px;"><a href="i-turned-16-static-3d-clay-pngs-into-64-transparent-animated-gifs-1033.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1033. I Turned 16 Static 3D Clay PNGs Into 64 Transparent Animated GIFs With Python — Every File Under Slack&#x27;s 128 KB Limit</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

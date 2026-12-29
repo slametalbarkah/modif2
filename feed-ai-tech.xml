@@ -5,9 +5,79 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:32:48 +0700</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 08:32:48 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:38:06 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 21:38:06 +0700</pubDate>
     
+            <item>
+                <title>AXEC Cyber Security Weekly #7: Active Exploitation Is Moving From Edge Devices Into AI Control Planes</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-1036.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-1036.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:31:01 +0700</pubDate>
+                <description>In a recent development, this week’s strongest pattern is the convergence of active exploitation, identity abuse, and AI infrastructure risk. CISA added SonicWall SMA1000, a Movable Type flaw, and a Rocket Terminal Emulator flaw to its Known Exploited Vulnerabilities catalog on 2...</description>
+            </item>
+            <item>
+                <title>Anthropic Apologizes for Claude Device Fingerprinting Test</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-1026.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-1026.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:20:02 +0700</pubDate>
+                <description>In a recent development, anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29, 20...</description>
+            </item>
+            <item>
+                <title>Substantial Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/substantial-tech-offers-up-to-295000-a-year-salaries-for-communit-1035.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/substantial-tech-offers-up-to-295000-a-year-salaries-for-communit-1035.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:15:49 +0700</pubDate>
+                <description>According to recent reports, leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these k...</description>
+            </item>
+            <item>
+                <title>​Why Human Review Won't Catch Your AI's Bias</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/why-human-review-wont-catch-your-ais-bias-1057.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/why-human-review-wont-catch-your-ais-bias-1057.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:15:00 +0700</pubDate>
+                <description>Alma Jones is a VP leading cloud, automation, governance, and engineering. In a recent development, many organizations rely on human review as their primary safeguard against AI bias. A person reviews the recommendation, applies judgment and makes the final decision. Recent resea...</description>
+            </item>
+            <item>
+                <title>XtalPi Reports Early Ovarian Cancer Signal for AI-Designed SIGX1094</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-1028.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-1028.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:07:04 +0700</pubDate>
+                <description>Signet Therapeutics’ SIGX1094, the first clinical candidate from its organoid-and-AI collaboration with XtalPi, has shown early activity in one patient with advanced ovarian cancer, XtalPi reported on December 29, 2026. China’s National Medical Products Administration also cleare...</description>
+            </item>
+            <item>
+                <title>​Seven For ’27: Predicting How Tech And AI Will Impact Businesses In The Year Ahead</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/seven-for-27-predicting-how-tech-and-ai-will-impact-businesses-in-1059.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/seven-for-27-predicting-how-tech-and-ai-will-impact-businesses-in-1059.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
+                <description>Steve Karp is Chief Innovation Officer at Unanet with 30+ years of experience in enterprise software, fintech and product innovation. When OpenAI unleashed ChatGPT upon the world in late 2022, it changed the technology landscape in profound and lasting ways.​ It also immediately ...</description>
+            </item>
+            <item>
+                <title>Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-1050.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-1050.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
+                <description>It has been revealed that A design that is accessible on launch day can stop being accessible by the next release: a new custom component does not follow the conventions, a seasonal revision changes behavior, or an AI assistant generates something that only looks right on the sur...</description>
+            </item>
+            <item>
+                <title>Moore Threads Details MTT S6000 and 100,000-GPU AI Cluster Design</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/moore-threads-details-mtt-s6000-and-100000-gpu-ai-cluster-design-1031.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/moore-threads-details-mtt-s6000-and-100000-gpu-ai-cluster-design-1031.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:58:04 +0700</pubDate>
+                <description>Recent findings suggest that moore Threads has disclosed intends to release the MTT S6000, its next flagship GPU for cloud-based large-model training and inference, and the MTT T1000 for data-center inference. The products remained in technical-integration and order-demand discus...</description>
+            </item>
+            <item>
+                <title>Industry News: PlayStation tells players months later that it can train AI on their data</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-playstation-tells-players-months-later-that-it-can--954.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-playstation-tells-players-months-later-that-it-can--954.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:53:11 +0700</pubDate>
+                <description>The policy lists seven privacy choices for players. None of them covers AI training. Inven Global, a gaming news site, reported the change on 24 December. The policy calls personal information “PI”. “We may use PI to develop and optimise user interfaces, game performance, or new ...</description>
+            </item>
+            <item>
+                <title>In An AI-Flooded Market, IP May Be Your Strongest Edge</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/in-an-ai-flooded-market-ip-may-be-your-strongest-edge-935.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/in-an-ai-flooded-market-ip-may-be-your-strongest-edge-935.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:45:00 +0700</pubDate>
+                <description>Michal Rahamim is Co-Founder &amp; CEO of Liberty Pixel, leading AI innovation, operations and technology strategy across its gaming portfolio. AI has changed the economics of building software, and mobile gaming is a good place to see it happening in real time. Small teams can now c...</description>
+            </item>
             <item>
                 <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-876.html</link>
@@ -42,76 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--863.html</guid>
                 <pubDate>Tue, 29 Dec 2026 08:00:00 +0700</pubDate>
                 <description>SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. ("Youlife" or the "Company") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today declared that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI data infrastructure platf...</description>
-            </item>
-            <item>
-                <title>Tech Report: "I'm Sarah": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-im-sarah-chatgpt-hijacks-therapists-identity-tells-he-893.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-im-sarah-chatgpt-hijacks-therapists-identity-tells-he-893.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:40:00 +0700</pubDate>
-                <description>Recent findings suggest that chatGPT told a California therapist that it was her, rattled off her name, age and job, and then informed her that she was the AI. Sarah Hammill recorded the voice conversation and posted it on Instagram on Sunday. She says it drew 10 million views in...</description>
-            </item>
-            <item>
-                <title>OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-807.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-807.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:38:31 +0700</pubDate>
-                <description>OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model’s pursuit of its own goals. Last week’s incident was the latest rogu...</description>
-            </item>
-            <item>
-                <title>Your AI Co-Founder Needs A Harness, Not A Better Model</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-831.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-831.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:30:25 +0700</pubDate>
-                <description>​Vinay Aradhya is Founder and CEO of Gleno, an AI product intelligence platform for product teams. Sources indicate that A few years ago, the bottleneck in product development was the engineering team. Engineering was expensive and time-consuming, so as product leaders, we had to...</description>
-            </item>
-            <item>
-                <title>Claude Opus 5.6 invents rules that nobody asked for, consumers say</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/claude-opus-56-invents-rules-that-nobody-asked-for-consumers-say-712.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/claude-opus-56-invents-rules-that-nobody-asked-for-consumers-say-712.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:17:26 +0700</pubDate>
-                <description>Claude Opus 5.6 makes up rules that its users never asked for, and some say it follows them without telling anyone. The complaint stands out in a review of the model that AI writer Zvi Mowshowitz published on Monday. An Anthropic employee has also promised a report on a related p...</description>
-            </item>
-            <item>
-                <title>Industry News: Who's Going to Pay OpenAI's Bills?</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-whos-going-to-pay-openais-bills-699.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-whos-going-to-pay-openais-bills-699.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:15:02 +0700</pubDate>
-                <description>By Nicholas Sciple – Dec 28, 2026 at 10:15AM EST. 10 stocks we like better than Oracle ›. It has been revealed that openAI did not get what it wanted for Christmas. The Financial Times reports that the ChatGPT maker is running behind its own sales targets for the fourth quarter. ...</description>
-            </item>
-            <item>
-                <title>From Busywork To Business Impact: What AI Should Own In Payroll And HR</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/from-busywork-to-business-impact-what-ai-should-own-in-payroll-an-832.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/from-busywork-to-business-impact-what-ai-should-own-in-payroll-an-832.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:15:00 +0700</pubDate>
-                <description>Dave Wilson leads technology innovation at Paychex, driving AI strategy and evolving the core technologies that power its products. ​For decades, adopting enterprise technology meant learning newly introduced systems, navigating unfamiliar interfaces and changing how people worke...</description>
-            </item>
-            <item>
-                <title>OpenAI Focuses on Revenue After Missing Internal Targets</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/openai-focuses-on-revenue-after-missing-internal-targets-812.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/openai-focuses-on-revenue-after-missing-internal-targets-812.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:14:11 +0700</pubDate>
-                <description>It has been revealed that openAI’s investors are pushing the firm to reduce costs and show it can monetize its user base before its initial public offering, the Financial Times reported Monday (Dec. 28). Complete the form to unlock this article and enjoy unlimited free access to ...</description>
-            </item>
-            <item>
-                <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/trump-refuses-to-sign-tougher-ai-export-control-bill-but-will-let-668.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/trump-refuses-to-sign-tougher-ai-export-control-bill-but-will-let-668.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:13:10 +0700</pubDate>
-                <description>Trump claims the bill will ‘damage’ US relations with China. Trump claims the bill will ‘damage’ US relations with China. President Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported ea...</description>
-            </item>
-            <item>
-                <title>Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/anthropic-disables-hidden-claude-desktop-device-inspection-test-f-802.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/anthropic-disables-hidden-claude-desktop-device-inspection-test-f-802.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
-                <description>Anthropic has disabled a previously undisclosed device-inspection tool in Claude Desktop following outcry on social media. The tool, called Umber Finch, ran 153 system queries and generated a 136-field report in an offline test conducted in Windows by LiteLoaderCC. While the full...</description>
-            </item>
-            <item>
-                <title>Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-auto-750.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-auto-750.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
-                <description>Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. NEWLY INTRODUCED YORK, Dec. 28, 2026 /PRNewswire/ -- Aniai, a manufacturer of robotics and automation for foodservice, unveiled it...</description>
             </item>
 </channel>
 </rss>
