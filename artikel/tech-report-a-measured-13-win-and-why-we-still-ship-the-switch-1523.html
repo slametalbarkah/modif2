@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: A measured 1.3% win, and why we still ship the switch</title>
+    <meta name="description" content="We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self">
+    <meta name="keywords" content="tech, measured, still, ship, switch">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/tech-report-a-measured-13-win-and-why-we-still-ship-the-switch-1523.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: A measured 1.3% win, and why we still ship the switch">
+    <meta property="og:description" content="We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/tech-report-a-measured-13-win-and-why-we-still-ship-the-switch-1523.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T06:19:04+07:00">
+    <meta name="pubdate" content="2026-12-31T06:05:24+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: A measured 1.3% win, and why we still ship the switch", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png"], "datePublished": "2026-12-31T06:05:24+07:00", "dateModified": "2026-12-31T06:19:04+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/tech-report-a-measured-13-win-and-why-we-still-ship-the-switch-1523.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: A measured 1.3% win, and why we still ship the switch", "item": "https://slametalbarkah.github.io/modif2/artikel/tech-report-a-measured-13-win-and-why-we-still-ship-the-switch-1523.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: A measured 1.3% win, and why we still ship the switch?", "acceptedAnswer": {"@type": "Answer", "text": "We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self-shadow volume at half resolution on the worker, upload it as a 3D texture, and replace a four-tap march along the ray with a single texture fetc"}}, {"@type": "Question", "name": "What are the key details about Tech Report: A measured 1.3% win, and why we still ship the switch?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that the measured gain was 1.3%. The frame-to-frame spread was 94 ms. Here is how we measure, why we trust the 1.3% and not the spread, and why the switch shipped anyway."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T06:05:24+07:00">
+    <meta property="article:modified_time" content="2026-12-31T06:19:04+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: A measured 1.3% win, and why we still ship the switch">
+    <meta name="twitter:description" content="We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: A measured 1.3% win, and why we still ship the switch</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T06:05:24+07:00">31 Dec 2026, 06:05 (15 mins ago)</time> &bull; ⏱️ 4 min read (823 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: A measured 1.3% win, and why we still ship the switch%20https://slametalbarkah.github.io/modif2/artikel/tech-report-a-measured-13-win-and-why-we-still-ship-the-switch-1523.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: A measured 1.3% win, and why we still ship the switch&url=https://slametalbarkah.github.io/modif2/artikel/tech-report-a-measured-13-win-and-why-we-still-ship-the-switch-1523.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator.</li><li style='margin-bottom:6px;'>Recent findings suggest that the measured gain was 1.3%.</li><li style='margin-bottom:6px;'>Sources indicate that the browser build runs the solver in a worker and draws with WebGL 2 from the page.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1523"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1523"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1523"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: A measured 1.3% win, and why we still ship the switch" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1523">We added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self-shadow volume at half resolution on the worker, upload it as a 3D texture, and replace a four-tap march along the ray with a single texture fetch. Fewer steps in the inner loop, less work per pixel.</p>
+<p>Recent findings suggest that the measured gain was 1.3%. The frame-to-frame spread was 94 ms. Here is how we measure, why we trust the 1.3% and not the spread, and why the switch shipped anyway.</p>
+<p>Sources indicate that the browser build runs the solver in a worker and draws with WebGL 2 from the page. We measure by calling the renderer's renderNow() thirteen times per mode and timing each call, after the page has warmed up, on frame 90 of a fixed preset at 48 cubed.</p>
+<p>Software GL makes this possible without a graphics card. Chromium's SwiftShader runs the whole pipeline on the processor, so the same numbers come out on a laptop, a CI runner and a desktop with a real GPU. The absolute numbers are far from what a player sees. The ratios between two ways of doing the same thing are still useful.</p>
+<p>Recent findings suggest that the detail that matters is frame order. Thirteen frames of mode A, then thirteen of mode B, is a trap: the machine changes temperature, another process wakes up, and the whole second block drifts. So the modes interleave, one frame each, and the order reverses every other round.</p>
+<p>Preset campfire-night, 48 cubed, 1440x900 page, canvas 452x271, 13 interleaved frames per mode, Chromium headless shell with SwiftShader, 30 December 2026.</p>
+<p>Full over off costs 18.1 ms of median. Half over off costs 14.0. Half over full saves 4.1 ms, which is 1.3% of the full mode.</p>
+<p>It has been revealed that the min and max columns are the part nobody wants to publish. The self-shadow off mode alone ranges from 248.9 to 342.9 ms, a spread of 94 ms, on the same scene with nothing changing but the clock. A 4.1 ms difference sits well inside that. By the usual habit of comparing two single runs, we could have reported anything from "the shadow is free" to "the shadow costs 40 ms" and been wrong either way.</p>
+<p>Interleaving removes drift, not noise. So we look at what changes inside the frame, not only the total.</p>
+<p id="sec-mid-1523">The ray work itself, as reported by the page's own draw timer, was 267.2 ms with the half-res volume against 347.1 ms with the full-resolution march, about 80 ms lower. That is the change we made, and it highlights up clearly in the part of the frame we touched.</p>
+<p>It has been revealed that the total frame barely moves for two reasons. First, the bake costs time: the half-resolution volume is built on the worker from solver density and uploaded as an R16F 3D texture, and the first frame after switching modes pays 6.0 ms for it. Second, the march is not the whole frame. Advection, the solver step and the page's own work are unchanged, and on software GL they are a large share of 318.9 ms.</p>
+<p>So the honest statement is narrow: the half-resolution shadow lowers the ray cost by about 80 ms in this probe, and the frame median by 4.1 ms, because the saving is diluted by everything else in the frame.</p>
+<p>The switch defaults to off. Saved projects and presets keep the v0.61.0 look unless someone turns it on. We are not claiming a speedup, we are not putting "2x faster" on a screenshot, and the option is a real code path with a real texture behind it, not a placeholder control.</p>
+<p>Somebody on a machine with less headroom for the ray step than a CI runner has will want the switch, and now they have it.</p>
+<p>The bake machinery is reusable. A half-resolution volume is the same structure we need for other low-frequency terms, and the plumbing, the texture fallback for WebGL 1 and the timing readout all exist now.</p>
+<p>It has been revealed that and a measured 1.3% is worth more than an unmeasured 30%. It tells us where to look next: the ray march is about a third of the frame on software GL, so that is where the next large win is, and it will not come from another shadow trick.</p>
+<p>Every number above is in the repository, in docs/measurements/v0.62.0-item5.md, with the command that produced it and the stills to compare. If a claim is not in that file, it does not go in a post.</p>
+<p>In a recent development, that habit is boring and it is why we can say 1.3% out loud. A number you cannot reproduce is a slogan.</p>
+<p id="sec-end-1523">The half-res density shadow is in OpenEmber v0.62.0, off by default. OpenEmber is open source, MIT, and runs at opencodepers.github.io/openember.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-xbox-ends-2026-with-more-changes-more-drama-and-still-1270.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Xbox Ends 2026 with More Changes, More Drama, and Still No Plan</a></li><li><a href="tech-report-nebius-doesnt-look-like-a-safe-stock-but-heres-why-in-1262.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Nebius Doesn&#x27;t Look Like a Safe Stock. But Here&#x27;s Why Investors Should Still Keep It on Their Watch Lists.</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/creagonlabs/a-measured-13-win-and-why-we-still-ship-the-switch-3j71" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="a-new-year-resolution-for-data-files-open-one-in-a-text-editor-fi-1522.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1522. A New Year resolution for data files: open one in a tex</a></div>
+        <div><a href="all-gang-hideout-locations-in-gta-6-1475.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1475. All gang hideout locations in GTA 6 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-xbox-ends-2026-with-more-changes-more-drama-and-still-1270.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1270. Tech Report: Xbox Ends 2026 with More Changes, More Drama, and Still No Plan
+        </a>
+        
+        <a href="tech-report-nebius-doesnt-look-like-a-safe-stock-but-heres-why-in-1262.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1262. Tech Report: Nebius Doesn't Look Like a Safe Stock. But Here's Why Investors Should Still Keep It on Their Watch Lists.
+        </a>
+        
+        <a href="tech-report-medline-inc-nasdaq-mdln-securities-class-action-hagen-1539.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1539. Tech Report: Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline
+        </a>
+        
+        <a href="tech-report-luminate-bank-to-acquire-interlinc-mortgage-adding-a--1533.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1533. Tech Report: Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="top-50-most-viewed-youtube-channels-worldwide-week-of-12272026-1508.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1508. Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/27/2026</a></li><li style="margin-bottom:5px;"><a href="man-united-finally-have-breathing-space-thanks-to-mauricio-pochet-1419.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1419. Man United finally have breathing space thanks to Mauricio Pochettino’s simple change</a></li><li style="margin-bottom:5px;"><a href="disney-officially-has-every-jumanji-movie-on-streaming-charts-exc-1474.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1474. Disney+ Officially Has Every Jumanji Movie on Streaming Charts Except Two</a></li><li style="margin-bottom:5px;"><a href="breaking-china-just-rolled-out-a-massive-25-mw-offshore-wind-turb-1486.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1486. Breaking: China just rolled out a massive 25 MW offshore wind turbine</a></li><li style="margin-bottom:5px;"><a href="latest-update-scientists-discover-a-natural-compound-that-destroy-1507.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1507. Latest Update: Scientists Discover a Natural Compound That Destroys Cancer’s “Survival Switch”</a></li><li style="margin-bottom:5px;"><a href="this-tiny-asian-country-is-set-to-be-the-first-to-fly-tourists-in-1543.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1543. This tiny Asian country is set to be the first to fly tourists in air taxis</a></li><li style="margin-bottom:5px;"><a href="latest-update-man-united-latest-pochettino-claims-midfielder-can--1414.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1414. Latest Update: Man United latest: Pochettino claims midfielder can be ‘best in the world’ after crucial Premier League win</a></li><li style="margin-bottom:5px;"><a href="avengers-doomsday-dethrones-james-camerons-2b-movie-from-all-time-1473.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1473. Avengers: Doomsday Dethrones James Cameron’s $2B Movie From All-Time Domestic Box Office Top 10</a></li><li style="margin-bottom:5px;"><a href="hugh-jackman-finally-breaks-silence-on-wolverines-avengers-doomsd-1476.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1476. Hugh Jackman Finally Breaks Silence On Wolverine’s Avengers: Doomsday Appearance</a></li><li style="margin-bottom:5px;"><a href="you-little-legend-jermaine-pennant-lauds-four-liverpool-players-a-1450.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1450. ‘You little legend’ – Jermaine Pennant lauds four Liverpool players after dramatic comeback</a></li><li style="margin-bottom:5px;"><a href="nsa-names-encryption-at-risk-from-ai-and-much-of-the-web-relies-o-1469.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1469. NSA names encryption at risk from AI, and much of the web relies on it</a></li><li style="margin-bottom:5px;"><a href="how-much-dividend-income-could-i-make-from-coles-shares-in-10-yea-1527.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1527. How much dividend income could I make from Coles shares in 10 years?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
