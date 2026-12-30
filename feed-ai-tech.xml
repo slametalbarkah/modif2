@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:20 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 12:00:20 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:44:45 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 20:44:45 +0700</pubDate>
     
             <item>
-                <title>Tech Report: AI made your first app. Now clean it like a real product</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html</guid>
-                <pubDate>Wed, 30 Dec 2026 11:56:10 +0700</pubDate>
-                <description>In a recent development, I am Hamza Khan, a mobile app developer in Chakdara, Pakistan. I build Flutter, Android and iOS apps, and I have done this work for 7 years. These days many founders start with AI. They type an idea, the tool makes screens, and in one evening the app look...</description>
+                <title>I Ran the Same AI Code Review Three Times. 39% of the Problems Highlighted Up Only Once</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/i-ran-the-same-ai-code-review-three-times-39-of-the-problems-high-1365.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/i-ran-the-same-ai-code-review-three-times-39-of-the-problems-high-1365.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:39:57 +0700</pubDate>
+                <description>Claude Code does most of the development on karasu, the architecture-diagram tool I build, and it also verifies the code it writes. I handed verification over because running the app and checking every change myself took a lot of time, and honestly, it was a grind. An LLM checkin...</description>
             </item>
             <item>
-                <title>China leads global LLM usage — how to cut your API bill with tiered routing</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-1196.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-1196.html</guid>
-                <pubDate>Wed, 30 Dec 2026 11:55:08 +0700</pubDate>
-                <description>I was looking at our monthly API bill the way I look at a bank statement — slowly, hoping. We had already done the obvious things. We negotiated, we optimized prompts, we compressed the logs. And the bill was still climbing. Then I noticed the cost per token had dropped. A lot. T...</description>
+                <title>Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/disney-leaned-hard-into-ai-and-robots-in-2026-what-comes-next-1250.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/disney-leaned-hard-into-ai-and-robots-in-2026-what-comes-next-1250.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:30:08 +0700</pubDate>
+                <description>Recent findings suggest that it’s been a year of change for Disney. Bob Iger stepped down as CEO after nearly 20 years in the role (minus a short-lived retirement). And while Iger dipped his toe in the waters of AI — including making a $1 billion equity investment in ChatGPT crea...</description>
             </item>
             <item>
-                <title>Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-1176.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-1176.html</guid>
-                <pubDate>Wed, 30 Dec 2026 11:14:26 +0700</pubDate>
-                <description>Alexandr Wang, Meta‘s chief artificial intelligence officer, is apologizing after The Upcoming York Times reported that Wang used a slur while speaking to startup founders at a private retreat over the summer. In a recent development, “Hey everyone, I apologize for language I use...</description>
+                <title>Why We Should Hand Trucking’s Back-Office Admin Work To AI Agents</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/why-we-should-hand-truckings-back-office-admin-work-to-ai-agents-1396.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/why-we-should-hand-truckings-back-office-admin-work-to-ai-agents-1396.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+                <description>Toni Pisano is the Chief Customer Officer and a Board Member at PortPro Technologies, Inc. Sources indicate that ​If you think about your current career, there’s probably a reason you got into the field in the first place. Maybe you’re in the healthcare industry and want to help ...</description>
             </item>
             <item>
-                <title>Blocking GPTBot does not remove you from ChatGPT search. 16 AI crawlers, sorted by what they do</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/blocking-gptbot-does-not-remove-you-from-chatgpt-search-16-ai-cra-1152.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/blocking-gptbot-does-not-remove-you-from-chatgpt-search-16-ai-cra-1152.html</guid>
-                <pubDate>Wed, 30 Dec 2026 06:03:08 +0700</pubDate>
-                <description>A lot of robots.txt files have a block like this, added when "stop AI training on my content" was the advice of the month:. That is a fine choice. But GPTBot is OpenAI's training crawler. The one that indexes pages for ChatGPT's search answers is a different bot, OAI-SearchBot. I...</description>
+                <title>Tech Report: bevri.ai Introduces Next-Generation Mortgage LOS, Unveiling an Intelligent Ecosystem Built to Transform Mortgage Lending</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-bevriai-introduces-next-generation-mortgage-los-unvei-1305.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-bevriai-introduces-next-generation-mortgage-los-unvei-1305.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+                <description>Purpose-built mortgage technology brings loan origination, artificial intelligence, marketing and business intelligence into one connected ecosystem; industry-wide call hosted by Jonathon Haddad scheduled for January 4, 2027. In a recent development, SOUTHFIELD, Mich., Dec. 30, 2...</description>
             </item>
             <item>
-                <title>Shared Hosting to Cloud Hosting Migration Checklist</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/shared-hosting-to-cloud-hosting-migration-checklist-1155.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/shared-hosting-to-cloud-hosting-migration-checklist-1155.html</guid>
-                <pubDate>Wed, 30 Dec 2026 06:00:19 +0700</pubDate>
-                <description>Originally published on techialogy.com. A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy of the application, a recover...</description>
+                <title>Your Cloud Commitments Are Financial Obligations, So Govern Them Like It</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/your-cloud-commitments-are-financial-obligations-so-govern-them-l-1245.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/your-cloud-commitments-are-financial-obligations-so-govern-them-l-1245.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
+                <description>Deepak Mittal is the CEO of CloudKeeper, a tech giant delivering outcome-driven AI and cloud cost optimization for businesses worldwide. A cloud commitment is a promise to pay, usually for years, made against a forecast nobody can guarantee. The discount gets most of the attentio...</description>
             </item>
             <item>
-                <title>21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--1159.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--1159.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:59:22 +0700</pubDate>
-                <description>Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short, according to the PYMNTS Intelligence report “Pay Me First: How AI Picks Which Bills Win,” the December edit...</description>
+                <title>Sharon AI Prepares Post-Close Albury Orders With Roughly $330M Placement</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/sharon-ai-prepares-post-close-albury-orders-with-roughly-330m-pla-1360.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/sharon-ai-prepares-post-close-albury-orders-with-roughly-330m-pla-1360.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:29:01 +0700</pubDate>
+                <description>Sharon AI has agreed to a private placement of approximately $330 million to help buy long-lead compute and networking equipment for the first 80 megawatts (MW) at Albury Technology Park, and separately signed a 4.75-year GPU compute agreement covering approximately 10.6 MW. Proj...</description>
             </item>
             <item>
-                <title>An AI checker called 300 words 100% AI and the full essay around them 100% human</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-1157.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-1157.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:58:07 +0700</pubDate>
-                <description>Freddie deBoer gave an AI checker about 300 words from his own old essay, and it remarked a machine wrote every one of them. He says he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his essay shows why. According to r...</description>
+                <title>From Vibe Coding to Vibe Creating: CapaLeap Brings AI Creativity for Kids to CES 2027</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-1306.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-1306.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:20:00 +0700</pubDate>
+                <description>The firm will preview CapaNote, a pocket-sized device that brings the idea of vibe coding to kids: describe an idea, and AI turns it into picture books, games and 3D experiences. Sources indicate that BOSTON, Dec. 30, 2026 /PRNewswire/ -- In 2025, "vibe coding" â telling AI wha...</description>
             </item>
             <item>
-                <title>Meta AI chief says 'humans are so stupid' in leaked comments</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments-1066.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments-1066.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:49:58 +0700</pubDate>
-                <description>He also described the firm’s previous AI work as a “s**t show.”. Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as "stupid" and "retards." Wang's comments were reported by The New York Times,...</description>
+                <title>2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune-1252.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune-1252.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:15:01 +0700</pubDate>
+                <description>By Micah Zimmerman – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Advanced Micro Devices ›. In a recent development, wall Street has a short memory when chip stocks sell off. A few scary headlines hit, and fast-growing companies suddenly get treated like broken ones....</description>
             </item>
             <item>
-                <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-socie-1065.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-socie-1065.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:44:41 +0700</pubDate>
-                <description>Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang claims his comments made to explore potential scenarios were ‘clearly taken out of context.’. It has been revealed that alexandr Wang, Meta’s 29-year-old AI chi...</description>
+                <title>What Should AI Agents Be Allowed To Promise Customers?</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/what-should-ai-agents-be-allowed-to-promise-customers-1397.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/what-should-ai-agents-be-allowed-to-promise-customers-1397.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:15:00 +0700</pubDate>
+                <description>Raj Maddula is the Founder and CEO of Squirrels.ai, which focuses on AI agents, business automation, and practical AI applications. Sources indicate that ​”Your request has been forwarded to our support team” and “Your issue will be resolved by tomorrow” may both sound reassuring...</description>
             </item>
             <item>
-                <title>Industry News: Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-journeys-neal-schon-and-jonathan-cain-say-theyve-re-1068.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-journeys-neal-schon-and-jonathan-cain-say-theyve-re-1068.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:27:32 +0700</pubDate>
-                <description>Senior Music Writer and Chief Music Critic. For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occa...</description>
+                <title>Industry News: Your AI Strategy Needs A Retirement Initiative</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-your-ai-strategy-needs-a-retirement-initiative-1248.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-your-ai-strategy-needs-a-retirement-initiative-1248.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:15:00 +0700</pubDate>
+                <description>Vivek Ahuja, VP of Technology at rSTAR, focused on enterprise AI, architecture, and measurable business outcomes. In a recent sales reporting modernization discussion, we kept coming back to three practical questions. When would the source files arrive? Could we consolidate them?...</description>
             </item>
             <item>
-                <title>Anthropic Disables System-Scanning Software on Claude Apps</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/anthropic-disables-system-scanning-software-on-claude-apps-1105.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/anthropic-disables-system-scanning-software-on-claude-apps-1105.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:15:22 +0700</pubDate>
-                <description>As many were recovering from Christmas present-opening hangovers and anticipating New Year’s celebrations, Anthropic was apologizing for a significant privacy overreach in its Claude apps. The manufacturer issued a blog post on Dec. 28 to explain itself a few days after a develop...</description>
+                <title>Wall Street Breakfast Podcast: Google Indicates Hacker Stole Gemini Code</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/wall-street-breakfast-podcast-google-indicates-hacker-stole-gemin-1354.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/wall-street-breakfast-podcast-google-indicates-hacker-stole-gemin-1354.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:13:00 +0700</pubDate>
+                <description>Listen below or on the go on Apple Podcasts and Spotify! Recent findings suggest that google notes a hacker stole Gemini code, while cybersecurity stocks rose after Wyoming cyberattacks. (0:17) Johnson &amp; Johnson is moving ahead with its $5.5 billion talc settlement after almost a...</description>
             </item>
             <item>
-                <title>AXEC Cyber Security Weekly #7: Active Exploitation Is Moving From Edge Devices Into AI Control Planes</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-1036.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-1036.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:31:01 +0700</pubDate>
-                <description>In a recent development, this week’s strongest pattern is the convergence of active exploitation, identity abuse, and AI infrastructure risk. CISA added SonicWall SMA1000, a Movable Type flaw, and a Rocket Terminal Emulator flaw to its Known Exploited Vulnerabilities catalog on 2...</description>
+                <title>92% of Executives Expect to Hit 2027 AI Return Targets but 61% of enterprises report that fewer than half of their AI pilots reach production</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/92-of-executives-expect-to-hit-2027-ai-return-targets-but-61-of-e-1307.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/92-of-executives-expect-to-hit-2027-ai-return-targets-but-61-of-e-1307.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:07:00 +0700</pubDate>
+                <description>A survey of senior executives, including leaders at a Fortune 10 technology tech giant and a top 10 U.S. bank, finds the next test for enterprise AI is whether success can be repeated. Industry observers note that CUPERTINO, Calif., Dec. 30, 2026 /PRNewswire/ -- Enterprise AI lea...</description>
             </item>
             <item>
-                <title>Anthropic Apologizes for Claude Device Fingerprinting Test</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-1026.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-1026.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:20:02 +0700</pubDate>
-                <description>In a recent development, anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29, 20...</description>
+                <title>FBI investigates theft of Google’s Gemini code, Financial Times reports</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/fbi-investigates-theft-of-googles-gemini-code-financial-times-rep-1272.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/fbi-investigates-theft-of-googles-gemini-code-financial-times-rep-1272.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:04:37 +0700</pubDate>
+                <description>The Google G sculpture outside a Google office in Mountain View, California. Industry observers note that the FBI is investigating the theft of code from two of Google’s Gemini AI models, the Financial Times reported on Tuesday. Google told the bureau about the break-in and is wo...</description>
             </item>
             <item>
-                <title>Substantial Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/substantial-tech-offers-up-to-295000-a-year-salaries-for-communit-1035.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/substantial-tech-offers-up-to-295000-a-year-salaries-for-communit-1035.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:15:49 +0700</pubDate>
-                <description>According to recent reports, leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these k...</description>
+                <title>Industry News: Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/industry-news-down-nearly-30-from-its-high-this-is-my-favorite-wa-1258.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-down-nearly-30-from-its-high-this-is-my-favorite-wa-1258.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:04:02 +0700</pubDate>
+                <description>By Matt DiLallo – Dec 30, 2026 at 8:04AM EST. 10 stocks we like better than Taiwan Semiconductor Manufacturing ›. Sources indicate that the artificial intelligence (AI) chip market is becoming increasingly competitive. Nvidia, AMD, and several other technology companies are vying...</description>
             </item>
             <item>
-                <title>​Why Human Review Won't Catch Your AI's Bias</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/why-human-review-wont-catch-your-ais-bias-1057.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/why-human-review-wont-catch-your-ais-bias-1057.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:15:00 +0700</pubDate>
-                <description>Alma Jones is a VP leading cloud, automation, governance, and engineering. In a recent development, many organizations rely on human review as their primary safeguard against AI bias. A person reviews the recommendation, applies judgment and makes the final decision. Recent resea...</description>
+                <title>Latest Update: In 2027, AI Agents Join The Enterprise Workforce</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-in-2027-ai-agents-join-the-enterprise-workforce-1253.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-in-2027-ai-agents-join-the-enterprise-workforce-1253.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:00:00 +0700</pubDate>
+                <description>Umesh Sachdev is CEO &amp; cofounder of Uniphore, an enterprise AI company with a Data and AI Orchestration Platform built for the enterprise. In 2026, AI agents began moving beyond individual productivity tools to executing more complex business workflows. Enterprise adoption is acc...</description>
             </item>
 </channel>
 </rss>
