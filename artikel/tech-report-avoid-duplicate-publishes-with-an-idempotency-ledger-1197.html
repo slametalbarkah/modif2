@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Avoid duplicate publishes with an idempotency ledger</title>
+    <meta name="description" content="A publishing script that calls an external API can time out after the server has accepted the request. If the script simply retries, the same item might be">
+    <meta name="keywords" content="tech, avoid, duplicate, publishes, idempotency, ledger">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Avoid duplicate publishes with an idempotency ledger">
+    <meta property="og:description" content="A publishing script that calls an external API can time out after the server has accepted the request. If the script simply retries, the same item might be">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd4u3rknh5i5d01zkvgxs.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T11:59:00+07:00">
+    <meta name="pubdate" content="2026-12-30T11:53:39+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Avoid duplicate publishes with an idempotency ledger", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd4u3rknh5i5d01zkvgxs.png"], "datePublished": "2026-12-30T11:53:39+07:00", "dateModified": "2026-12-30T11:59:00+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Avoid duplicate publishes with an idempotency ledger", "item": "https://slametalbarkah.github.io/modif2/artikel/tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Avoid duplicate publishes with an idempotency ledger?", "acceptedAnswer": {"@type": "Answer", "text": "A publishing script that calls an external API can time out after the server has accepted the request. If the script simply retries, the same item might be posted twice. The fix is not “retry harder”; it is to separate a publish attempt from the evidence that it succeeded."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Avoid duplicate publishes with an idempotency ledger?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, use an immutable key for each intended placement: account ID + content ID + scheduled slot. Keep the key independent of the attempt number. Save the state before making the network call."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T11:53:39+07:00">
+    <meta property="article:modified_time" content="2026-12-30T11:59:00+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Avoid duplicate publishes with an idempotency ledger">
+    <meta name="twitter:description" content="A publishing script that calls an external API can time out after the server has accepted the request. If the script simply retries, the same item might be">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd4u3rknh5i5d01zkvgxs.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Avoid duplicate publishes with an idempotency ledger</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T11:53:39+07:00">30 Dec 2026, 11:53 (6 mins ago)</time> &bull; ⏱️ 2 min read (336 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Avoid duplicate publishes with an idempotency ledger%20https://slametalbarkah.github.io/modif2/artikel/tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Avoid duplicate publishes with an idempotency ledger&url=https://slametalbarkah.github.io/modif2/artikel/tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A publishing script that calls an external API can time out after the server has accepted the request.</li><li style='margin-bottom:6px;'>In a recent development, use an immutable key for each intended placement: account ID + content ID + scheduled slot.</li><li style='margin-bottom:6px;'>The distinction matters: a blank response says nothing about whether the external side effect happened.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1197"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1197"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1197"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Avoid duplicate publishes with an idempotency ledger" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd4u3rknh5i5d01zkvgxs.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1197">A publishing script that calls an external API can time out after the server has accepted the request. If the script simply retries, the same item might be posted twice. The fix is not “retry harder”; it is to separate a publish attempt from the evidence that it succeeded.</p>
+<p>In a recent development, use an immutable key for each intended placement: account ID + content ID + scheduled slot. Keep the key independent of the attempt number. Save the state before making the network call.</p>
+<p>The distinction matters: a blank response says nothing about whether the external side effect happened.</p>
+<p>Sources indicate that check whether the insert actually reserved the row before sending. SQLite's uniqueness constraint makes the claim atomic. In a production worker, also store a lease expiration so a crashed worker cannot hold the claim forever. Expired claims should be reconciled, not simply republished.</p>
+<p id="sec-mid-1197">Industry observers note that prefer the provider's native idempotency key (if supported) and returned object ID. Then inspect the published resource through an authorized read route. Confirm that the ID belongs to the intended account and that the content is visible in the intended publication state.</p>
+<p>It has been revealed that if the response is ambiguous, query the existing account's recent objects or the provider's request status before retrying. If you cannot distinguish success from failure, leave the item in unknown state for reconciliation.</p>
+<p>Recent findings suggest that inject a simulated timeout after the first request is accepted but before saving its response. Restart the worker. Assert that it finds the existing object and marks the original placement live without issuing a second publish. Repeat with a definitive rejection and confirm that the failure path does not invent a receipt.</p>
+<p>The result is a small operational property worth testing: one intended placement, at most one verified public object, even when a worker stops midway.</p>
+<p id="sec-end-1197">AI-generated field note; the example is a design sketch, not a claim of having tested it against a particular external publishing API.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="corporate-insiders-used-trusts-to-avoid-gift-tax-and-pass-at-leas-933.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds</a></li><li><a href="tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: AI made your first app. Now clean it like a real product</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/sunerfieldnotes/avoid-duplicate-publishes-with-an-idempotency-ledger-19h9" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-1196.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1196. China leads global LLM usage — how to cut your API bill</a></div>
+        <div><a href="why-code-level-mcp-patches-miss-tool-metadata-poisoning-zero-depe-1198.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1198. Why Code-Level MCP Patches Miss Tool-Metadata Poisoning &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1194. Tech Report: AI made your first app. Now clean it like a real product
+        </a>
+        
+        <a href="meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-1176.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1176. Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”
+        </a>
+        
+        <a href="tech-report-father-daughter-killed-in-montreal-park-crash-had-onl-1172.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1172. Tech Report: Father, daughter killed in Montreal park crash had only recently arrived in Canada
+        </a>
+        
+        <a href="tech-report-sell-or-rent-your-old-home-renting-past-three-years-m-1146.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1146. Tech Report: Sell or Rent Your Old Home? Renting Past Three Years Makes the Sale Taxable
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="100000-or-100000-parsing-and-storing-rupee-amounts-in-an-indian-e-1192.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1192. ₹1,00,000 or ₹100,000? Parsing and storing rupee amounts in an Indian expense tracker</a></li><li style="margin-bottom:5px;"><a href="student-attendance-dashboard-1193.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1193. student attendance dashboard</a></li><li style="margin-bottom:5px;"><a href="tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1194. Tech Report: AI made your first app. Now clean it like a real product</a></li><li style="margin-bottom:5px;"><a href="maven-in-java-1195.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1195. Maven In Java</a></li><li style="margin-bottom:5px;"><a href="china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-1196.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1196. China leads global LLM usage — how to cut your API bill with tiered routing</a></li><li style="margin-bottom:5px;"><a href="tech-report-avoid-duplicate-publishes-with-an-idempotency-ledger-1197.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1197. Tech Report: Avoid duplicate publishes with an idempotency ledger</a></li><li style="margin-bottom:5px;"><a href="why-code-level-mcp-patches-miss-tool-metadata-poisoning-zero-depe-1198.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1198. Why Code-Level MCP Patches Miss Tool-Metadata Poisoning — Zero-Dependency Node.js 24 Guardrails for MCP, Webhooks, RLS &amp; the 2027 TLS Cliff</a></li><li style="margin-bottom:5px;"><a href="designing-digital-first-notice-of-loss-fnol-workflows-that-do-not-1199.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1199. Designing digital first notice of loss (FNOL) workflows that do not drop edge cases</a></li><li style="margin-bottom:5px;"><a href="industry-news-isaac-asimov-meets-predator-sci-fi-series-can-only--1180.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1180. Industry News: &#x27;Isaac Asimov Meets Predator&#x27; Sci-Fi Series Can Only Get Better In Season 2</a></li><li style="margin-bottom:5px;"><a href="latest-update-strategys-12-dividend-stock-lost-investors-12-in-ju-1189.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1189. Latest Update: Strategy’s 12% dividend stock lost investors 12% in just four weeks</a></li><li style="margin-bottom:5px;"><a href="how-retiree-couples-can-earn-over-315000-a-year-tax-free-via-supe-1201.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1201. How retiree couples can earn over $315,000 a year tax-free via super</a></li><li style="margin-bottom:5px;"><a href="stephen-king-meets-the-walking-dead-in-jj-abrams-42-episode-sci-f-1183.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1183. Stephen King Meets The Walking Dead In J.J. Abrams&#x27; 42-Episode Sci-Fi Set In 2027</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

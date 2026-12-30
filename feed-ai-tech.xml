@@ -5,9 +5,30 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:09:30 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 06:09:30 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:20 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 12:00:20 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: AI made your first app. Now clean it like a real product</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-ai-made-your-first-app-now-clean-it-like-a-real-produ-1194.html</guid>
+                <pubDate>Wed, 30 Dec 2026 11:56:10 +0700</pubDate>
+                <description>In a recent development, I am Hamza Khan, a mobile app developer in Chakdara, Pakistan. I build Flutter, Android and iOS apps, and I have done this work for 7 years. These days many founders start with AI. They type an idea, the tool makes screens, and in one evening the app look...</description>
+            </item>
+            <item>
+                <title>China leads global LLM usage — how to cut your API bill with tiered routing</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-1196.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-1196.html</guid>
+                <pubDate>Wed, 30 Dec 2026 11:55:08 +0700</pubDate>
+                <description>I was looking at our monthly API bill the way I look at a bank statement — slowly, hoping. We had already done the obvious things. We negotiated, we optimized prompts, we compressed the logs. And the bill was still climbing. Then I noticed the cost per token had dropped. A lot. T...</description>
+            </item>
+            <item>
+                <title>Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-1176.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-1176.html</guid>
+                <pubDate>Wed, 30 Dec 2026 11:14:26 +0700</pubDate>
+                <description>Alexandr Wang, Meta‘s chief artificial intelligence officer, is apologizing after The Upcoming York Times reported that Wang used a slur while speaking to startup founders at a private retreat over the summer. In a recent development, “Hey everyone, I apologize for language I use...</description>
+            </item>
             <item>
                 <title>Blocking GPTBot does not remove you from ChatGPT search. 16 AI crawlers, sorted by what they do</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/blocking-gptbot-does-not-remove-you-from-chatgpt-search-16-ai-cra-1152.html</link>
@@ -91,27 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/why-human-review-wont-catch-your-ais-bias-1057.html</guid>
                 <pubDate>Tue, 29 Dec 2026 21:15:00 +0700</pubDate>
                 <description>Alma Jones is a VP leading cloud, automation, governance, and engineering. In a recent development, many organizations rely on human review as their primary safeguard against AI bias. A person reviews the recommendation, applies judgment and makes the final decision. Recent resea...</description>
-            </item>
-            <item>
-                <title>XtalPi Reports Early Ovarian Cancer Signal for AI-Designed SIGX1094</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-1028.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-1028.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:07:04 +0700</pubDate>
-                <description>Signet Therapeutics’ SIGX1094, the first clinical candidate from its organoid-and-AI collaboration with XtalPi, has shown early activity in one patient with advanced ovarian cancer, XtalPi reported on December 29, 2026. China’s National Medical Products Administration also cleare...</description>
-            </item>
-            <item>
-                <title>​Seven For ’27: Predicting How Tech And AI Will Impact Businesses In The Year Ahead</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/seven-for-27-predicting-how-tech-and-ai-will-impact-businesses-in-1059.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/seven-for-27-predicting-how-tech-and-ai-will-impact-businesses-in-1059.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
-                <description>Steve Karp is Chief Innovation Officer at Unanet with 30+ years of experience in enterprise software, fintech and product innovation. When OpenAI unleashed ChatGPT upon the world in late 2022, it changed the technology landscape in profound and lasting ways.​ It also immediately ...</description>
-            </item>
-            <item>
-                <title>Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-1050.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-1050.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
-                <description>It has been revealed that A design that is accessible on launch day can stop being accessible by the next release: a new custom component does not follow the conventions, a seasonal revision changes behavior, or an AI assistant generates something that only looks right on the sur...</description>
             </item>
 </channel>
 </rss>
