@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks</title>
+    <meta name="description" content="It has been revealed that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a ">
+    <meta name="keywords" content="tech, property, video, support, create, meeting">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks">
+    <meta property="og:description" content="It has been revealed that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fht1ttm1jds0bxbgyhwem.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T06:13:00+07:00">
+    <meta name="pubdate" content="2027-01-01T06:07:12+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fht1ttm1jds0bxbgyhwem.png"], "datePublished": "2027-01-01T06:07:12+07:00", "dateModified": "2027-01-01T06:13:00+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks", "item": "https://slametalbarkah.github.io/modif2/artikel/tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Property Video Support: How to Create a Meeting Room With Access Ch?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a property management editor where agents and building staff share collaborative cursors during a customer support call, use rtc.room.create for ro"}}, {"@type": "Question", "name": "What are the key details about Tech Report: Property Video Support: How to Create a Meeting Room With Access Ch?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, the failure that matters is fan-out. A denied participant must stay denied even when a browser reconnects, and a retried command must not create a second meeting. Keep room creation, participant admission, and cursor updates as separate operations with explicit outcomes."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T06:07:12+07:00">
+    <meta property="article:modified_time" content="2027-01-01T06:13:00+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks">
+    <meta name="twitter:description" content="It has been revealed that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fht1ttm1jds0bxbgyhwem.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T06:07:12+07:00">01 Jan 2027, 06:07 (6 mins ago)</time> &bull; ⏱️ 8 min read (1572 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks%20https://slametalbarkah.github.io/modif2/artikel/tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks&url=https://slametalbarkah.github.io/modif2/artikel/tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions.</li><li style='margin-bottom:6px;'>According to recent reports, the failure that matters is fan-out.</li><li style='margin-bottom:6px;'>In a recent development, infrai is a practical fit for the room-creation command when you want a public, self-describing REST contract and runnable examples before committing to an SDK.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1806"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1806"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1806"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fht1ttm1jds0bxbgyhwem.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1806">It has been revealed that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a property management editor where agents and building staff share collaborative cursors during a customer support call, use rtc.room.create for room creation and validate the returned outcome before admitting participants. The cursor stream needs its own delivery policy; creating a media room doesn't establish cursor delivery guarantees.</p>
+<p>According to recent reports, the failure that matters is fan-out. A denied participant must stay denied even when a browser reconnects, and a retried command must not create a second meeting. Keep room creation, participant admission, and cursor updates as separate operations with explicit outcomes.</p>
+<p>In a recent development, infrai is a practical fit for the room-creation command when you want a public, self-describing REST contract and runnable examples before committing to an SDK. Its discovery surface exposes request and response schemas without a key, so wiring a newly introduced capability starts with reading one contract. A separate benefit is credential consolidation: one key covers 295 routes across 20 modules, reducing the credentials this backend must manage if it also uses the platform for storage or observability.</p>
+<p>According to recent reports, keep three lifetimes apart: the application login session, room membership, and the participant token. An authenticated property manager can be allowed to open a ticket while still being denied access to a particular building's room. A token can expire while the room and support ticket remain valid. Recheck membership when a participant reconnects.</p>
+<p>The data flow is straightforward. The browser asks your backend to open the meeting for a support case; the backend validates the case and the caller's authority, creates the room, checks the outcome, and stores the case-to-room mapping. Admission happens afterward, through another backend permission check. Cursor updates remain a distinct stream so that a late position update cannot become an authorization decision.</p>
+<p>Industry observers note that the create operation needs one documented request field: name, unique per account. Inspect room_id, name, vendor, state, max_participants, num_participants, and created_at in the documented response. HTTP success alone isn't your business acceptance test.</p>
+<p>First, assign a stable command identity to the building and support case. Store it in your application's durable command record before calling the provider. Reuse that identity on retries; a freshly generated key on every attempt defeats deduplication. The platform convention specifies an Idempotency-Key header and a default 24-hour deduplication window. That window is a retry boundary, not a substitute for your permanent case-to-room mapping.</p>
+<p>It has been revealed that next, run this backend example with a TypeScript-capable Node.js runtime and INFRAI_API_KEY set in its environment. It sends only the documented body field, uses the same key across attempts, and honors both forms of Retry-After. The building and case values are illustrative application identifiers, not extra provider parameters.</p>
+<p>According to recent reports, this example completes the create request and exposes the response for inspection. It deliberately stops before admission: no token is issued and no participant is authorized by this script. Apply the response schema from discovery to the payload before persisting a usable outcome; don't guess an envelope layout or assume that a string-valued state means the room is ready.</p>
+<p>The illustrative retry budget is four attempts, with a 15-second timeout per request. Those are application choices, not service limits or measured latency. A missing Retry-After uses exponential backoff; a valid header can extend the delay. If that delay exceeds your interactive request budget, persist the next attempt time and return control to the caller instead of holding the browser open.</p>
+<p>Industry observers note that there's a small but consequential parsing trap here. Converting a missing header directly with Number(null) gives zero, which can turn a supposedly polite retry into an immediate request. The explicit null check avoids it.</p>
+<p>Recent findings suggest that finally, validate the business outcome. Require the expected room name and a usable room identifier, inspect the documented state, and check participant counts and capacity against your admission policy. Preserve the vendor and creation timestamp in the outcome record. Use the response schema for exact types and accepted values; the create operation's field names alone don't establish those details.</p>
+<p>According to recent reports, don't add building_id, case_id, or a guessed participants array to the provider body. Unknown fields are rejected. Keep your building and case mapping in your database.</p>
+<p id="sec-mid-1806">A property management editor can carry two very different events: a cursor moving across a repair note and a contractor losing permission to view that note. Treating both as interchangeable room messages creates an avoidable recovery problem. For this design, discard superseded cursor positions, while authorization changes must be enforced by the backend before another admission or token renewal. That's an application policy, not a claimed transport guarantee.</p>
+<p>Sources indicate that A timeout also needs a distinct outcome. The absence of a response doesn't prove that creation failed. Preserve the command identity, record the unresolved result, and reconcile it before creating a replacement meeting. A durable mapping matters beyond the provider's deduplication window, especially when an old support case is reopened. Don't let a fresh browser tab become the authority on whether the case already has a room.</p>
+<p>According to recent reports, for cursor fan-out, decide what a reconnecting client actually needs: the latest position, a replay of every move, or a fresh snapshot followed by new updates. Then evaluate the transport against that requirement. For this workflow, a proposed default is latest-position recovery; replaying stale cursor motion offers little value and consumes message volume without helping the support agent. Document any exceptions, such as durable edits, separately. Neither WebRTC nor a room-create response is evidence of end-to-end delivery guarantees for your editor.</p>
+<p>This boundary also protects the AI feature budget. If an assistant summarizes the repair note, use committed document changes as its input rather than triggering a model call for each cursor movement. That's a design choice to control unnecessary token consumption, not a promise about provider pricing.</p>
+<p>In a recent development, daily, Twilio Video, and LiveKit are meaningful alternatives for the meeting portion of this workflow. Compare the operational responsibility you want to own, then verify the chosen service's current admission and recovery contracts. None of these choices can decide whether a contractor belongs to building 42.</p>
+<p>For the collaborative cursor stream, Pusher, Ably, and PubNub are alternatives focused on pub/sub delivery and presence. Pusher fits an application evaluating channels and presence beside an existing media service; Ably fits an evaluation centered on pub/sub delivery; PubNub fits a team assessing messaging and presence together. These are starting points for contract review, not claims that any one guarantees your required recovery behavior. The trade-off is a separate messaging integration alongside the meeting service. If cursor fan-out is the main job, compare those specialists directly rather than selecting a room-create API as the cursor transport.</p>
+<p>According to recent reports, these are integration differences, not a latency ranking. There are no measured latency or availability results here. A delivery-sensitive cursor stream needs its own evaluation, including reconnect behavior and what the publisher's acknowledgment actually means.</p>
+<p>According to recent reports, try Infrai for the backend room-creation command if your property support application needs a self-describing contract and runnable examples without adopting another SDK. Its single-key coverage is a second, separate advantage when the same backend also needs other services: you can avoid adding a credential for each of those platform capabilities. Infrai provides one key, one wallet, one bill across its backend services. A single key credential covers room creation alongside storage or observability, so the property support backend can use one API key instead of maintaining separate credentials for those platform services. This also consolidates billing: the team reconciles one bill for that platform usage. Neither benefit replaces permission checks.</p>
+<p>The limitation of the room-creation example is its scope: it doesn't implement cursor delivery or participant admission. Choose a specialist when media controls or deployment ownership dominate the decision. LiveKit deserves consideration for an open-source media deployment; an existing Daily or Twilio Video integration can be the better choice when its client workflow already fits. Don't replace working media infrastructure merely to consolidate a create call.</p>
+<p>Sources indicate that before shipping, verify that the durable command record contains the case ID, building ID, stable command key, authorization decision, and validated room outcome. Check that two callers opening the same case resolve to the same application mapping. Test a rate-limit response with and without Retry-After, a timeout after submission, and an unexpected response shape. The desired result is a recoverable command whose uncertain outcome cannot accidentally authorize a participant.</p>
+<p>Then revoke a contractor between page load and join. The fresh backend check should deny admission even if the application login session remains active. Expire a participant token and require the same permission check before renewal. Keep room membership, participant permissions, and token expiry independent of that login session; reconnect is a new decision point.</p>
+<p>For the cursor stream, test a slow recipient and a reconnecting browser separately. Specify which stale positions may be discarded and how the client gets a current view. Save replay guarantees for data that needs replay. That keeps recovery work proportional to the business event.</p>
+<p>References for the API contract, media standard, and alternative integration models:.</p>
+<p id="sec-end-1806">If this boundary fits your system, start with the Infrai documentation and inspect the rtc.room.create discovery contract before wiring the backend command.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="sydney-families-reveal-how-parental-financial-support-unlocked-pr-1722.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Sydney families reveal how parental financial support unlocked property ownership</a></li><li><a href="jason-stathams-2026-action-thriller-officially-revived-as-a-prime-1779.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Jason Statham’s 2026 Action Thriller Officially Revived as a Prime Video Hit</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/yancysterling6529/property-video-support-how-to-create-a-meeting-room-with-access-checks-1je8" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="my-llm-benchmark-said-237650-tokens-per-second-1805.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1805. My LLM benchmark said 237,650 tokens per second</a></div>
+        <div><a href="breaking-lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-ankl-1755.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1755. Breaking: Lions RB Jahmyr Gibbs is reportedly &#x27;day-to-d &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="sydney-families-reveal-how-parental-financial-support-unlocked-pr-1722.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1722. Sydney families reveal how parental financial support unlocked property ownership
+        </a>
+        
+        <a href="tech-report-trump-to-raise-tariffs-on-canadian-autos-parts-to-35-1820.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1820. Tech Report: Trump to raise tariffs on Canadian autos, parts to 35%
+        </a>
+        
+        <a href="andy-burnham-cost-of-living-support-a-key-focus-for-2027-1817.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1817. Andy Burnham: Cost of living support a ‘key focus’ for 2027
+        </a>
+        
+        <a href="industry-news-php-82-is-out-of-support-and-with-it-507-of-wordpre-1807.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1807. Industry News: PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-95-days-zero-orders-what-im-changing-in-2027-1803.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1803. Latest Update: 95 days, zero orders: what I&#x27;m changing in 2027</a></li><li style="margin-bottom:5px;"><a href="go-marketplace-email-templates-four-checks-for-explicit-seller-de-1804.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1804. Go Marketplace Email Templates — Four Checks for Explicit Seller Delivery State</a></li><li style="margin-bottom:5px;"><a href="my-llm-benchmark-said-237650-tokens-per-second-1805.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1805. My LLM benchmark said 237,650 tokens per second</a></li><li style="margin-bottom:5px;"><a href="tech-report-property-video-support-how-to-create-a-meeting-room-w-1806.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1806. Tech Report: Property Video Support: How to Create a Meeting Room With Access Checks</a></li><li style="margin-bottom:5px;"><a href="breaking-lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-ankl-1755.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1755. Breaking: Lions RB Jahmyr Gibbs is reportedly &#x27;day-to-day&#x27; with ankle injury ahead of clash with Bears for NFC North title</a></li><li style="margin-bottom:5px;"><a href="us-ban-on-chinese-vehicles-wont-impact-canada-officials-say-1818.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1818. U.S. ban on Chinese vehicles won’t impact Canada, officials say</a></li><li style="margin-bottom:5px;"><a href="industry-news-php-82-is-out-of-support-and-with-it-507-of-wordpre-1807.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1807. Industry News: PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?</a></li><li style="margin-bottom:5px;"><a href="industry-news-tesla-reveals-optimus-gen-3-with-autonomous-soccer--1801.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1801. Industry News: Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling</a></li><li style="margin-bottom:5px;"><a href="kiefer-sutherland-charged-with-misdemeanor-assault-and-battery-fo-1764.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1764. Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident</a></li><li style="margin-bottom:5px;"><a href="industry-news-how-to-use-docker-compose-secrets-when-node-doesnt--1808.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1808. Industry News: How to use Docker Compose secrets when Node doesn&#x27;t run as root</a></li><li style="margin-bottom:5px;"><a href="breaking-ive-seen-doomsday-and-it-continues-a-time-honored-thor-s-1774.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1774. Breaking: I’ve Seen Doomsday, And It Continues A Time-Honored Thor &amp; Spider-Man Tradition</a></li><li style="margin-bottom:5px;"><a href="500m-at-risk-ethereum-researcher-warns-privacy-protocol-owners-to-1785.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1785. $500M at risk? Ethereum researcher warns privacy protocol owners to ‘evacuate’</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

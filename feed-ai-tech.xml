@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:57:56 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 20:57:56 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:14:13 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 06:14:13 +0700</pubDate>
     
+            <item>
+                <title>My LLM benchmark said 237,650 tokens per second</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/my-llm-benchmark-said-237650-tokens-per-second-1805.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/my-llm-benchmark-said-237650-tokens-per-second-1805.html</guid>
+                <pubDate>Fri, 01 Jan 2027 06:07:37 +0700</pubDate>
+                <description>In a recent development, I maintain llmrace, an open source tool that sends the same request to several LLMs at once and compares them. I raced six cloud models through OpenRouter, and it told me gpt-oss-120b had answered one prompt at 237,650 tokens per second. According to rece...</description>
+            </item>
+            <item>
+                <title>Media Stocks Winners &amp; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-1767.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-1767.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:34:51 +0700</pubDate>
+                <description>A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list. Vibrant demand for live events also powered shares of Live Nation and Sphere, especially after the latter revealed plans...</description>
+            </item>
+            <item>
+                <title>Your S&amp;P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-1758.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-1758.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:33:01 +0700</pubDate>
+                <description>By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&amp;P 500 Index ›. Sources indicate that from the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence company Anthropic (ANT -5.65%) soared about 55%. Th...</description>
+            </item>
+            <item>
+                <title>Broadcom Inc. (AVGO) Stock: $15.7B Oracle AI Chip Loan Raises Credit Risks</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-raises-credit-ri-1815.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-raises-credit-ri-1815.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:25:28 +0700</pubDate>
+                <description>In a recent development, broadcom Inc. (AVGO) faces rising credit risk after reportedly agreeing to provide Oracle with $15.7 billion in chip financing. The arrangement supports custom chip sales to Oracle for OpenAI’s computing operations. Broadcom shares fell 1.74% to $386.85 b...</description>
+            </item>
+            <item>
+                <title>Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-1759.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-1759.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:19:21 +0700</pubDate>
+                <description>By Robert Izquierdo – Dec 31, 2026 at 5:19PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. In a recent development, nvidia (NVDA -1.33%), an AI accelerators, graphics chips, and data-center networking hardware provider, closed at $134.85, down 1.33%. Thursday trading reflected pressur...</description>
+            </item>
             <item>
                 <title>All 200 AI respondents stated they left during Hurricane Irma. Among humans, 63% did</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/all-200-ai-respondents-stated-they-left-during-hurricane-irma-amo-1661.html</link>
@@ -77,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/industry-news-anthropic-puts-security-first-even-if-model-develop-1638.html</guid>
                 <pubDate>Thu, 31 Dec 2026 20:17:27 +0700</pubDate>
                 <description>Dario Amodei at the World Economic Forum Annual Meeting in Davos, 20 January 2026. Anthropic will make security its top priority in 2027, even if that slows the development of new models, chief executive Dario Amodei wrote on X on Wednesday evening, US time. He also backed laws t...</description>
-            </item>
-            <item>
-                <title>What Will AI Break in 2027?</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/what-will-ai-break-in-2027-1624.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/what-will-ai-break-in-2027-1624.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:15:14 +0700</pubDate>
-                <description>Remember this time last year? The breakout AI star of the holiday season was Claude Code, which people were using to make apps from scratch. The more adventurous were exploring OpenClaw, an open-source agentic AI tool that you could text and it would actually do stuff, like make ...</description>
-            </item>
-            <item>
-                <title>CarEdge Reports Buyer Savings From AI-Led Dealer Negotiations</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations-1712.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations-1712.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:06 +0700</pubDate>
-                <description>CarEdge says its AI buying agent has handled 184,146 dealer-outreach sessions since July 2025, generating $102.9 million in buyer savings under the manufacturer’s quoted-price methodology. Its impact report, updated December 31, 2026, covers activity through December 30, 2026, an...</description>
-            </item>
-            <item>
-                <title>Can AI predict the January transfer window? TransferFit is banking on it</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/can-ai-predict-the-january-transfer-window-transferfit-is-banking-1724.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/can-ai-predict-the-january-transfer-window-transferfit-is-banking-1724.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Major data has transformed professional football’s transfer market, allowing forward-thinking challenger clubs like Brighton and Brentford to punch above their weight through smart recruitment. But can it also predict what signings will be made? That’s the belief of the people be...</description>
-            </item>
-            <item>
-                <title>2026 was the year AI plagiarism became a real problem in art and design</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and--1709.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and--1709.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Artists, designers and game developers complain of finding AI-generated knock-offs of their work online, influencers have found their likenesses appearing in other people's videos and even entire brands have been cloned. In the latest viral example, Stephanie Garber, the bestsell...</description>
-            </item>
-            <item>
-                <title>Breaking: LG ELECTRONICS TO UNVEIL LG ONSPIRE AT CES 2027, PUTTING AI AT THE HEART OF THE VEHICLE</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/breaking-lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting--1679.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting--1679.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
-                <description>LG's AI Native Mobility Solutions Unify Intelligence Across the Vehicle, Accelerating the Transition From Software-Defined to AI-Defined Vehicles. TROY, Mich., Dec. 31, 2026 /PRNewswire/ -- Automotive technology leader LG Electronics is introducing "LG Onspire," a fresh umbrella ...</description>
             </item>
 </channel>
 </rss>
