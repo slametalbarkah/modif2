@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:03:46 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 12:03:46 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:57:56 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 20:57:56 +0700</pubDate>
     
+            <item>
+                <title>Applied Materials vs. ASML: Which Chip Hardware Stock Is a Better Buy for 2027?</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/applied-materials-vs-asml-which-chip-hardware-stock-is-a-better-b-1626.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/applied-materials-vs-asml-which-chip-hardware-stock-is-a-better-b-1626.html</guid>
+                <pubDate>Thu, 31 Dec 2026 20:29:48 +0700</pubDate>
+                <description>By Brendan Coffey – Updated Dec 31, 2026 at 8:29AM EST. 10 stocks we like better than Applied Materials ›. It has been revealed that hardware is the foundation of the modern economy, but which machinery giant is the better investment? Choosing between Applied Materials (AMAT -2.3...</description>
+            </item>
+            <item>
+                <title>Tech Report: Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance — year-on-year 10% speed bump is welcome news for open-source gamers.</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-open-source-nouveau-linux-driver-reaches-60-of-nvidia-1715.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-open-source-nouveau-linux-driver-reaches-60-of-nvidia-1715.html</guid>
+                <pubDate>Thu, 31 Dec 2026 20:20:00 +0700</pubDate>
+                <description>Linux fans with an Nvidia graphics card have always had a tricky choice: use the open-source Nouveau driver with limited performance, or bite the bullet and use the fast proprietary driver that often comes with installation headaches. That choice is steadily tilting towards the o...</description>
+            </item>
+            <item>
+                <title>Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/prediction-this-is-what-a-5000-investment-in-nvidia-right-now-cou-1632.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/prediction-this-is-what-a-5000-investment-in-nvidia-right-now-cou-1632.html</guid>
+                <pubDate>Thu, 31 Dec 2026 20:00:02 +0700</pubDate>
+                <description>By Geoffrey Seiler – Dec 31, 2026 at 8:00AM EST. 10 stocks we like better than Nvidia ›. While Nvidia (NVDA -2.46%) has long been the poster child of the AI infrastructure build-out, the stock is much more polarizing heading into 2027 than it has been in the past. The stock has s...</description>
+            </item>
+            <item>
+                <title>Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/budget-gtx-1650-unlocked-to-full-rtx-2070-core-count-via-usb-tool-1716.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/budget-gtx-1650-unlocked-to-full-rtx-2070-core-count-via-usb-tool-1716.html</guid>
+                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
+                <description>Recent findings suggest that A GeForce GTX 1650 owner, GitHub user ZuzeTt, has successfully used the free nv-uefi-unlocker tool to power on every CUDA core inside the Turing graphics card. This user's specific revision of the GeForce GTX 1650 employs the TU106 chip, the same one ...</description>
+            </item>
             <item>
                 <title>Tech Report: Beijing's Applause For Carney Is A Warning Sign, Claims Former Canadian Intel Operator</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-beijings-applause-for-carney-is-a-warning-sign-claims-1588.html</link>
@@ -35,27 +63,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/intel-intc-faces-expanded-class-period-in-pending-securities-laws-1537.html</guid>
                 <pubDate>Thu, 31 Dec 2026 05:30:00 +0700</pubDate>
                 <description>Recent findings suggest that SAN FRANCISCO, Dec. 30, 2026 /PRNewswire/ -- National securities litigation firm Hagens Berman is alerting investors in Intel Corporation (NASDAQ: INTC) to another federal securities class action filed against Intel and certain executives, expanding t...</description>
-            </item>
-            <item>
-                <title>China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--1367.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--1367.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:20:00 +0700</pubDate>
-                <description>One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/latest-update-free-tool-gives-nvidia-rtx-20-series-and-16-series--1368.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/latest-update-free-tool-gives-nvidia-rtx-20-series-and-16-series--1368.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Sources indicate that despite its performance benefits in some games, Nvidia never added Resizable BAR support to its GeForce RTX 20- and GTX 16-series (codenamed Turing) graphics cards. Now, a developer who goes by the name Wallsy has released Scorpion’s Rebar, a free tool on Gi...</description>
-            </item>
-            <item>
-                <title>Tech Report: Prediction: Nvidia Will Be Worth This Much by Year-End 2027</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-prediction-nvidia-will-be-worth-this-much-by-year-end-1263.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-prediction-nvidia-will-be-worth-this-much-by-year-end-1263.html</guid>
-                <pubDate>Wed, 30 Dec 2026 19:43:01 +0700</pubDate>
-                <description>By John Ballard – Dec 30, 2026 at 7:43AM EST. 10 stocks we like better than Nvidia ›. Shares of Nvidia (NVDA -1.23%) have pulled back sharply from their October high, even as the manufacturer's sales continue to grow rapidly. That sell-off has pushed the stock into deep-value ter...</description>
             </item>
 </channel>
 </rss>
