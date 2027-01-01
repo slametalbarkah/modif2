@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker logs filling up disk? How to set up log rotation</title>
+    <meta name="description" content="Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. Industry observers note that the short fix: Docker's default json-file logging driv">
+    <meta name="keywords" content="docker, logs, filling, disk, rotation">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Docker logs filling up disk? How to set up log rotation">
+    <meta property="og:description" content="Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. Industry observers note that the short fix: Docker's default json-file logging driv">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje5d5r85qk4znzxfxlo5.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T21:32:19+07:00">
+    <meta name="pubdate" content="2027-01-01T21:24:53+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Docker logs filling up disk? How to set up log rotation", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje5d5r85qk4znzxfxlo5.png"], "datePublished": "2027-01-01T21:24:53+07:00", "dateModified": "2027-01-01T21:32:19+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Docker logs filling up disk? How to set up log rotation", "item": "https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Docker logs filling up disk? How to set up log rotation?", "acceptedAnswer": {"@type": "Answer", "text": "Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7."}}, {"@type": "Question", "name": "What are the key details about Docker logs filling up disk? How to set up log rotation?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed. Free the space now with sudo truncate -s 0 \"$(docker inspect --format '{{.LogPath}}' )\", then se"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T21:24:53+07:00">
+    <meta property="article:modified_time" content="2027-01-01T21:32:19+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Docker logs filling up disk? How to set up log rotation">
+    <meta name="twitter:description" content="Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. Industry observers note that the short fix: Docker's default json-file logging driv">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje5d5r85qk4znzxfxlo5.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Docker logs filling up disk? How to set up log rotation</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T21:24:53+07:00">01 Jan 2027, 21:24 (8 mins ago)</time> &bull; ⏱️ 10 min read (1974 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Docker logs filling up disk? How to set up log rotation%20https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Docker logs filling up disk? How to set up log rotation&url=https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7.</li><li style='margin-bottom:6px;'>Industry observers note that the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed.</li><li style='margin-bottom:6px;'>Docker logs filling up disk space is one of the most common ways a healthy server dies: one chatty container, no log rotation, and a few weeks later /var/lib/docker holds a 40 GB -json.log file and your database can't write.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1962"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1962"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1962"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Docker logs filling up disk? How to set up log rotation" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje5d5r85qk4znzxfxlo5.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1962">Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7.</p>
+<p>Industry observers note that the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed. Free the space now with sudo truncate -s 0 "$(docker inspect --format '{{.LogPath}}' )", then set max-size and max-file in /etc/docker/daemon.json or your Compose file and recreate your containers so they pick up the limits.</p>
+<p>Docker logs filling up disk space is one of the most common ways a healthy server dies: one chatty container, no log rotation, and a few weeks later /var/lib/docker holds a 40 GB -json.log file and your database can't write. By the end of this guide you'll find which container is eating the space, free it without restarting anything, and set up Docker log rotation so it can't happen again, both for the whole host and per service in Docker Compose. You'll also learn the two traps behind many "I set max-size and it didn't work" threads: old containers never pick up new settings, and one wrong character in daemon.json stops Docker from starting.</p>
+<p>According to recent reports, rather not look after a Docker host? How to deploy a Go app with Docker using a tiny image puts a container live on Hubfly space, where you read its logs in the browser.</p>
+<p>Recent findings suggest that docker captures everything your app writes to stdout and stderr. With the default json-file logging driver, it appends each line to a file at /var/lib/docker/containers//-json.log and never rotates it. The file grows for as long as the container exists. Restarting the container doesn't clear it. Only removing the container does.</p>
+<p>Two things make it worse than it looks:.</p>
+<p>Quick math: an API that logs 50 requests a second with 120-byte lines writes about 820 MB a day of json-file logs. That's roughly 25 GB a month, from one container.</p>
+<p>First confirm it's logs and not images or volumes. Run this on the Docker host:.</p>
+<p>If /var/lib/docker/containers is the significant one, logs are your problem. To see which container is responsible, save this as log-sizes.sh:.</p>
+<p>You get a list like this, biggest first:.</p>
+<p>Already root on the server? Drop the sudo in the size= line. The script covers both the json-file driver and the local driver (more on that below), and includes stopped containers, which keep their logs until you remove them.</p>
+<p>To see the exact file for one container:.</p>
+<p>If the disk is already full, empty the log file in place:.</p>
+<p>Industry observers note that why truncate and not rm: Docker keeps the file open. If you delete it, the space isn't freed (the daemon still holds the deleted file) and docker logs breaks with Error grabbing logs: open /var/lib/docker/containers//-json.log: no such file or directory until you restart the container. truncate -s 0 empties the open file, and Docker keeps writing upcoming lines to it normally. docker logs then highlights only lines written after the truncate.</p>
+<p>Truncating is a one-time fix. The file will grow again until you turn on rotation.</p>
+<p>Sources indicate that set a default for the whole host in /etc/docker/daemon.json. You have two good choices.</p>
+<p>Industry observers note that option A: the local driver (recommended for most servers). It rotates by default, compresses old files, and its format is smaller than JSON:.</p>
+<p>Option B: keep json-file, add limits. Pick this if a tool on the host reads the JSON files directly (some log shippers do):.</p>
+<p>Recent findings suggest that with either example above, each container keeps at most 3 files of 10 MB, so 30 MB of logs before compression. Multiply by your number of containers to know the worst case for the whole host.</p>
+<p>If you already have a daemon.json (for example with live-restore or registry mirrors), add the two keys to it instead of replacing the file.</p>
+<p>You want configuration OK. This matters because all values under log-opts must be strings. Write "max-file": 3 instead of "max-file": "3" and Docker refuses to start:.</p>
+<p>Sources indicate that on a remote server, a Docker daemon that won't start takes every container down with it. Validate first.</p>
+<p>In a recent development, the second command should print local (or json-file). Restarting the daemon stops all running containers unless you have "live-restore": true in daemon.json. Containers with a restart policy such as unless-stopped come back on their own; the rest stay stopped. Do this in a quiet moment.</p>
+<p>On Docker Desktop, edit the same JSON in Settings → Docker Engine, then click Apply (Docker Desktop restarts the engine).</p>
+<p>According to recent reports, daemon.json only applies to containers created after the change. A container keeps the log settings it was created with, even after docker restart or a daemon restart. Check any container:.</p>
+<p>An old container still shows no limits:.</p>
+<p>A container created after the change demonstrates the fresh ones:.</p>
+<p id="sec-mid-1962">To apply the fresh settings you have to remove and recreate the container. With Compose, a plain docker compose up -d does nothing here, because your Compose file didn't change. Force it:.</p>
+<p>For a container started with docker run, stop it, remove it, and run the same docker run command again. Compose keeps the container's volumes when it recreates. With plain docker run, only named volumes and bind mounts come back: data in an anonymous volume (which official database images use if you didn't pass -v) stays behind in an orphaned volume, and the fresh container starts empty. Check docker inspect --format '{{json .Mounts}}'  before you docker rm a database.</p>
+<p>Settings in the Compose file travel with the project and win over daemon.json. Use a YAML anchor so you write the limits once:.</p>
+<p>Apply it with docker compose up -d. This time Compose sees the changed file and recreates the services for you. Confirm with:.</p>
+<p>For a single container without Compose, pass the same options as flags:.</p>
+<p>Industry observers note that always set max-size. With json-file, max-file on its own does nothing: the log stays one file and keeps growing, so 30 MB of output becomes a single 82 MB file.</p>
+<p>Rotation keeps the files small. These flags keep docker logs fast and useful:.</p>
+<p>Industry observers note that docker logs reads across rotated files, including compressed ones, so after rotation you still see everything Docker kept, just never more than your limit. Remember that docker logs writes the container's stderr to your terminal's stderr. That's why the grep line needs 2&gt;&amp;1.</p>
+<p>Sources indicate that no. Older guides add a logrotate rule with copytruncate for /var/lib/docker/containers/*/*.log. That works, but it fights Docker's own writer, can lose lines during the copy, and does nothing for the local driver. Docker's built-in max-size and max-file are the right tool. Use logrotate only for log files your app writes inside a volume.</p>
+<p>It has been revealed that if you need logs for longer than the rotation window (for audits or debugging last week's incident), ship them off the host with a logging driver or agent (syslog, Fluentd, Loki, a hosted service) instead of making local files bigger. Remote drivers still keep a local cache so docker logs works (by default 5 files of 20 MB per container); set cache-max-size and cache-max-file if that matters on a small disk.</p>
+<p>Recent findings suggest that "I set max-size and the log is still huge." The container was created before the change. Check docker inspect --format '{{json .HostConfig.LogConfig}}' . If Config is {}, recreate it (Step 4).</p>
+<p>In a recent development, docker won't start after editing daemon.json. Usually a number instead of a string under log-opts, a trailing comma, or a missing quote. Run sudo dockerd --validate --config-file /etc/docker/daemon.json and sudo journalctl -u docker -n 20 to see the exact error.</p>
+<p>Sources indicate that disk space doesn't come back after deleting a log file, and docker logs claims "Error grabbing logs". The daemon still holds the deleted file open. Restart that container (docker restart , or docker compose restart ) to release the space and start a upcoming log file, and next time use truncate -s 0 instead of rm.</p>
+<p>In a recent development, docker system prune didn't help. Prune removes stopped containers, unused networks, dangling images and build cache. It never trims logs of running containers.</p>
+<p>According to recent reports, compose ignored my logging block. It's indented under the wrong key (it belongs directly under the service, next to image), or you didn't run docker compose up -d after the edit. docker compose config shows what Compose actually parsed.</p>
+<p>The disk is full and Docker commands hang. Free a little space by hand first: list the biggest files with sudo sh -c 'du -sh /var/lib/docker/containers/*/*-json.log' | sort -h | tail -3, run sudo truncate -s 0 on the worst one, then fix rotation properly. The sudo sh -c matters: that folder is readable only by root, so a plain sudo du .../* fails because your own shell can't expand the *.</p>
+<p>According to recent reports, on a VPS, log rotation is one more thing you own. On Hubfly space you don't edit daemon.json or pick a logging driver. Each service has a Logs panel in the dashboard with live runtime logs, a Filter visible logs box, a stream selector (all streams, or stdout and stderr only; lines are labeled OUT and ERR), wrap, follow mode, and copy and download buttons. The live view keeps a 64, 128 or 256 KB buffer per stream.</p>
+<p>The log viewer can filter by keyword, regex, time range or severity, and the values of secrets you set as environment variables are masked automatically. From your terminal, hubfly logs --follow  streams the same output. The service's Metrics section also tracks disk and volume capacity next to vCPU, RAM and network, so you can see a volume filling up. See the observability docs for the details.</p>
+<p>Industry observers note that set max-size and max-file for the logging driver, either for the whole host in /etc/docker/daemon.json or per service in your Compose file, then recreate your containers so they pick up the latest settings. The local driver with max-size: 10m and max-file: 3 is a safe default.</p>
+<p>With the default json-file driver, in /var/lib/docker/containers//-json.log on the host. With the local driver, in a local-logs folder inside the same container directory. docker inspect --format '{{.LogPath}}'  prints the exact path for json-file.</p>
+<p>Not with the default json-file driver: the file grows until the container is removed. The local driver does rotate by default, keeping 5 files of 20 MB per container and compressing the old ones.</p>
+<p>Recent findings suggest that truncate the log file with sudo truncate -s 0 "$(docker inspect --format '{{.LogPath}}' )", or remove and recreate the container. Restarting it does not clear its logs.</p>
+<p>Log settings are fixed when a container is created. Restarting the container or the Docker daemon keeps the old settings. Recreate the container (docker compose up -d --force-recreate, or docker rm and docker run again; check for anonymous volumes first, see Step 4).</p>
+<p>Use local unless something on the host reads Docker's JSON log files directly. local rotates and compresses by default and writes about 1.4× your app's output before compression, versus about 2.3× for json-file with short lines. docker logs works the same with both.</p>
+<p>It has been revealed that docker logs --since 1h . Combine with -f to keep following, or with --until for a fixed window.</p>
+<p>Run it on Hubfly space. Hubfly space includes 360 free compute hours every month. To create your first project you add a one-time $5 deposit, which stays in your account as credit. Deploy your first container.</p>
+<p id="sec-end-1962">According to recent reports, related: Docker container keeps restarting: how to find and fix it (a container that crashes and restarts every second fills logs fast) · How to run a cron job in a Docker container (with logs) · 502 Bad Gateway in Docker? Bind to 0.0.0.0.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-how-to-use-docker-compose-secrets-when-node-doesnt--1808.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: How to use Docker Compose secrets when Node doesn&#x27;t run as root</a></li><li><a href="consumer-ssds-set-to-get-cheaper-in-early-2027-as-nand-flash-face-1972.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/octave_nkurunziza_afb0512/docker-logs-filling-up-disk-how-to-set-up-log-rotation-646" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-1974.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1974. Industry News: From $35B in Inflows to $7.3B in Outflow</a></div>
+        <div><a href="industry-news-148003-coding-agent-trials-across-29-harnesses-same-1963.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1963. Industry News: 148,003 Coding Agent Trials Across 29 Ha &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="consumer-ssds-set-to-get-cheaper-in-early-2027-as-nand-flash-face-1972.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1972. Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag
+        </a>
+        
+        <a href="build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1959. Build log: the tool list changed mid-pagination, so my runner learned to re-read
+        </a>
+        
+        <a href="mystery-surrounding-virgil-van-dijks-fitness-grows-with-liverpool-1883.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1883. Mystery surrounding Virgil van Dijk's fitness grows with Liverpool captain set to miss SEVENTH game with troublesome knee problem
+        </a>
+        
+        <a href="industry-news-alicia-keys-set-to-host-2027-grammys-1823.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1823. Industry News: Alicia Keys Set to Host 2027 Grammys
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="how-to-join-the-vindictus-defying-fate-open-beta-test-1911.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1911. How to Join the Vindictus: Defying Fate Open Beta Test</a></li><li style="margin-bottom:5px;"><a href="prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-1907.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1907. Prime Video&#x27;s 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve &amp; Ridley Scott Made A TV Show</a></li><li style="margin-bottom:5px;"><a href="irrigation-may-be-helping-turn-the-drought-prone-indus-river-basi-1946.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1946. Irrigation may be helping turn the drought-prone Indus River Basin into a place that floods more often</a></li><li style="margin-bottom:5px;"><a href="10-of-the-best-gaming-plot-twists-in-2026-1924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1924. 10 of the Best Gaming Plot Twists In 2026</a></li><li style="margin-bottom:5px;"><a href="latest-update-ink-stars-jack-oconnell-guy-pearce-talk-the-birth-o-1905.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1905. Latest Update: ‘Ink’ Stars Jack O’Connell &amp; Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street &amp; The Magic Of Danny Boyle: “He’s Indefatigable”</a></li><li style="margin-bottom:5px;"><a href="transfer-news-live-arsenal-double-deal-scott-decision-man-utd-hij-1895.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1895. Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest</a></li><li style="margin-bottom:5px;"><a href="the-zero-backend-indie-architecture-checklist-5-tools-without-a-m-1958.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1958. The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill</a></li><li style="margin-bottom:5px;"><a href="build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1959. Build log: the tool list changed mid-pagination, so my runner learned to re-read</a></li><li style="margin-bottom:5px;"><a href="raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-new-ye-1906.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1906. Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’</a></li><li style="margin-bottom:5px;"><a href="only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1960. Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</a></li><li style="margin-bottom:5px;"><a href="tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1961. Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn&#x27;t See</a></li><li style="margin-bottom:5px;"><a href="industry-news-from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-1974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1974. Industry News: From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

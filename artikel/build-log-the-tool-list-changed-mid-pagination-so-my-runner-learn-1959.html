@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build log: the tool list changed mid-pagination, so my runner learned to re-read</title>
+    <meta name="description" content="In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I hav">
+    <meta name="keywords" content="build, tool, list, changed, pagination, runner">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Build log: the tool list changed mid-pagination, so my runner learned to re-read">
+    <meta property="og:description" content="In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I hav">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgi5b49nh8q95c4hvgv3g.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T21:32:18+07:00">
+    <meta name="pubdate" content="2027-01-01T21:27:01+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Build log: the tool list changed mid-pagination, so my runner learned to re-read", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgi5b49nh8q95c4hvgv3g.png"], "datePublished": "2027-01-01T21:27:01+07:00", "dateModified": "2027-01-01T21:32:18+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Build log: the tool list changed mid-pagination, so my runner learned to re-read", "item": "https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Build log: the tool list changed mid-pagination, so my runner learned to re-read?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building. The missing case: notifications/tools/list_changed arriving while the runner is still paginating through the tools list."}}, {"@type": "Question", "name": "What are the key details about Build log: the tool list changed mid-pagination, so my runner learned to re-read?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, page one from the old list, page two from the newly introduced list, and my runner would judge the stitched result as one snapshot. A duplicate or a missing item across that seam could fail a server that had done everything right, including telling me the list changed. I"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T21:27:01+07:00">
+    <meta property="article:modified_time" content="2027-01-01T21:32:18+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Build log: the tool list changed mid-pagination, so my runner learned to re-read">
+    <meta name="twitter:description" content="In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I hav">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgi5b49nh8q95c4hvgv3g.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Build log: the tool list changed mid-pagination, so my runner learned to re-read</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T21:27:01+07:00">01 Jan 2027, 21:27 (6 mins ago)</time> &bull; ⏱️ 3 min read (603 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Build log: the tool list changed mid-pagination, so my runner learned to re-read%20https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Build log: the tool list changed mid-pagination, so my runner learned to re-read&url=https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building.</li><li style='margin-bottom:6px;'>According to recent reports, page one from the old list, page two from the newly introduced list, and my runner would judge the stitched result as one snapshot.</li><li style='margin-bottom:6px;'>In a recent development, the runner logic was not the first problem.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1959"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1959"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1959"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Build log: the tool list changed mid-pagination, so my runner learned to re-read" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgi5b49nh8q95c4hvgv3g.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1959">In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building. The missing case: notifications/tools/list_changed arriving while the runner is still paginating through the tools list.</p>
+<p>According to recent reports, page one from the old list, page two from the newly introduced list, and my runner would judge the stitched result as one snapshot. A duplicate or a missing item across that seam could fail a server that had done everything right, including telling me the list changed. I just was not listening.</p>
+<p>In a recent development, the runner logic was not the first problem. The transports were discarding the evidence.</p>
+<p>Recent findings suggest that on stdio, notifications were dropped, and an unmatched message could be mistaken for the answer to a raw probe. On HTTP/SSE, notification frames were skipped to keep response handling tidy. Tidy, but wrong. The in-process transport used in tests had no way to model a notification sitting beside a response, so the race was not even reproducible in a test.</p>
+<p>First, every transport now surfaces notification methods through drainNotifications: stdio, HTTP/SSE, and the in-process HandlerTransport. Handlers in that last one may now return an array of messages, so a test can place a notification next to a response with exact ordering. No sleeps, no timing luck.</p>
+<p>In a recent development, second, the runner clears stale notifications before a list read. A notification from before the read should not poison a fresh snapshot. Only a change during the read counts.</p>
+<p id="sec-mid-1959">Third, the decision itself, which I kept deliberately small:.</p>
+<p>It has been revealed that that middle case was the design call I argued with myself about longest. Failing the server for changing its list twice punishes behaviour the protocol allows. Restarting until it settles could loop forever on a busy server. Inconclusive felt like the honest verdict: the evidence moved twice, so this run cannot fairly judge that list.</p>
+<p>It has been revealed that three latest tests cover the three branches above: discard and re-read once, warning on the second change, and no restart for a different list. The suite is now 27 tests, all passing, and the demo still detects 10/10 seeded violations. That last check matters. A fix for false failures that quietly blunts detection would just trade one dishonesty for another.</p>
+<p>Sources indicate that status note, since build logs should be straight about this: the fix is built and tested locally. I am not calling it released.</p>
+<p>Industry observers note that this only re-reads once. A server that changes its list on every read will always land on inconclusive here, which is fair but not useful if you needed a verdict. The notification handling also depends on the transport actually delivering the notification before the next page response is processed, so a transport that batches frames in a different order could still hide the seam. And none of this is on GitHub yet. The code is built and tested locally, the push has not landed, so treat the design as the claim today, not a release you can install.</p>
+<p>Industry observers note that two valid pages can still make an invalid snapshot. Notifications are not decoration around the protocol; they are the protocol telling the client its picture is stale. My transports treated them as noise because dropping them made the code simpler, and that simplicity hid a fairness bug.</p>
+<p id="sec-end-1959">How do you handle a catalogue that changes while you are reading it page by page: re-read, warn, fail, or something smarter I have not thought of?</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</a></li><li><a href="sephora-just-unveiled-its-2027-free-birthday-gifts-heres-the-full-1944.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Sephora just unveiled its 2027 free birthday gifts — here&#x27;s the full list</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/muhammadhuraizasghar/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learned-to-re-read-a6h" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="the-zero-backend-indie-architecture-checklist-5-tools-without-a-m-1958.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1958. The Zero-Backend Indie Architecture Checklist: 5 Tools </a></div>
+        <div><a href="raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-new-ye-1906.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1906. Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1960. Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story
+        </a>
+        
+        <a href="docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1962. Docker logs filling up disk? How to set up log rotation
+        </a>
+        
+        <a href="7-iconic-trail-runs-missing-from-your-2027-bucket-list-1950.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1950. 7 Iconic Trail Runs Missing from Your 2027 Bucket List
+        </a>
+        
+        <a href="sephora-just-unveiled-its-2027-free-birthday-gifts-heres-the-full-1944.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1944. Sephora just unveiled its 2027 free birthday gifts — here's the full list
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="how-to-join-the-vindictus-defying-fate-open-beta-test-1911.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1911. How to Join the Vindictus: Defying Fate Open Beta Test</a></li><li style="margin-bottom:5px;"><a href="prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-1907.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1907. Prime Video&#x27;s 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve &amp; Ridley Scott Made A TV Show</a></li><li style="margin-bottom:5px;"><a href="irrigation-may-be-helping-turn-the-drought-prone-indus-river-basi-1946.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1946. Irrigation may be helping turn the drought-prone Indus River Basin into a place that floods more often</a></li><li style="margin-bottom:5px;"><a href="10-of-the-best-gaming-plot-twists-in-2026-1924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1924. 10 of the Best Gaming Plot Twists In 2026</a></li><li style="margin-bottom:5px;"><a href="latest-update-ink-stars-jack-oconnell-guy-pearce-talk-the-birth-o-1905.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1905. Latest Update: ‘Ink’ Stars Jack O’Connell &amp; Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street &amp; The Magic Of Danny Boyle: “He’s Indefatigable”</a></li><li style="margin-bottom:5px;"><a href="transfer-news-live-arsenal-double-deal-scott-decision-man-utd-hij-1895.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1895. Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest</a></li><li style="margin-bottom:5px;"><a href="the-zero-backend-indie-architecture-checklist-5-tools-without-a-m-1958.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1958. The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill</a></li><li style="margin-bottom:5px;"><a href="build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1959. Build log: the tool list changed mid-pagination, so my runner learned to re-read</a></li><li style="margin-bottom:5px;"><a href="raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-new-ye-1906.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1906. Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’</a></li><li style="margin-bottom:5px;"><a href="only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1960. Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</a></li><li style="margin-bottom:5px;"><a href="tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1961. Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn&#x27;t See</a></li><li style="margin-bottom:5px;"><a href="industry-news-from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-1974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1974. Industry News: From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

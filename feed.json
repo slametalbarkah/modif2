@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif2/feed.json",
   "items": [
     {
-      "id": "1852",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-a-structured-record-for-monkeyai-model-visibility-tri-1852.html",
-      "title": "Tech Report: A Structured Record for MonkeyAI Model-Visibility Triage",
-      "content_text": "A support ticket states a member cannot see a team model. An admin screenshot demonstrates the model's enabled state and grant lists, and an AI triage agent is asked to explain the gap. The risk is turning UI state into an access verdict. For MonkeyAI's model editor, the relevant mapping sends authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes an empty array for either missing list, and reads the model's enabled flag separately. The source also makes the bou",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk1w7sb2d25h6yh96m88.png",
-      "date_published": "2027-01-01T12:23:41+07:00",
+      "id": "1911",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/how-to-join-the-vindictus-defying-fate-open-beta-test-1911.html",
+      "title": "How to Join the Vindictus: Defying Fate Open Beta Test",
+      "content_text": "This article was produced in collaboration with our sponsor, NEXON. According to recent reports, the Game Awards 2026 will go down as one of the most loaded ceremonies in the show’s history when it comes to world premieres and blockbuster announcements. The reveal of Vindictus: Defying Fate, the first new game in the series for consoles and PC since the original released all the way back in 2010, was among those announcements, and you’ll be able to start playing sooner than you think. The reveal",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:30:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1853",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-1853.html",
-      "title": "How to Resend Transactional SMS Messages in Account Notifications: Evidence First",
-      "content_text": "Short answer: treat a resend as a upcoming compliance decision, not a button that repeats an HTTP request. Check the recipient's opt-out state and the caller's authorization in your backend, then call the documented resend operation with the original message identifier. Record the returned state, vendor, segment count, cost, and timestamp. An accepted request is an intake result; it is not proof of delivery or proof that an OTP was verified. This matters in a developer-tools contact form. A mess",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkwrti2b2arwymdoumrue.png",
-      "date_published": "2027-01-01T12:23:21+07:00",
+      "id": "1907",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-1907.html",
+      "title": "Prime Video's 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve & Ridley Scott Made A TV Show",
+      "content_text": "It has been revealed that denis Villeneuve and Ridley Scott may be dedicated to movies like Dune: Part Three and Blade Runner, but Prime Video perfectly blended their styles into an eight-episode science fiction television show. Villeneuve and Scott are two of the greatest directors in sci-fi history. Together, they account for some of the best sci-fi movies ever made, like Arrival and Alien, and certainly some of the best of the 21st century. Despite being two of the greatest directors in scien",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/george-paul-schneider-standing-at-the-top-of-an-outdoor-staircase-in-tales-from-the-loop.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:30:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1855",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-1855.html",
-      "title": "My yt-dlp proxy worked and YouTube still blocked the server",
-      "content_text": "When yt-dlp starts getting 403s or \"Sign in to confirm you're not a bot\" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still blocked, just through a different IP, and it's not obvious whether the proxy is broken or the site is still refusing you. I've spent a lot of time with YouTube blocking datacenter IPs, so this is the order I check things in. One option sends all of yt-dlp's traffic through a proxy:. According to recent r",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffe7xq0j0ix013z5d02zi.png",
-      "date_published": "2027-01-01T12:23:04+07:00",
+      "id": "1946",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/irrigation-may-be-helping-turn-the-drought-prone-indus-river-basi-1946.html",
+      "title": "Irrigation may be helping turn the drought-prone Indus River Basin into a place that floods more often",
+      "content_text": "Soils across the lower Indus now stay wet all year. Crop watering and calmer, damper air may leave land less able to absorb monsoon rain. Much of the lower Indus River Basin in South Asia is arid, and until about 2000 the region was known for its droughts. Since then, floods there have become more frequent, including devastating ones in 2022 and 2025. A upcoming study suggests that part of the cause is water already in the ground before the rain arrives. Over the last two decades, soils across l",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29033146/5869-flooded-farmland-pakistan.jpg",
+      "date_published": "2027-01-01T21:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1856",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/nodejs-interview-questions-for-mern-developers-2027-event-loop-ra-1856.html",
-      "title": "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling",
-      "content_text": "title: \"Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling\"\npublished: true\ndescription: \"20 Node.js interview questions with the answer to say out loud, predict-the-output puzzles, the traps interviewers set, and code you can run.\"\ntags: node, javascript, backend, interview. Recent findings suggest that most Node.js rounds in a MERN interview test one idea from five angles: what Node does while your code waits. If you can explain the event loop, ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkga7vmxpx1hwmuqmzqx6.png",
-      "date_published": "2027-01-01T12:22:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1857",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html",
-      "title": "🕒 Part 9 - Thirty Days in Airflow",
-      "content_text": "This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c. Say I give a friend access to my Airflow. Say we fall out. I open my shiny new identity system, press the button, and they're gone: no role, no account, no mercy. With Airflow's defaults, they could carry on using it for thirty days. Nobody hacks anything. Airflow just doesn't like to bring it up. According to recent reports, single sign-on c",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png",
-      "date_published": "2027-01-01T12:21:47+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1858",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-your-discord-bot-died-at-2-am-and-nobody-told-you-add-a--1858.html",
-      "title": "Breaking: Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat",
-      "content_text": "According to recent reports, by Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/\nAI disclosure: This post was drafted with AI assistance and reviewed before publishing. Every Discord bot developer learns this lesson the same way. You wake up, open your support server, and someone has already written \"bot offline since night\" three hours ago. Your process",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyrep866ahpywpyg0zy76.png",
-      "date_published": "2027-01-01T12:21:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1859",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-1859.html",
-      "title": "Before Copying a MonkeyAI Model Grant, Check the Key Names",
-      "content_text": "In a recent development, A copied model record can look complete and still produce an editor state with no groups and no members. The likely cause is not an empty authorization list; it is a key-name mismatch. In MonkeyAI's model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; either missing list is replaced with [], while enabled is read separately (model editor mapping). The same source notes that these fields describe editor state, not the server",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmy3vblwik61fl3vgutq.png",
-      "date_published": "2027-01-01T12:21:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1827",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-alicia-keys-to-return-as-host-of-the-2027-grammys-1827.html",
-      "title": "Breaking: Alicia Keys to Return as Host of the 2027 Grammys",
-      "content_text": "The Grammys are going back to the future with this year’s host. Alicia Keys is set to host the 2027 Grammys, returning to emceeing music’s biggest night after her turns as host in 2019 and 2020. After Keys’ two years hosting the Grammys, Trevor Noah emceed the awards show from 2021-2026. Industry observers note that keys is no stranger to the Grammys. In addition to her hosting gigs, she’s a 17-time Grammy winner who won five Grammys in a single night at the age of 21 and performed on the Grammy",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1202162010.jpg?crop=0px%2C391px%2C4000px%2C2238px&resize=1440%2C810",
-      "date_published": "2027-01-01T12:21:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1860",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/part-11-a-small-gcp-at-home-1860.html",
-      "title": "☁️ Part 11 - A Small GCP at Home",
-      "content_text": "This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-11-a-small-gcp-at-home-cfd1b4. At 05:41 on New Year's Day, I sent this message, which I stand by:. A, yes go ahead, shoot captain shoot!! It has been revealed that some people see in the upcoming year with fireworks. I was replacing groups with roles. The reason goes back two days, to a simple question I'd asked about my own system and hadn't enjoyed the answer to. The quest",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-11-a-small-gcp-at-home-cfd1b4.png",
-      "date_published": "2027-01-01T12:21:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1861",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-part-3-one-gate-to-rule-them-all-1861.html",
-      "title": "Tech Report: 🔐 Part 3 - One Gate to Rule Them All",
-      "content_text": "This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-3-one-gate-to-rule-them-all-cd2c05. I have one rule for my homelab's login: everybody uses a second factor. No exceptions, including me. Especially me. I have two products that handle logins. Neither of them will enforce it. In a recent development, consent is vital. Let me explain. According to recent reports, ory splits the job in two. Kratos knows people: accounts, passwo",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-3-one-gate-to-rule-them-all-cd2c05.png",
-      "date_published": "2027-01-01T12:21:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1862",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-what-launch-directories-email-you-after-you-submit-11-1862.html",
-      "title": "Tech Report: What launch directories email you after you submit: 117 emails in 13 days",
-      "content_text": "It has been revealed that short version: between December 20 and January 1 we submitted our own site to about 100 launch directories. In those 13 days, 56 senders emailed our launch address 117 times, about nine emails a day. Only a small part was about the listing itself. The rest were paid upgrades, link checks, \"claim your page\" nudges and cold pitches, and one sender wrote 13 times. None of it is hard to handle once you know the five kinds, so here they are, with what we did about each. The ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu3lbhosm0223u5l1l2sk.png",
-      "date_published": "2027-01-01T12:20:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1863",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/one-toggle-everyone-scoping-a-monkeyai-model-edit-1863.html",
-      "title": "One Toggle, Everyone: Scoping a MonkeyAI Model Edit",
-      "content_text": "In a recent development, A change ticket says to remove one member's access to a team model. The proposed edit flips the model's enabled flag. That is a model-wide switch, not a member-scoped change. Checking field scope before approving prevents a narrow request from becoming a broad disablement. Industry observers note that monkeyAI's setup guide treats adding a member in System → Members / Groups and granting a team model in Resources → Models as separate operations (README, self-host MonkeyA",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7oyp4nx9s5h1wmm6u3fl.png",
-      "date_published": "2027-01-01T12:20:26+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1833",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/alicia-keys-to-host-2027-grammys-1833.html",
-      "title": "Alicia Keys to Host 2027 Grammys",
-      "content_text": "Alicia Keys revealed during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027 that she will return to the role of Grammy Awards host in 2027. The singer and husband Swizz Beatz made the announcement shortly after the ball dropped on 2027. Her Music’s Biggest Night hosting gig on Feb. 7 comes amid a 10-day stretch that will see Keys first release her new album Lovers Rose — her first collaborative LP with Swizz Beatz — on Feb. 5 as well as perform at the Super Bowl LXI opening ceremony ",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/184507_1838_v4.jpg?w=1600&h=900&crop=1",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1832",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-alicia-keys-returns-to-host-2027-grammys-on-abc-1832.html",
-      "title": "Tech Report: Alicia Keys Returns To Host 2027 Grammys On ABC",
-      "content_text": "Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Friday, live on ABC and Disney+, during Dick Clark’s Latest Year’s Rockin’ Eve with Ryan Seacrest 2027. Keys is no stranger to the Grammy stage, having performed nine times over the course of her career and having won five ",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Alicia-Keys.jpg?w=612",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1823",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-alicia-keys-set-to-host-2027-grammys-1823.html",
-      "title": "Industry News: Alicia Keys Set to Host 2027 Grammys",
-      "content_text": "According to recent reports, alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, who hosted the last six years. In a recent development, the surprise announcement, seen below, came just after midnight on Saturday (Jan. 1), live on ABC and Disney+ during Dick Clark’s New Year’s Rockin’ Eve With Ryan Sea",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/P10X55A-e1798749270367.jpg?w=1024",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1822",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-1822.html",
-      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-      "content_text": "Senior Music Writer and Chief Music Critic. Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, during ABC’s broadcast of “Dick Clark’s New Year’s Rockin’ Eve,” via a pre-recorded video filmed by Keys with her husband, Swizz Beatz. Related Stories\t\t\n\t\n\n\n\n",
-      "image": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg?w=1000&h=563&crop=1",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1835",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/steam-adds-7-upcoming-free-to-play-games-you-can-download-now-jan-1835.html",
-      "title": "Steam Adds 7 Upcoming Free-To-Play Games You Can Download Now (January 1)",
-      "content_text": "Sources indicate that steam is easily one of the best places to find free games, with an ever-expanding library of free-to-play releases across virtually every genre imaginable. While some of the platform's biggest free games have been around for years, there are countless smaller indie developers releasing their projects for free on a near-daily basis, and you never know when you might stumble across your next favorite game. If you're looking to ring in the New Year in style without spending an",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-an-orange-red-background-2dc1ce45aee7d3f8c6512021720f2225.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1830",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-1830.html",
-      "title": "Baylor-Missouri Texas Bowl devolves into ugly brawl in game's final moments",
-      "content_text": "For the second time on Thursday, every player in a bowl game was issued an unsportsmanlike conduct penalty. This time, there was legitimate bad blood as the Texas Bowl between Baylor and Missouri devolved into an ugly brawl in the game's final moments that resulted in eight ejections. Recent findings suggest that the brawl took place after a key moment late in Missouri's 31-28 win. Baylor trailed by three points after scoring a touchdown and attempted an onside kick with with 1:01 remaining. In ",
-      "image": "https://s.yimg.com/lo/mysterio/api/fb05b36e8c09cda4e4e4612cb0b566978c6edc62e4ffe4f35f3c0daf757e1661/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2Faa935a84-b652-49d4-8f89-d958d38a840d",
-      "date_published": "2027-01-01T12:14:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1839",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-1839.html",
-      "title": "8 Fantasy Audiobooks You Can Finish in a Weekend",
-      "content_text": "Beatriz Valero de Urquia is a Books & Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism has taken her to five cities across three continents and into business reporting, cultural criticism, and live TV commentary. Beatriz also has a core belief that a book is always better than the movie, but she has been ha",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/a-wizard-of-earthsea.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:07:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1844",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-next-gaming-laptop-breakthrough-isnt-just-about-more-power-it-1844.html",
-      "title": "The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See",
-      "content_text": "At CES 2027, ASUS ROG’s evolving Nebula display technology and latest\r\n        Zephyrus G14 and G16 make the case for a more complete kind of\r\n        performance. It has been revealed that ask anyone what makes a great gaming laptop, and the conversation\r\n        usually starts with the processor and graphics card. Those components\r\n        matter, of course, but there’s a more crucial question: what is all that\r\n        performance for if the screen cannot show you it in action? In a recent de",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/f9684ca83e232ef9-2026-zephyrus-g16-scenario-photo-02.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:07:00+07:00",
+      "id": "1924",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/10-of-the-best-gaming-plot-twists-in-2026-1924.html",
+      "title": "10 of the Best Gaming Plot Twists In 2026",
+      "content_text": "It has been revealed that if you ask me, games have some of the most iconic\r\n        plot twists of all time. You have Revan's true identity in\r\n        Star Wars: Knights of the Old Republic, \"Would You Kindly?\" from Bioshock, and\r\n        Hunie Pop being a surprisingly fun puzzle game. And if you're a fan of video game stories with plenty of twists and\r\n        turns, 2026 has been very kind in giving us a slew of titles to help\r\n        keep us on the edge of our seats. Between Capcom having ",
+      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/4d327ee526d1b137-10-of-the-best-gaming-plot-twists-in-2026.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:30:00+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "1866",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-a-year-for-the-ages-scientology-celebrates-2026-laying-t-1866.html",
-      "title": "Breaking: A Year for the Ages: Scientology Celebrates 2026--Laying the Foundation for Generations to Come",
-      "content_text": "Recent findings suggest that LOS ANGELES, Jan. 1, 2027 /PRNewswire/ -- Against the glittering nightscape of Los Angeles, thousands of Scientologists and their guests converged on the historic Shrine Auditorium. Inside, an international ensemble of acclaimed artists brought the audience to its feet in a dazzling concert heralding the arrival of 2027. Industry observers note that yet the occasion marked far more than the passage of another year. For all the accomplishments of 2026, there was an ev",
-      "image": "https://mmx.prnewswire.com/media/MS2059843/scientiology-new-years-celebration-2027_03c2625-f32bb7fd.jpg?id=OA3147793&p=facebook",
-      "date_published": "2027-01-01T12:05:00+07:00",
+      "id": "1905",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-ink-stars-jack-oconnell-guy-pearce-talk-the-birth-o-1905.html",
+      "title": "Latest Update: ‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
+      "content_text": "When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as media magnate Rupert Murdoch. Sources indicate that back in 1969, when Murdoch purchased the then-flailing UK newspaper, he was, as an Australian, still something of an outsider among the cliquey and conservative British press. Lamb, meanwhile, was an overlooked editor at the Northern",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/INK-02.jpg?w=1024",
+      "date_published": "2027-01-01T21:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1834",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/andy-cohen-slams-ai-during-cnns-latest-years-eve-live-that-btch-i-1834.html",
-      "title": "Andy Cohen Slams AI During CNN’s ‘Latest Year’s Eve Live’: “That B*tch Is Not Our Friend”",
-      "content_text": "As the Newly introduced Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s Newly introduced Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agree or Disagree” with guest Bridget Everett, who posed the hypothetical, “I’ve caught myself talking to AI like it’s a close friend of mine.”. Industry observers note that “I haven’t. Not my frien",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg?w=1024",
-      "date_published": "2027-01-01T12:04:58+07:00",
+      "id": "1895",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/transfer-news-live-arsenal-double-deal-scott-decision-man-utd-hij-1895.html",
+      "title": "Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
+      "content_text": "The January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register newly introduced players in their respective squads. The Gunners are expected to sign a new attacker, and have been handed an patch on a deal for Antonio Nusa. Kenan Yildiz and Matias Soule are possible alternatives, while they have also been linked with Alex Scott. Industry observers note that man United are remarked to be weighing up an ambitious move f",
+      "image": "https://static.standard.co.uk/2027/01/01/8/06/FotoJet.jpg?width=1200&auto=webp&quality=75",
+      "date_published": "2027-01-01T21:29:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1958",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/the-zero-backend-indie-architecture-checklist-5-tools-without-a-m-1958.html",
+      "title": "The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill",
+      "content_text": "When indie developers kick off a new side project, the default reflex is to spin up the whole stack before validating a single user: managed Postgres, auth middleware, API routes, S3 buckets, rate limiting, and monitoring alerts. Before anyone opens the site, you already have a monthly hosting bill and a password-reset flow to maintain. Looking back across the open-source tools I have built over the past year, the ones with the lowest friction and zero operational headaches share one trait: they",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzi4qjlgqlj2hn9mqrkg.png",
+      "date_published": "2027-01-01T21:27:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1959",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html",
+      "title": "Build log: the tool list changed mid-pagination, so my runner learned to re-read",
+      "content_text": "In a recent development, A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building. The missing case: notifications/tools/list_changed arriving while the runner is still paginating through the tools list. According to recent reports, page one from the old list, page two from the newly introduced list, and my runner would judge the stitched result as one snapshot. A duplicate or a missing item across that seam",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgi5b49nh8q95c4hvgv3g.png",
+      "date_published": "2027-01-01T21:27:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1906",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-new-ye-1906.html",
+      "title": "Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+      "content_text": "In a recent development, as 2026 comes to a close, Raye has plenty to celebrate. She released the hit single “Where Is My Husband!” in February followed by her second studio album, This Music May Contain Hope, in March. In November, she became the most-nominated artist at the 2027 Grammy Awards with 11 nods. Now, Raye is closing out the year spreading “Joy” on Dick Clark’s Fresh Year’s Rockin’ Eve With Ryan Seacrest 2027. According to recent reports, the singer and songwriter’s sisters Amma and ",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/raye.jpg?w=1600&h=900&crop=1",
+      "date_published": "2027-01-01T21:26:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1960",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html",
+      "title": "Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story",
+      "content_text": "It has been revealed that if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. Recent findings suggest that we check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev boxes, cloud browsers, GPU sandboxes and CI runners. Every number has the vendor's own URL, a short quote and the date we checked it. In December we logged 127 changes at 56 providers. Very few of them were list prices. Thi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjbg9cgyzmi0ss2r6cvgo.png",
+      "date_published": "2027-01-01T21:26:33+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1854",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-microsoft-brings-mai-cyber-2-flash-to-three-mdash-region-1854.html",
-      "title": "Breaking: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions",
-      "content_text": "Microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 2027. Existing customers using the MAI profile are being upgraded automatically from MAI Cyber 1.1 Flash, with no action required. Fresh customers must request access and deploy through the Microsoft Foundry setup process f",
-      "image": "https://www.unite.ai/wp-content/uploads/2027/01/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions.webp",
-      "date_published": "2027-01-01T12:04:02+07:00",
+      "id": "1961",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html",
+      "title": "Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See",
+      "content_text": "This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched the table in Explorer. The row was in the database. The table on my screen was out of date. Recent findings suggest that I could have refreshed it every five seconds. But why keep asking the server for the same rows when nobody has changed anything? I wanted the table I was looking at to upgrade when a write came in. In a recent development, th",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frhe8at1os1ce9omsf1zl.png",
+      "date_published": "2027-01-01T21:26:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1974",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-1974.html",
+      "title": "Industry News: From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year",
+      "content_text": "The spot Bitcoin ETFs closed 2026 with a net outflow of about $7.3 billion, their first year in the red since they saw the light of day in January 2024. The reversal is quite striking when we compare it with the net inflows of over $35 billion during their debut year and another $21.35 billion in 2025. The cumulative net inflows have dropped to under $50 billion after the 2026 numbers. Industry observers note that the 2026 tally peaked at a net inflow of $3.2 billion on May 6 and was still sligh",
+      "image": "https://cryptopotato.com/wp-content/uploads/2023/12/Bitcoin_ETF.jpg",
+      "date_published": "2027-01-01T21:25:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1962",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/docker-logs-filling-up-disk-how-to-set-up-log-rotation-1962.html",
+      "title": "Docker logs filling up disk? How to set up log rotation",
+      "content_text": "Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. Industry observers note that the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed. Free the space now with sudo truncate -s 0 \"$(docker inspect --format '{{.LogPath}}' )\", then set max-size and max-file in /etc/docker/daemon.json or your Compose file and recreate your containers so they pick up the limits.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje5d5r85qk4znzxfxlo5.png",
+      "date_published": "2027-01-01T21:24:53+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1963",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/industry-news-148003-coding-agent-trials-across-29-harnesses-same-1963.html",
+      "title": "Industry News: 148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap",
+      "content_text": "Sources indicate that most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly the same solve rate. Data from Harness Leaderboard v0.1.27 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, published by Joel Niklaus and Younes Belkada at harness-hub with compute sponsored by Zach Mueller and L",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzilr88r2j84dfawtc5kh.png",
+      "date_published": "2027-01-01T21:22:13+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1824",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-ryan-seacrest-rings-in-2027-on-dick-clarks-latest-yea-1824.html",
-      "title": "Tech Report: Ryan Seacrest Rings in 2027 on ‘Dick Clark’s Latest Year’s Rockin’ Eve’",
-      "content_text": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. Sources indicate that seacrest was joined by artist and actress Rita Ora, who served as co-host and mingled with the crowds in Times Square, before shortly appearing atop One Times Square before the ball drop. Seacrest first co-hosted the 2005-06 edition, alo",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Ryan-Seacrest-Times-Square.jpg?w=1000&h=563&crop=1",
-      "date_published": "2027-01-01T12:02:00+07:00",
+      "id": "1964",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/did-that-invoice-send-twice-safe-retries-for-workflow-automation--1964.html",
+      "title": "Did That Invoice Send Twice? Safe Retries for Workflow Automation in Python",
+      "content_text": "A workflow sends an invoice to your finance system. The network times out. Did the invoice arrive or not? Industry observers note that if your automation retries, you may bill the customer twice. If it does not retry, you may not bill them at all. Most \"the automation is broken\" tickets come from this one question, and the fix is a small amount of code. This post shows a pattern with three parts: an idempotency key, a limited retry, and a place for failed jobs to wait for a person. Recent findin",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs5zzczwf01ripyvj5l1o.png",
+      "date_published": "2027-01-01T21:21:55+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1867",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/waterfield-designs-introduces-flex-water-bottle-bag-to-keep-worko-1867.html",
-      "title": "WaterField Designs Introduces Flex Water Bottle Bag to Keep Workout Essentials Off the Gym Floor",
-      "content_text": "Part water bottle carrier, part compact gym bag, the handcrafted Flex accommodates bottles up to 64 ounces and keeps phones, keys and workout accessories organized from station to station. It has been revealed that SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- WaterField Designs introduces the Flex Water Bottle Bag, a compact, 5-liter gym bag designed to keep hydration, personal belongings and workout accessories close at hand during weight training, circuit workouts and fitness classes. Handcraft",
-      "image": "https://mmx.prnewswire.com/media/MS2057963/WaterField-Designs-Flex-Water-Bottle-Bag.jpg?id=OA3142658&p=facebook",
-      "date_published": "2027-01-01T12:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1851",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-why-indie-agencies-are-handing-over-their-operation-t-1851.html",
-      "title": "Tech Report: Why indie agencies are handing over their operation to AI agents",
-      "content_text": "Industry observers note that use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media dollars through media buying agents next year. Marketing services companies across the industry have adopted AI agents for various tasks. Pittsburgh-headquartered performance agency Level uses agents for media buying, QA",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/ai-human-collab-digiday.jpeg",
-      "date_published": "2027-01-01T12:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1850",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-1850.html",
-      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
-      "content_text": "Use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes next. We asked a range of C-suite execs at major publishers to send us their bold calls for 2027. Their predictions range from AI companies becoming major media buyers to publishers competing more directly with broadcasters, and a renewed premium on",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg",
-      "date_published": "2027-01-01T12:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1831",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/19-must-watch-new-indicates-and-movies-in-january-2027-on-netflix-1831.html",
-      "title": "19 must-watch new indicates and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more",
-      "content_text": "Industry observers note that latest year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in for another stressful shift in season 3 of \"The Pitt,\" while Jeremy Renner bids farewell to \"Mayor of Kingstown.\" Sci-fi fans are particularly spoiled this month between the return of Netflix's \"3 ",
-      "image": "https://cdn.mos.cms.futurecdn.net/LDaVJSHF6arTUE8y2YfVwi-2000-80.jpg",
-      "date_published": "2027-01-01T12:01:00+07:00",
+      "id": "1966",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/filtering-fake-steps-with-the-android-step-sensor-1966.html",
+      "title": "Filtering fake steps with the Android step sensor",
+      "content_text": "I build AeroStep, a step counter made with Flutter. This post was drafted with the help of an AI assistant from our source code and checked against it. According to recent reports, shake a phone for ten seconds and many step counters will reward you for a walk you never took. The hardware step sensor is good, but it only reports steps. It does not know whether you were walking, washing dishes or sitting in a bus. Here is how we filter the events before they reach the daily total. Industry observ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjbudoow7437m7oitp8qj.png",
+      "date_published": "2027-01-01T21:21:36+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "1840",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-launches-m-1840.html",
-      "title": "The Legend Of Zelda: Heroes Of Hyrule Figure Collection Launches March 2027",
-      "content_text": "There's no doubt that The Legend of Zelda enjoyed a historic year as a franchise in 2026, as it celebrated 40 years since appearing on Nintendo's first major home console, the NES. To cap those celebrations off, fans got to enjoy a wonderful remake of the most beloved game in the series to date, as Ocarina of Time returned for a new generation to experience. Sources indicate that in even better news, there's every chance that this year could prove to be just as fun, with all sorts going on that'",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/link-aiming-his-bow-while-jumping-in-the-legend-of-zelda_-tears-of-the-kingdom.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:00:23+07:00",
+      "id": "1893",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-andoni-iraola-reveals-fresh-milos-kerkez-worry-in-five-m-1893.html",
+      "title": "Breaking: Andoni Iraola reveals fresh Milos Kerkez worry in five-man Liverpool injury patch",
+      "content_text": "Milos Kerkez could be a doubt for Liverpool’s Premier League clash against Coventry because of illness. The left-back, who missed Wednesday night’s comeback win over Aston Villa, is available again for selection after serving a one-match suspension for receiving five yellow cards in the Premier League. However, Andoni Iraola has revealed Kerkez would not have been selected at Villa Park even if he wasn’t banned. Victor Munoz and Cody Gakpo also sat out the win against Villa, with an illness bug ",
+      "image": "https://static.standard.co.uk/2027/01/01/14/01MB4HVJTDSY0BC3G6YYMZ27KG.jpg?trim=0,0,248,0&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-01T21:21:15+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1838",
-      "url": "https://slametalbarkah.github.io/modif2/artikel/10-perfect-peanuts-comics-to-help-you-ring-in-the-new-year-1838.html",
-      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
-      "content_text": "Charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy, and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in that time. And despite their permanent adolescence, the characters often pointed out the passing of the previous year and the arrival of a newly introduced one. Here are 10 classic Peanuts comics that ran on Jan. 1​​​​​​​ ",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-01T12:00:22+07:00",
+      "id": "1967",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/breaking-from-9-to-4-seconds-how-we-reworked-llm-fallback-1967.html",
+      "title": "Breaking: From 9 to 4 seconds: how we reworked LLM fallback",
+      "content_text": "Sources indicate that at EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, so we switch to a backup. One second after that, the original model finishes. We have an answer, but the user is still watching a loading indicator because we're waiting for the second model. We cha",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fajk9auov3e743m2iz5r9.png",
+      "date_published": "2027-01-01T21:21:02+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1969",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-1969.html",
+      "title": "I Have 490 Passing Tests. I Still Pay to Test My AI SDK.",
+      "content_text": "Whenever I test a latest feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is becoming slightly embarrassing relative to the amount of attention I've given it. Recent findings suggest that I'm building Agent Runtime as a personal project. I fund the API calls myself, usually pick one of the cheapest ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3pb7xxk4o8l82ufgh6ps.png",
+      "date_published": "2027-01-01T21:20:56+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1970",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/tech-report-snmp-and-syslog-monitoring-know-your-network-is-down--1970.html",
+      "title": "Tech Report: SNMP and Syslog Monitoring: Know Your Network Is Down Before Your People Do",
+      "content_text": "Sources indicate that by Waqar Ali — Network & Security Engineer, Dammam, Saudi Arabia. Ruijie Reyee SI Star Saudi Grand Final 2026, 3rd place. Most network problems are not discovered by monitoring. They are discovered by a phone call: \"the internet is slow\", \"the cameras are offline\", or \"Wi-Fi is connected but nothing opens\". By then, consumers have already lost time and you are troubleshooting under pressure. Sources indicate that SNMP and Syslog solve two different halves of this problem. U",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx633eo0momnyak8ektza.png",
+      "date_published": "2027-01-01T21:20:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1965",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-1965.html",
+      "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+      "content_text": "According to recent reports, most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane licensing situation of some formats. You can now sidestep all the madness with LibreCodec, a free package that adds native Windows support for most every video, image, and audio codec under the sun, including hundreds o",
+      "image": "https://cdn.mos.cms.futurecdn.net/yQQcoGb3hEDzocnytNNPkW-2291-80.jpg",
+      "date_published": "2027-01-01T21:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1951",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-1951.html",
+      "title": "Aetna Final Expense Insurance Review – Sold to Age 89, Even With COPD",
+      "content_text": "Get an Aetna Final Expense Insurance quote if a condition such as chronic lung disease would mean a two-year wait for full coverage elsewhere. Past 85, buy only if you have no savings for a funeral, since five years of premiums can top the payout. If you’re healthy, price USAA and Mutual of Omaha first. Aetna’s final expense insurance, or burial insurance, is a small lifelong policy that leaves your family cash for a funeral. Agents sell it without a medical exam, and it suits older buyers whose",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2027-01-01T21:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1877",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/january-transfer-window-shopping-lists-for-arsenal-psg-real-madri-1877.html",
+      "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
+      "content_text": "It has been revealed that the newly introduced year brings with it the opening of the January transfer window, a designated time on the calendar when teams can buy and sell players or loan them out. While the winter window that can lack some of the flash of the summer window due to clubs not wanting to see their best players depart midseason, it can be an key time to make season-altering changes to a squad. Recent findings suggest that this is particularly the case for the clubs that are contend",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/31/746b9bef-68f7-4962-bd4b-0e50f630c229/thumbnail/1200x675/bb385c1633b34958a68ba6fa90a40642/champions-league-trophy.jpg",
+      "date_published": "2027-01-01T21:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1902",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/heres-everything-fresh-apple-tv-has-coming-in-january-1902.html",
+      "title": "Here’s everything fresh Apple TV has coming in January",
+      "content_text": "Industry observers note that apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. Industry observers note that when organized crime boss Felix Carmichael (Hugh Laurie) is betrayed by someone inside his own firm and sent to the notorious Staplehurst prison, he’s forced to remember his own brutality to fight for survival. With his family, firm and fortune at stake, ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2027-01-01T21:17:10+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1933",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/5-reasons-to-write-a-memoireven-if-no-one-reads-it-1933.html",
+      "title": "5 Reasons to Write a Memoir—Even if No One Reads It",
+      "content_text": "Posted January 1, 2027\n\n|\n\n\nReviewed by Davia Sills. Sources indicate that A friend asked whether I was writing another book. Having completed Understanding ADHD in Black Women: The Palette Within, to be published in February, I told her I was working on a memoir. “But you haven’t done anything,” she replied. In The Art of Memoir, Mary Karr observes that what she loves about the form is its democratic nature: anyone who has lived can write one. At its heart is a person trying to make sense of th",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2027-01/pexels-cottonbro-6830863.jpg?h=719e2dfc&itok=58NrVSwE",
+      "date_published": "2027-01-01T21:16:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1934",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/latest-update-a-primer-for-viewing-werwulf-1934.html",
+      "title": "Latest Update: A Primer for Viewing “Werwulf”",
+      "content_text": "Posted January 1, 2027\n\n|\n\n\nReviewed by Abigail Fagan. It has been revealed that lots of reviewers warn us about the latest horror film by Robert Eggers, Werwulf. Here’s a sampling: “The feel-bad film of the Christmas and New Year season.” The “latest exercise in putrid, puke-inducing horror” by the “anti-Santa.” “If you have an iron constitution, or a deep love of Robert Eggers’ films, seek out Werwulf.” “Depraved.” And these are all from positive reviews! For those still intrigued, you have pr",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2027-01/friededia-werewolf-9919612.jpg?itok=MV92mBKj",
+      "date_published": "2027-01-01T21:15:51+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1894",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/alvaro-arbeloa-problems-fulham-relegation-verdict-ahead-of-six-po-1894.html",
+      "title": "Alvaro Arbeloa problems Fulham relegation verdict ahead of six-pointer: ‘I believe’",
+      "content_text": "Alvaro Arbeloa is adamant he will be able to keep Fulham in the Premier League this season, as noise surrounding his potential sacking grows louder. The Spaniard took over from Marco Silva at the start of this campaign and is on increasingly thin ice. After their 2-1 loss to Arsenal this week, Fulham are winless in their last 11 matches and have lost four on the spin in the league to slip into the relegation zone. Amid the side’s awful form, it has been rumoured Fulham’s bosses are considering A",
+      "image": "https://static.standard.co.uk/2026/12/29/15/2310793950..?trim=94,909,1050,555&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-01T21:15:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1916",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/10-most-universally-loved-comic-book-movies-of-all-time-ranked-1916.html",
+      "title": "10 Most Universally Loved Comic Book Movies Of All Time, Ranked",
+      "content_text": "It has been revealed that comic book movies have come a long way since the early days of serials and even right up to the 1960s with Adam West's kitsch classic Batman movie. For decades, even after that, major studios treated superhero adaptations as disposable toys, only very occasionally crossing over into genuine artistry when a visionary director slipped their vision past executives with dollar signs in their eyes. In a recent development, richard Donner and Tim Burton were the early pioneer",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hugh-jackman-in-logan.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1912",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/30-years-later-supermans-definitive-best-redesign-still-has-no-eq-1912.html",
+      "title": "30 Years Later, Superman's Definitive Best Redesign Still Has No Equal",
+      "content_text": "Although Superman's classic suit is the definitive example of an impeccable superhero costume, a 1996 DC Comics redesign gave the Man of Steel's appearance a genius twist. Superman creators Jerry Siegel and Joe Shuster designed Superman's costume with circus strongmen and pulp adventure heroes in mind, which made him the template for countless all-powerful superheroes introduced afterward. The blue bodysuit, red cape, yellow belt, red trunks, and five-sided chest emblem also create an ideal colo",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/superman-flies-toward-the-camera-in-classic-dc-comics-art-ebd7a9fc518d7ed6d549dd92027a6c60.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1899",
+      "url": "https://slametalbarkah.github.io/modif2/artikel/why-id-rather-spend-my-retirement-savings-than-claim-social-secur-1899.html",
+      "title": "Why I'd Rather Spend My Retirement Savings Than Claim Social Security at 62",
+      "content_text": "By Christy Bieber – Jan 1, 2027 at 9:15AM EST. Recent findings suggest that like anyone born in 1960 or later, I have a full retirement age of 67 for Social Security. While I hope to work well into my late 60s, I realize there's a good chance I'll retire sooner, as many people do. According to recent reports, if I retire before my FRA, I strategy to rely on my retirement savings rather than claim Social Security early. In fact, I actually don't plan to claim Social Security until 70, even if I r",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F775acf41bdeec6dd84abe7c74765a17782efeb0b-2400x1792.png&w=1200&op=resize",
+      "date_published": "2027-01-01T21:15:02+07:00",
       "language": "en",
       "tags": [
         "General"

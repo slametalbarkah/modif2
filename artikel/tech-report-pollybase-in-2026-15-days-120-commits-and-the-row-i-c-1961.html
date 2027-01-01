@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See</title>
+    <meta name="description" content="This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched t">
+    <meta name="keywords" content="tech, pollybase, days, commits, couldn">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See">
+    <meta property="og:description" content="This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched t">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frhe8at1os1ce9omsf1zl.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T21:32:19+07:00">
+    <meta name="pubdate" content="2027-01-01T21:26:19+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frhe8at1os1ce9omsf1zl.png"], "datePublished": "2027-01-01T21:26:19+07:00", "dateModified": "2027-01-01T21:32:19+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See", "item": "https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't Se?", "acceptedAnswer": {"@type": "Answer", "text": "This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't Se?", "acceptedAnswer": {"@type": "Answer", "text": "On December 31, I added a record through the Pollybase API and watched the table in Explorer."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T21:26:19+07:00">
+    <meta property="article:modified_time" content="2027-01-01T21:32:19+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See">
+    <meta name="twitter:description" content="This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched t">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frhe8at1os1ce9omsf1zl.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T21:26:19+07:00">01 Jan 2027, 21:26 (7 mins ago)</time> &bull; ⏱️ 3 min read (527 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See%20https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See&url=https://slametalbarkah.github.io/modif2/artikel/tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive.</li><li style='margin-bottom:6px;'>On December 31, I added a record through the Pollybase API and watched the table in Explorer.</li><li style='margin-bottom:6px;'>The table on my screen was out of date.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1961"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1961"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1961"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frhe8at1os1ce9omsf1zl.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1961">This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive.</p>
+<p>On December 31, I added a record through the Pollybase API and watched the table in Explorer.</p>
+<p>The row was in the database. The table on my screen was out of date.</p>
+<p>Recent findings suggest that I could have refreshed it every five seconds. But why keep asking the server for the same rows when nobody has changed anything? I wanted the table I was looking at to upgrade when a write came in.</p>
+<p>In a recent development, that little frustration made it into my last commit of 2026. It’s also where my archive opens.</p>
+<p>I built 15 Days of Pollybase, an interactive archive of my work from December 17 to 31, 2026. It tells the story of Pollybase, the database management platform I was building.</p>
+<p>The timeline starts on December 17 at 10:16 pm, when the first commit landed, and ends on December 31 at 10:22 pm.</p>
+<p>Each tile represents one commit. Pick a day to read my note, see the changes behind it, and open the original code on GitHub.</p>
+<p>I kept the fixes that would probably never make it into a product video. On December 27, removing a sharding policy could leave a table locked. On December 28, I worked on a migration that could keep retrying when the destination already had data. Both fixes belong in this archive because they answer two questions I want to keep asking. Can someone undo this? What happens if they try again?</p>
+<p id="sec-mid-1961">Explore 15 Days of Pollybase in your browser →.</p>
+<p>Click a stack to jump to that day, or press Play timeline to follow the story from the first commit.</p>
+<p>Recent findings suggest that start with December 29, the tallest stack. There were 21 commits that day. I was working out how to run the same backend code in Tokyo and Singapore while letting each region serve its own databases.</p>
+<p>Industry observers note that then visit December 20. I left the gap in the chart. Git recorded no commits that Sunday. It can’t tell me how I spent the day.</p>
+<p>In a recent development, I wanted the timeline to stop on December 31, even as work on Pollybase continued. I wrote a Node.js script that reads the application’s Git history up to the last commit of the year.</p>
+<p>In a recent development, the script groups the 120 commits by date in UTC+8, including five merges. I drew one SVG tile per commit and stacked the tiles by day. Plain JavaScript handles playback, date selection, and search. I published the archive on GitHub Pages.</p>
+<p>I linked each day with commits to a specific code change so readers could look beyond the numbers. December 21 has just one tile. The commit title mentions a login fix. Open the diff and you’ll find changes across 215 files. The chart alone would have made it look like a quiet day.</p>
+<p>I used OpenAI Codex to help build and test the interactive archive and draft this post.</p>
+<p id="sec-end-1961">If you went back through your 2026 commits, which tiny fix would you want to remember?</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-what-launch-directories-email-you-after-you-submit-11-1862.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: What launch directories email you after you submit: 117 emails in 13 days</a></li><li><a href="latest-update-farm-income-goes-on-schedule-f-see-if-you-can-skip--1952.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/pollybase/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-2a75" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1960. Only 6 of 105 AI sandbox providers changed a list price</a></div>
+        <div><a href="industry-news-from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-1974.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1974. Industry News: From $35B in Inflows to $7.3B in Outflow &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-what-launch-directories-email-you-after-you-submit-11-1862.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1862. Tech Report: What launch directories email you after you submit: 117 emails in 13 days
+        </a>
+        
+        <a href="tech-report-silver-is-gaining-ground-on-gold-is-it-time-to-consid-1975.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1975. Tech Report: Silver is gaining ground on gold. Is it time to consider a pair trade?
+        </a>
+        
+        <a href="tech-report-snmp-and-syslog-monitoring-know-your-network-is-down--1970.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1970. Tech Report: SNMP and Syslog Monitoring: Know Your Network Is Down Before Your People Do
+        </a>
+        
+        <a href="tech-report-startups-free-dlss-rival-brings-ai-upscaling-and-ray--1968.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1968. Tech Report: Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="how-to-join-the-vindictus-defying-fate-open-beta-test-1911.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1911. How to Join the Vindictus: Defying Fate Open Beta Test</a></li><li style="margin-bottom:5px;"><a href="prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-1907.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1907. Prime Video&#x27;s 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve &amp; Ridley Scott Made A TV Show</a></li><li style="margin-bottom:5px;"><a href="irrigation-may-be-helping-turn-the-drought-prone-indus-river-basi-1946.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1946. Irrigation may be helping turn the drought-prone Indus River Basin into a place that floods more often</a></li><li style="margin-bottom:5px;"><a href="10-of-the-best-gaming-plot-twists-in-2026-1924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1924. 10 of the Best Gaming Plot Twists In 2026</a></li><li style="margin-bottom:5px;"><a href="latest-update-ink-stars-jack-oconnell-guy-pearce-talk-the-birth-o-1905.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1905. Latest Update: ‘Ink’ Stars Jack O’Connell &amp; Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street &amp; The Magic Of Danny Boyle: “He’s Indefatigable”</a></li><li style="margin-bottom:5px;"><a href="transfer-news-live-arsenal-double-deal-scott-decision-man-utd-hij-1895.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1895. Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest</a></li><li style="margin-bottom:5px;"><a href="the-zero-backend-indie-architecture-checklist-5-tools-without-a-m-1958.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1958. The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill</a></li><li style="margin-bottom:5px;"><a href="build-log-the-tool-list-changed-mid-pagination-so-my-runner-learn-1959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1959. Build log: the tool list changed mid-pagination, so my runner learned to re-read</a></li><li style="margin-bottom:5px;"><a href="raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-new-ye-1906.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1906. Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’</a></li><li style="margin-bottom:5px;"><a href="only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-1960.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1960. Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</a></li><li style="margin-bottom:5px;"><a href="tech-report-pollybase-in-2026-15-days-120-commits-and-the-row-i-c-1961.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1961. Tech Report: Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn&#x27;t See</a></li><li style="margin-bottom:5px;"><a href="industry-news-from-35b-in-inflows-to-73b-in-outflows-bitcoin-etfs-1974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1974. Industry News: From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
