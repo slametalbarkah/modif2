@@ -1,29 +1,29 @@
 {
-  "generated_at": "2027-01-01T06:14:13+07:00",
-  "total_articles": 277,
+  "generated_at": "2027-01-01T12:27:06+07:00",
+  "total_articles": 282,
   "by_category": {
-    "General": 213,
-    "AI & Tech": 25,
-    "EV & Auto": 6,
-    "Gadgets": 7,
-    "Business & Policy": 19,
-    "Hardware & Chips": 7
+    "General": 220,
+    "Hardware & Chips": 7,
+    "AI & Tech": 24,
+    "Gadgets": 8,
+    "Business & Policy": 17,
+    "EV & Auto": 6
   },
   "top_sources": {
-    "Dev": 20,
-    "Fool": 20,
-    "Prnewswire": 18,
+    "Dev": 22,
+    "Prnewswire": 22,
+    "Screenrant": 17,
     "Collider": 17,
-    "Screenrant": 16,
-    "Co": 12,
+    "Fool": 17,
+    "Co": 9,
     "Moneycrashers": 7,
+    "Zerohedge": 5,
     "Cinemablend": 5,
     "Earth": 5,
-    "Zerohedge": 5,
+    "Deadline": 4,
+    "Billboard": 4,
+    "Variety": 4,
     "Psychologytoday": 4,
-    "Blockonomi": 4,
-    "Cbssports": 4,
-    "Crowdfundinsider": 4,
-    "Thenextweb": 4
+    "Blockonomi": 4
   }
 }

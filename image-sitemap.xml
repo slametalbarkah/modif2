@@ -1,6 +1,356 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-a-structured-record-for-monkeyai-model-visibility-tri-1852.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk1w7sb2d25h6yh96m88.png</image:loc>
+      <image:title>Tech Report: A Structured Record for MonkeyAI Model-Visibility Triage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-1853.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkwrti2b2arwymdoumrue.png</image:loc>
+      <image:title>How to Resend Transactional SMS Messages in Account Notifications: Evidence First</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-1855.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffe7xq0j0ix013z5d02zi.png</image:loc>
+      <image:title>My yt-dlp proxy worked and YouTube still blocked the server</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/nodejs-interview-questions-for-mern-developers-2027-event-loop-ra-1856.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkga7vmxpx1hwmuqmzqx6.png</image:loc>
+      <image:title>Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png</image:loc>
+      <image:title>🕒 Part 9 - Thirty Days in Airflow</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/breaking-your-discord-bot-died-at-2-am-and-nobody-told-you-add-a--1858.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyrep866ahpywpyg0zy76.png</image:loc>
+      <image:title>Breaking: Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-1859.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmy3vblwik61fl3vgutq.png</image:loc>
+      <image:title>Before Copying a MonkeyAI Model Grant, Check the Key Names</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/breaking-alicia-keys-to-return-as-host-of-the-2027-grammys-1827.html</loc>
+    <image:image>
+      <image:loc>https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1202162010.jpg?crop=0px%2C391px%2C4000px%2C2238px&amp;resize=1440%2C810</image:loc>
+      <image:title>Breaking: Alicia Keys to Return as Host of the 2027 Grammys</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/part-11-a-small-gcp-at-home-1860.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-11-a-small-gcp-at-home-cfd1b4.png</image:loc>
+      <image:title>☁️ Part 11 - A Small GCP at Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-part-3-one-gate-to-rule-them-all-1861.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-3-one-gate-to-rule-them-all-cd2c05.png</image:loc>
+      <image:title>Tech Report: 🔐 Part 3 - One Gate to Rule Them All</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-what-launch-directories-email-you-after-you-submit-11-1862.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu3lbhosm0223u5l1l2sk.png</image:loc>
+      <image:title>Tech Report: What launch directories email you after you submit: 117 emails in 13 days</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/one-toggle-everyone-scoping-a-monkeyai-model-edit-1863.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7oyp4nx9s5h1wmm6u3fl.png</image:loc>
+      <image:title>One Toggle, Everyone: Scoping a MonkeyAI Model Edit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/alicia-keys-to-host-2027-grammys-1833.html</loc>
+    <image:image>
+      <image:loc>https://www.rollingstone.com/wp-content/uploads/2026/12/184507_1838_v4.jpg?w=1600&amp;h=900&amp;crop=1</image:loc>
+      <image:title>Alicia Keys to Host 2027 Grammys</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-alicia-keys-returns-to-host-2027-grammys-on-abc-1832.html</loc>
+    <image:image>
+      <image:loc>https://deadline.com/wp-content/uploads/2026/12/Alicia-Keys.jpg?w=612</image:loc>
+      <image:title>Tech Report: Alicia Keys Returns To Host 2027 Grammys On ABC</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/industry-news-alicia-keys-set-to-host-2027-grammys-1823.html</loc>
+    <image:image>
+      <image:loc>https://www.billboard.com/wp-content/uploads/2026/12/P10X55A-e1798749270367.jpg?w=1024</image:loc>
+      <image:title>Industry News: Alicia Keys Set to Host 2027 Grammys</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-1822.html</loc>
+    <image:image>
+      <image:loc>https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg?w=1000&amp;h=563&amp;crop=1</image:loc>
+      <image:title>Alicia Keys Set to Return as Grammys Host for First Time Since 2020</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/steam-adds-7-upcoming-free-to-play-games-you-can-download-now-jan-1835.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-an-orange-red-background-2dc1ce45aee7d3f8c6512021720f2225.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Steam Adds 7 Upcoming Free-To-Play Games You Can Download Now (January 1)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-1830.html</loc>
+    <image:image>
+      <image:loc>https://s.yimg.com/lo/mysterio/api/fb05b36e8c09cda4e4e4612cb0b566978c6edc62e4ffe4f35f3c0daf757e1661/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2Faa935a84-b652-49d4-8f89-d958d38a840d</image:loc>
+      <image:title>Baylor-Missouri Texas Bowl devolves into ugly brawl in game's final moments</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-1839.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/a-wizard-of-earthsea.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>8 Fantasy Audiobooks You Can Finish in a Weekend</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/the-next-gaming-laptop-breakthrough-isnt-just-about-more-power-it-1844.html</loc>
+    <image:image>
+      <image:loc>https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/f9684ca83e232ef9-2026-zephyrus-g16-scenario-photo-02.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/breaking-a-year-for-the-ages-scientology-celebrates-2026-laying-t-1866.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059843/scientiology-new-years-celebration-2027_03c2625-f32bb7fd.jpg?id=OA3147793&amp;p=facebook</image:loc>
+      <image:title>Breaking: A Year for the Ages: Scientology Celebrates 2026--Laying the Foundation for Generations to Come</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/andy-cohen-slams-ai-during-cnns-latest-years-eve-live-that-btch-i-1834.html</loc>
+    <image:image>
+      <image:loc>https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg?w=1024</image:loc>
+      <image:title>Andy Cohen Slams AI During CNN’s ‘Latest Year’s Eve Live’: “That B*tch Is Not Our Friend”</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/breaking-microsoft-brings-mai-cyber-2-flash-to-three-mdash-region-1854.html</loc>
+    <image:image>
+      <image:loc>https://www.unite.ai/wp-content/uploads/2027/01/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions.webp</image:loc>
+      <image:title>Breaking: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-ryan-seacrest-rings-in-2027-on-dick-clarks-latest-yea-1824.html</loc>
+    <image:image>
+      <image:loc>https://variety.com/wp-content/uploads/2026/12/Ryan-Seacrest-Times-Square.jpg?w=1000&amp;h=563&amp;crop=1</image:loc>
+      <image:title>Tech Report: Ryan Seacrest Rings in 2027 on ‘Dick Clark’s Latest Year’s Rockin’ Eve’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/waterfield-designs-introduces-flex-water-bottle-bag-to-keep-worko-1867.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2057963/WaterField-Designs-Flex-Water-Bottle-Bag.jpg?id=OA3142658&amp;p=facebook</image:loc>
+      <image:title>WaterField Designs Introduces Flex Water Bottle Bag to Keep Workout Essentials Off the Gym Floor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-why-indie-agencies-are-handing-over-their-operation-t-1851.html</loc>
+    <image:image>
+      <image:loc>https://digiday.com/wp-content/uploads/sites/3/2026/01/ai-human-collab-digiday.jpeg</image:loc>
+      <image:title>Tech Report: Why indie agencies are handing over their operation to AI agents</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-1850.html</loc>
+    <image:image>
+      <image:loc>https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg</image:loc>
+      <image:title>From agent ads to human loyalty: Publishers make their 2027 bold calls</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/19-must-watch-new-indicates-and-movies-in-january-2027-on-netflix-1831.html</loc>
+    <image:image>
+      <image:loc>https://cdn.mos.cms.futurecdn.net/LDaVJSHF6arTUE8y2YfVwi-2000-80.jpg</image:loc>
+      <image:title>19 must-watch new indicates and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-launches-m-1840.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/link-aiming-his-bow-while-jumping-in-the-legend-of-zelda_-tears-of-the-kingdom.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>The Legend Of Zelda: Heroes Of Hyrule Figure Collection Launches March 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/10-perfect-peanuts-comics-to-help-you-ring-in-the-new-year-1838.html</loc>
+    <image:image>
+      <image:loc>https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg?w=1200&amp;h=675&amp;fit=crop</image:loc>
+      <image:title>10 Perfect 'Peanuts' Comics to Help You Ring in the New Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-1828.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/latest-update-vancouver-island-university-professor-explores-chan-1870.html</loc>
+    <image:image>
+      <image:loc>https://nationalpost.com/wp-content/uploads/sites/2/2026/12/Robin-Humble1.jpg?resize=1200,800</image:loc>
+      <image:title>Latest Update: Vancouver Island University professor explores changing views on childhood vaccines</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/latest-update-rugby-business-in-2027-lions-world-cup-barrett-wale-1864.html</loc>
+    <image:image>
+      <image:loc>https://www.cityam.com/wp-content/uploads/2026/12/GettyImages-2306210858-e1797952930268.jpg</image:loc>
+      <image:title>Latest Update: Rugby business in 2027: Lions, World Cup, Barrett, Wales and Twickenham</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/moon-phase-today-what-the-moon-will-look-like-on-january-1-2027-1821.html</loc>
+    <image:image>
+      <image:loc>https://helios-i.mashable.com/imagery/articles/06RajVMS8IYeCfFAFHE2rCP/hero-image.fill.size_1200x675.v1797595055.jpg</image:loc>
+      <image:title>Moon phase today: What the Moon will look like on January 1, 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/the-6-best-fantasy-movies-of-2026-ranked-1842.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/himesh-patel-in-the-odyssey-2026.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>The 6 Best Fantasy Movies of 2026, Ranked</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-1865.html</loc>
+    <image:image>
+      <image:loc>https://cryptopotato.com/wp-content/uploads/2023/09/Caution_Warning.jpg</image:loc>
+      <image:title>WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Fla</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-louie-prez-los-lobos-co-founder-lyricist-dies-at-73-1825.html</loc>
+    <image:image>
+      <image:loc>https://www.billboard.com/wp-content/uploads/2026/12/louie-perez-2026-billboard-1800.jpg?w=1024</image:loc>
+      <image:title>Tech Report: Louie Pérez, Los Lobos Co-Founder &amp; Lyricist, Dies at 73</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/industry-news-30-years-later-one-sailor-moon-quote-remains-absolu-1841.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sailor-moon-featured-image-8570dd63d7028b0216bb8304369f7801.png?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Industry News: 30 Years Later, One Sailor Moon Quote Remains Absolutely Undefeated</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/the-greatest-sci-fi-movie-of-the-90s-and-its-terrible-sequels-are-1848.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/david-cross-5e1376bfb1d749d0018008f58a2ee9b0.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>The Greatest Sci-Fi Movie of the ’90s (and Its Terrible Sequels) Are Finally Coming to Netflix</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/star-wars-meets-godzilla-in-this-131-minute-sci-fi-epic-masterpie-1845.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/03/stacker-pentecost-pacific-rim.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Star Wars Meets Godzilla in This 131-Minute Sci-Fi Epic Masterpiece</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/fantasy-will-never-be-the-same-after-hbos-new-dungeons-dragons-se-1846.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-adventurign-party-in-honor-among-thieves-ad107b9d9616ba732d93075e5edaeadb.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Fantasy Will Never Be The Same After HBO's New Dungeons &amp; Dragons Series</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/netflixs-7-episode-mystery-miniseries-from-a-horror-legend-is-a-1-1843.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/2c0bb795-f88e-4124-9ba8-379f657df2d4-9559bfaa475810b2dc10590faaca56e6.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Netflix's 7-Episode Mystery Miniseries From A Horror Legend Is A 10/10 Weekend Binge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/marketing-maven-public-relations-ranks-among-californias-top-30-p-1868.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059850/Lindsay-Carnett-by-Solhaus-Media-Hi-Res-2.jpg?id=OA3147804&amp;p=facebook</image:loc>
+      <image:title>Marketing Maven Public Relations Ranks Among California's Top 30 PR Firms on Clutch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-taylor-swift-delivers-surprise-message-to-fans-on-dic-1826.html</loc>
+    <image:image>
+      <image:loc>https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-9.12.53-PM.png?w=1000&amp;h=563&amp;crop=1</image:loc>
+      <image:title>Tech Report: Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s Latest Year’s Rockin’ Eve With Ry</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/latest-update-should-you-buy-micron-stock-after-its-longest-losin-1829.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F59e23b8f0dc40d0512aaa076c320625007375020-2000x1200.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Latest Update: Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/taylor-swift-delivers-surprise-message-during-new-years-rockin-ev-1836.html</loc>
+    <image:image>
+      <image:loc>https://www.rollingstone.com/wp-content/uploads/2026/12/taylor-nye.jpg?crop=0px%2C40px%2C1800px%2C1015px&amp;resize=1600%2C900</image:loc>
+      <image:title>Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/taylor-swift-surprises-new-years-rockin-eve-audience-with-special-1837.html</loc>
+    <image:image>
+      <image:loc>https://deadline.com/wp-content/uploads/2026/12/P108ZBFC-e1798776857631.jpg?w=1024</image:loc>
+      <image:title>Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/netflixs-30-episode-adaptation-of-a-bestselling-thriller-is-one-o-1847.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/02120c53-8e91-40e6-9483-2c89b5f4810d-7cf29299bb01a1f635b5aeb05804147a.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Netflix's 30-Episode Adaptation Of A Bestselling Thriller Is One Of Its Best Indicates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/a-few-last-words-before-2027-changes-the-human-race-forever-1869.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Screenshot%202026-12-31%20at%2009.46.13.png</image:loc>
+      <image:title>A Few Last Words Before 2027 Changes The Human Race Forever</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/modif2/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-1849.html</loc>
+    <image:image>
+      <image:loc>https://mmx.prnewswire.com/media/MS2059854/Kavalan-Lights-Up-TAIPEI-101-to-Welcome-2027.mp4?id=OA3147810&amp;p=thumbnail</image:loc>
+      <image:title>Kavalan Lights Up TAIPEI 101 to Welcome 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/modif2/artikel/latest-update-95-days-zero-orders-what-im-changing-in-2027-1803.html</loc>
     <image:image>
       <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa6oan74syiy94vikzppe.png</image:loc>
@@ -1524,321 +1874,6 @@
     <image:image>
       <image:loc>https://cdn.mos.cms.futurecdn.net/uuQ3c59SLxGRmSDTPAbLYE-2560-80.jpg</image:loc>
       <image:title>I tracked my 'invisible' stress with the Oura Ring 5 for 30 days — here's what finally fixed it</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/why-2026-was-the-year-of-branded-entertainment-1568.html</loc>
-    <image:image>
-      <image:loc>https://digiday.com/wp-content/uploads/sites/3/2025/03/short-form-digiday.jpg</image:loc>
-      <image:title>Why 2026 was the year of branded entertainment</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/steam-gamers-can-grab-13-free-games-today-december-31-1557.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-a-colorful-background-cc9cef122e5e269d74af9b1108a1d10c.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Steam Gamers Can Grab 13 Free Games Today (December 31)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/your-ai-agent-just-went-rogue-and-theres-probably-no-incident-blu-1586.html</loc>
-    <image:image>
-      <image:loc>https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07145048/agentic_ai-3-1500.webp</image:loc>
-      <image:title>Your AI agent just went rogue, and there’s probably no incident blueprint</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/new-ai-job-roles-in-india-llmops-ai-governance-forward-deployed-e-1570.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fskills101.in%2Fblog-covers%2Fnew-ai-job-roles-llmops-ai-governance.webp</image:loc>
-      <image:title>New AI Job Roles in India — LLMOps, AI Governance, Forward Deployed Engineer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/how-massas-f1-crashgate-legal-battle-could-matter-more-than-man-c-1583.html</loc>
-    <image:image>
-      <image:loc>https://www.cityam.com/wp-content/uploads/2026/12/GettyImages-1441181070-e1797942892344.jpg</image:loc>
-      <image:title>How Massa’s F1 crashgate legal battle could matter more than Man City’s</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/alternative-lenders-no-longer-an-option-of-last-resort-heading-in-1582.html</loc>
-    <image:image>
-      <image:loc>https://cdn-res.keymedia.com/cms/images/us/074/0373_639334522887521917.png</image:loc>
-      <image:title>Alternative lenders no longer an option of last resort heading into 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/commercial-outlook-is-a-full-rebound-on-the-way-in-2027-1581.html</loc>
-    <image:image>
-      <image:loc>https://cdn-res.keymedia.com/cms/images/us/074/0373_639334528925312125.png</image:loc>
-      <image:title>Commercial outlook: Is a full rebound on the way in 2027?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/mortgages-ai-moment-opportunity-disruption-and-new-risks-1580.html</loc>
-    <image:image>
-      <image:loc>https://cdn-res.keymedia.com/cms/images/us/073/0373_639334574609623615.png</image:loc>
-      <image:title>Mortgage's AI moment: opportunity, disruption, and new risks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/non-qms-breakthrough-year-and-what-comes-next-1579.html</loc>
-    <image:image>
-      <image:loc>https://cdn-res.keymedia.com/cms/images/us/073/0373_639334569982920675.png</image:loc>
-      <image:title>Non-QM's breakthrough year — and what comes next</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/why-file-integrity-verification-matters-1571.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjn7gjia0vu1bhh7cjs96.png</image:loc>
-      <image:title>## Why File Integrity Verification Matters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/building-a-typescript-jlpt-sectional-cutoff-cefr-2025-japan-hsp-v-1572.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flwgm3e0tkdejtprx0j82.png</image:loc>
-      <image:title>Building a TypeScript JLPT Sectional Cutoff, CEFR (2025+) &amp; Japan HSP Visa Points Calculator</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/my-developer-journey-2026-building-digital-products-for-real-peop-1573.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8n3qbv461ljppglbxz6x.png</image:loc>
-      <image:title>My Developer Journey 2026 Building Digital Products for Real People in Tajikistan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/breaking-git-and-github-everything-i-wish-i-knew-as-a-beginner-1574.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fen6hqawie67zpoi3igw9.png</image:loc>
-      <image:title>Breaking: Git and GitHub: Everything I Wish I Knew as a Beginner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/introduction-to-the-cia-triad-the-foundation-of-cybersecurity-1575.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftg6oe9xgf9n1jo2iiieu.png</image:loc>
-      <image:title>Introduction to the CIA Triad: The Foundation of Cybersecurity</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/76ers-vj-edgecombe-leaves-loss-to-suns-early-after-hard-scary-fou-1551.html</loc>
-    <image:image>
-      <image:loc>https://s.yimg.com/lo/mysterio/api/79b6ca7f11fa13fe0c2d24916f5e5a20b02d77776e6f1f5ff3c21bbec8eb74d3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5373b8ec-9e3a-4114-a237-f2db65b98b9e</image:loc>
-      <image:title>76ers' VJ Edgecombe leaves loss to Suns early after hard, scary foul from Devin Booker</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/latest-update-my-email-automation-said-it-sent-nine-of-ten-never--1576.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcwktz4dfmgisiowhef4c.png</image:loc>
-      <image:title>Latest Update: My email automation said it sent. Nine of ten never left.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/this-is-whats-happening-inside-the-push-for-faster-xrpl-transacti-1587.html</loc>
-    <image:image>
-      <image:loc>https://cryptopotato.com/wp-content/uploads/2024/02/XRPLedger.jpg</image:loc>
-      <image:title>This Is What’s Happening Inside the Push for Faster XRPL Transactions</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/i-charted-22-things-i-started-in-2026-building-was-the-easy-part-1577.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs1rkak2agsjy1etsesn0.png</image:loc>
-      <image:title>I charted 22 things I started in 2026. Building was the easy part.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/zigzag-a-native-mac-browser-built-by-a-student-after-arc-shut-dow-1578.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F415yxzwi0ymosdwxh6v2.png</image:loc>
-      <image:title>Zigzag, a native Mac browser built by a student after Arc shut down</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/pro-bowl-snubs-travis-kelce-jordan-love-among-players-to-feel-sti-1550.html</loc>
-    <image:image>
-      <image:loc>https://s.yimg.com/lo/mysterio/api/6646a2d591f03efd04dcf4eaed329f8cf5da44cfba9303a2fdb114926b431a14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F846d4f9c-930b-463d-810a-75737cc6343e</image:loc>
-      <image:title>Pro Bowl snubs: Travis Kelce, Jordan Love among players to feel sting of roster limits</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/scarlett-johanssons-sci-fi-noir-officially-surges-on-netflix-1558.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/img_5830-1.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Scarlett Johansson's Sci-Fi Noir Officially Surges on Netflix</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accep-1566.html</loc>
-    <image:image>
-      <image:loc>https://cryptoslate.com/wp-content/uploads/2026/12/01-wallet-separate-keys.webp</image:loc>
-      <image:title>Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/32-years-later-one-calvin-and-hobbes-winter-comic-is-darker-than--1559.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/calvin-and-hobbes-in-the-winter-cd15dcf08f71b926214d16cab4835a52.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>32 Years Later, One Calvin And Hobbes' Winter Comic Is Darker Than Ever</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/19-episode-sci-fi-thriller-delivers-a-masterclass-in-time-travel--1561.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/9450d4cb-e6e3-4931-b32d-a6d71de72676-53c81f9cf9eba307bc24e48b1f51a689.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>19-Episode Sci-Fi Thriller Delivers A Masterclass In Time-Travel Storytelling</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/aviats-q1-bookings-rise-75-to-over-150-million-1552.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5031f1bace40bc504d9f9d97ba2bc6a6fe63050a-4000x2023.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>Aviat's Q1 Bookings Rise 75% to Over $150 Million</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/breaking-photos-the-best-magazine-culture-style-photos-for-2026-1585.html</loc>
-    <image:image>
-      <image:loc>https://static.ffx.io/images/$zoom_0.1402%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_370/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/c4c685c27b267121ac5e5a612671b2ee49fea821</image:loc>
-      <image:title>Breaking: Photos: The best magazine, culture &amp; style photos for 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/latest-update-wuthering-waves-fresh-tune-concord-gameplay-is-reve-1562.html</loc>
-    <image:image>
-      <image:loc>https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-amethyst-summoning-infinity-loop-or-mobius-strip-04c600be287d1285fb2c4c0000559ffc.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Latest Update: Wuthering Waves Fresh Tune Concord Gameplay Is Revealed By Geoff Keighley</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/trump-signs-legislation-to-ban-chinese-cars-from-us-market-1584.html</loc>
-    <image:image>
-      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg</image:loc>
-      <image:title>Trump signs legislation to ban Chinese cars from US market</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/cate-blanchetts-7-part-psychological-thriller-based-on-a-bestsell-1563.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/cate-blanchett-as-catherine-ravenscroft-in-disclaimer-57783e33fc825681eb8fd57ffaee8882.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Cate Blanchett’s 7-Part Psychological Thriller Based On A Bestseller Is A 10/10 Visual Masterpiece</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/gilats-defense-revenue-jumps-53-in-q3-1553.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F71c43e364d0a948f28d64eb1c0a907097dfbe1bb-4096x2160.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>Gilat's Defense Revenue Jumps 53% in Q3</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-bristow-3-things-long-term-investors-should-know-1554.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F245f32c21e8e1fc5380c916f0f9a160abfd650a7-2121x1414.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>Tech Report: Bristow: 3 Things Long-Term Investors Should Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/tech-report-beijings-applause-for-carney-is-a-warning-sign-claims-1588.html</loc>
-    <image:image>
-      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12418-1-id5981544-GettyImages-477568579-1080x720.jpg</image:loc>
-      <image:title>Tech Report: Beijing's Applause For Carney Is A Warning Sign, Claims Former Canadian Intel Operator</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/hochul-mamdani-announce-19m-push-to-challenge-ice-detentions-in-f-1567.html</loc>
-    <image:image>
-      <image:loc>https://static.foxnews.com/foxnews.com/content/uploads/2026/06/kathy-hochul-zohran-mamdani.jpeg</image:loc>
-      <image:title>Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/netflixs-28-episode-fantasy-series-has-one-of-fictions-best-magic-1565.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/locke-key_t9xsmb-1-4c1cc77a98e99fb0de102a944b0d0732.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Netflix's 28-Episode Fantasy Series Has One Of Fiction's Best Magic Systems</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/bridgerton-is-quietly-returning-to-its-best-formula-for-season-5-1560.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bridgerton-season-5-e75a02dbae5733c33a1f833d51f454f2.jpg?w=1200&amp;h=675&amp;fit=crop</image:loc>
-      <image:title>‘Bridgerton’ Is Quietly Returning to Its Best Formula for Season 5</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/summit-midstream-raises-its-2026-ebitda-guidance-1555.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa164a62defd5c9a1298e91210a3e6bae2fa85dfa-2119x1414.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>Summit Midstream Raises Its 2026 EBITDA Guidance</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/draymond-green-landing-spots-ranking-best-fits-for-four-time-nba--1549.html</loc>
-    <image:image>
-      <image:loc>https://sportshub.cbsistatic.com/i/r/2026/12/31/d80e24cb-abd5-43ad-a4e0-346366040300/thumbnail/1200x675/94374e200f67ba4208c9006a95b8e245/draymond-landing-spots-getty.png</image:loc>
-      <image:title>Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-1556.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/margaret-cho-says-she-turned-down-a-1-million-offer-from-a-very-f-1548.html</loc>
-    <image:image>
-      <image:loc>https://variety.com/wp-content/uploads/2026/12/GettyImages-2288080265.jpg?w=1000&amp;h=563&amp;crop=1</image:loc>
-      <image:title>Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/eyebeam-morphing-brand-identity-by-mother-design-1569.html</loc>
-    <image:image>
-      <image:loc>https://cms.abduzeedo.com/sites/default/files/originals/hero_eyebeam-mother-design.jpg</image:loc>
-      <image:title>Eyebeam: Morphing Brand Identity by Mother Design</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan-1547.html</loc>
-    <image:image>
-      <image:loc>https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg</image:loc>
-      <image:title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/james-camerons-2-part-sci-fi-action-epic-officially-finds-a-new-s-1564.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/img_0946.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>James Cameron’s 2-Part Sci-Fi Action Epic Officially Finds a New Streaming Home</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/top-50-most-viewed-youtube-channels-worldwide-week-of-12272026-1508.html</loc>
-    <image:image>
-      <image:loc>https://www.tubefilter.com/wp-content/uploads/2026/12/views.jpeg</image:loc>
-      <image:title>Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/27/2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/man-united-finally-have-breathing-space-thanks-to-mauricio-pochet-1419.html</loc>
-    <image:image>
-      <image:loc>https://static.independent.co.uk/2026/12/30/21/download..?width=1200&amp;height=800&amp;crop=1200:800</image:loc>
-      <image:title>Man United finally have breathing space thanks to Mauricio Pochettino’s simple change</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/modif2/artikel/disney-officially-has-every-jumanji-movie-on-streaming-charts-exc-1474.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/dwayne-johnson-european-premiere-for-jumanji-welcome-to-the-jungle.jpg?w=1200&amp;h=675&amp;fit=crop</image:loc>
-      <image:title>Disney+ Officially Has Every Jumanji Movie on Streaming Charts Except Two</image:title>
     </image:image>
   </url>
 </urlset>

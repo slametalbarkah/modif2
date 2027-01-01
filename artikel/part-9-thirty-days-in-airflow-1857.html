@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🕒 Part 9 - Thirty Days in Airflow</title>
+    <meta name="description" content="This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c.">
+    <meta name="keywords" content="part, thirty, days, airflow">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="🕒 Part 9 - Thirty Days in Airflow">
+    <meta property="og:description" content="This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c.">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T12:25:32+07:00">
+    <meta name="pubdate" content="2027-01-01T12:21:47+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🕒 Part 9 - Thirty Days in Airflow", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png"], "datePublished": "2027-01-01T12:21:47+07:00", "dateModified": "2027-01-01T12:25:32+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "🕒 Part 9 - Thirty Days in Airflow", "item": "https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding 🕒 Part 9 - Thirty Days in Airflow?", "acceptedAnswer": {"@type": "Answer", "text": "This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c."}}, {"@type": "Question", "name": "What are the key details about 🕒 Part 9 - Thirty Days in Airflow?", "acceptedAnswer": {"@type": "Answer", "text": "Say I give a friend access to my Airflow. Say we fall out. I open my shiny new identity system, press the button, and they're gone: no role, no account, no mercy."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T12:21:47+07:00">
+    <meta property="article:modified_time" content="2027-01-01T12:25:32+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="🕒 Part 9 - Thirty Days in Airflow">
+    <meta name="twitter:description" content="This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c.">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>🕒 Part 9 - Thirty Days in Airflow</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T12:21:47+07:00">01 Jan 2027, 12:21 (5 mins ago)</time> &bull; ⏱️ 5 min read (1036 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=🕒 Part 9 - Thirty Days in Airflow%20https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=🕒 Part 9 - Thirty Days in Airflow&url=https://slametalbarkah.github.io/modif2/artikel/part-9-thirty-days-in-airflow-1857.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This post is copied here automatically from my blog.</li><li style='margin-bottom:6px;'>Say I give a friend access to my Airflow.</li><li style='margin-bottom:6px;'>With Airflow's defaults, they could carry on using it for thirty days.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1857"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1857"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1857"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="🕒 Part 9 - Thirty Days in Airflow" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1857">This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c.</p>
+<p>Say I give a friend access to my Airflow. Say we fall out. I open my shiny new identity system, press the button, and they're gone: no role, no account, no mercy.</p>
+<p>With Airflow's defaults, they could carry on using it for thirty days.</p>
+<p>Nobody hacks anything. Airflow just doesn't like to bring it up.</p>
+<p>According to recent reports, single sign-on comes in two flavours here. Metrics and logs have no idea what a user is, so the gateway handles all of it, and every five minutes it checks that you're still welcome.</p>
+<p>Grafana and Airflow are different. They have customers and roles of their own, so they speak to the login themselves. You arrive, you prove who you are, and then the app stamps its own passport and sends you through. From that moment on you're its citizen.</p>
+<p>Recent findings suggest that "Supports OpenID Connect" tells you how someone gets in. It doesn't say a word about how long they stay, and nobody puts that on the features page, for the same reason restaurants don't advertise how hard it is to get the bill.</p>
+<p>Industry observers note that I found the thirty days by reading Airflow's code. Once it has signed you in, it renews its own session by itself, cheerfully, without checking with the system that vouched for you. You could be disabled, demoted and deleted upstream, and Airflow would keep topping up your glass.</p>
+<p>So how fast should "removed" mean removed? There were three offers on the table.</p>
+<p>Sources indicate that I took the last one. Every fifteen minutes, Airflow sends your browser on a short trip to the login system. If you're still signed in and still allowed, you come straight back and never notice. If you aren't, the trip is one way.</p>
+<p>Recent findings suggest that it's the cheapest of the honest options. It doesn't try to keep two systems in agreement about you. It makes one of them go and ask.</p>
+<p>Changing the front door is pointless if you leave the side ones, and Airflow has a few. There are paths that take a username and password directly. There are paths that hand out an API token without ever mentioning the login system. Turning on single sign-on hides the form. It doesn't remove the machinery behind it, which is like taking down the sign and leaving the shop open.</p>
+<p>On the public address, four of those paths now answer 404. That cost me personal API tokens from outside the house, which I am being brave about.</p>
+<p>In a recent development, inside the house, I had the reverse problem. Airflow has one kind of login per server. Turn on single sign-on, and the password form vanishes everywhere, including on the local address, which is the one I need on the day the login is broken. (Part 2 explains my feelings about that day.).</p>
+<p>It has been revealed that the neat options were no form at all, or switching single sign-on off in git when I needed to. Picture the second one. The internet is down, the login is down, and my way in is a commit to GitHub.</p>
+<p id="sec-mid-1857">So there's a small login page of my own that only exists on the local name.</p>
+<p>Industry observers note that airflow looks people up by username. Only by username. That sounds harmless until you remember that in my system people can change theirs.</p>
+<p>Industry observers note that suppose someone called asha leaves, and a fresh person picks asha. Airflow sees the name, smiles, and hands over the old account with everything attached. So inside Airflow nobody has a nice name. Your username is your account id from the login system: long, ugly, and never given to anyone else.</p>
+<p>GitHub gets the same treatment at the front door. People are matched on GitHub's numeric account id, because usernames and email addresses can change hands, and a number doesn't.</p>
+<p>It has been revealed that my Airflow user list now looks like a shelf of serial numbers. Never has anything that ugly made me feel so safe.</p>
+<p>According to recent reports, I'd been holding up Grafana as the well-behaved one. It refreshes its token every five minutes, like the gateway. So the blueprint said, confidently, that changing someone's role would reach Grafana within five minutes.</p>
+<p>It's a colleague who opens every email and reads none of them.</p>
+<p>So changing a Grafana role now has a second step in the runbook: sign the person out as well. If it only listens at the door, they're going back to the door.</p>
+<p>Here's where it all landed, by design:.</p>
+<p>Recent findings suggest that one login system. One button. Three different meanings of "now".</p>
+<p>It has been revealed that the custom login logic had 24 checks against stand-ins, all passing, and after Part 7 you know exactly what I think that's worth. The first time it ran for real was the push to the cluster.</p>
+<p>Sources indicate that it came up. Sign-in worked. Sign-out worked. The local form was there on the local name. And Grafana has stayed signed in well past the five-minute mark, which I mention because my own first session there lasted about ninety seconds.</p>
+<p>What I haven't done is sit and watch a fifteen-minute re-check happen by itself. I know it's meant to. Those are two different sentences, and this project taught me to keep them apart.</p>
+<p>Recent findings suggest that that covers getting people out. I hadn't yet let anyone in. Next comes sign-up: an invitation that works once, and a mail-free way to prove that an email address is yours. It's Part 10.</p>
+<p>According to recent reports, there's an old rule that you can judge a party by how easily guests can leave. Airflow's was the other kind: lovely host, good food, and nobody had thought to mention that the door only opens inwards.</p>
+<p id="sec-end-1857">Popcorn 🍿, a mirror 🪞, a key 🔑, a questionnaire 📝, a brick 🧱, a bouncer 🕶️, a jar 🫙, a cup of tea 🍵, a diary 📔, a hammer 🔨, a receipt 🧾, and a passport 🛂.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="part-11-a-small-gcp-at-home-1860.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">☁️ Part 11 - A Small GCP at Home</a></li><li><a href="tech-report-part-3-one-gate-to-rule-them-all-1861.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: 🔐 Part 3 - One Gate to Rule Them All</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/snskarora/part-9-thirty-days-in-airflow-18j5" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="nodejs-interview-questions-for-mern-developers-2027-event-loop-ra-1856.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1856. Node.js Interview Questions for MERN Developers (2027):</a></div>
+        <div><a href="breaking-your-discord-bot-died-at-2-am-and-nobody-told-you-add-a--1858.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1858. Breaking: Your Discord Bot Died at 2 AM and Nobody Told &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-what-launch-directories-email-you-after-you-submit-11-1862.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1862. Tech Report: What launch directories email you after you submit: 117 emails in 13 days
+        </a>
+        
+        <a href="tech-report-part-3-one-gate-to-rule-them-all-1861.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1861. Tech Report: 🔐 Part 3 - One Gate to Rule Them All
+        </a>
+        
+        <a href="part-11-a-small-gcp-at-home-1860.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1860. ☁️ Part 11 - A Small GCP at Home
+        </a>
+        
+        <a href="latest-update-95-days-zero-orders-what-im-changing-in-2027-1803.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1803. Latest Update: 95 days, zero orders: what I'm changing in 2027
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-a-structured-record-for-monkeyai-model-visibility-tri-1852.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1852. Tech Report: A Structured Record for MonkeyAI Model-Visibility Triage</a></li><li style="margin-bottom:5px;"><a href="how-to-resend-transactional-sms-messages-in-account-notifications-1853.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1853. How to Resend Transactional SMS Messages in Account Notifications: Evidence First</a></li><li style="margin-bottom:5px;"><a href="my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-1855.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1855. My yt-dlp proxy worked and YouTube still blocked the server</a></li><li style="margin-bottom:5px;"><a href="nodejs-interview-questions-for-mern-developers-2027-event-loop-ra-1856.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1856. Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling</a></li><li style="margin-bottom:5px;"><a href="part-9-thirty-days-in-airflow-1857.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1857. 🕒 Part 9 - Thirty Days in Airflow</a></li><li style="margin-bottom:5px;"><a href="breaking-your-discord-bot-died-at-2-am-and-nobody-told-you-add-a--1858.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1858. Breaking: Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat</a></li><li style="margin-bottom:5px;"><a href="before-copying-a-monkeyai-model-grant-check-the-key-names-1859.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1859. Before Copying a MonkeyAI Model Grant, Check the Key Names</a></li><li style="margin-bottom:5px;"><a href="breaking-alicia-keys-to-return-as-host-of-the-2027-grammys-1827.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1827. Breaking: Alicia Keys to Return as Host of the 2027 Grammys</a></li><li style="margin-bottom:5px;"><a href="part-11-a-small-gcp-at-home-1860.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1860. ☁️ Part 11 - A Small GCP at Home</a></li><li style="margin-bottom:5px;"><a href="tech-report-part-3-one-gate-to-rule-them-all-1861.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1861. Tech Report: 🔐 Part 3 - One Gate to Rule Them All</a></li><li style="margin-bottom:5px;"><a href="tech-report-what-launch-directories-email-you-after-you-submit-11-1862.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1862. Tech Report: What launch directories email you after you submit: 117 emails in 13 days</a></li><li style="margin-bottom:5px;"><a href="one-toggle-everyone-scoping-a-monkeyai-model-edit-1863.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1863. One Toggle, Everyone: Scoping a MonkeyAI Model Edit</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
