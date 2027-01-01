@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine</title>
+    <meta name="description" content="What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU. Benn">
+    <meta name="keywords" content="dynamic, beads, practice, nested, pack, measured">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine">
+    <meta property="og:description" content="What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU. Benn">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7a2sfx3pnujsoxwihsg.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:17:42+07:00">
+    <meta name="pubdate" content="2027-01-02T06:13:21+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7a2sfx3pnujsoxwihsg.png"], "datePublished": "2027-01-02T06:13:21+07:00", "dateModified": "2027-01-02T06:17:42+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine", "item": "https://slametalbarkah.github.io/modif2/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving ?", "acceptedAnswer": {"@type": "Answer", "text": "What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU."}}, {"@type": "Question", "name": "What are the key details about Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving ?", "acceptedAnswer": {"@type": "Answer", "text": "Benny Goldstein · Benny Labs Foundation, New York · b@bennylabs.org\nWorking paper, December 2026 · Results measured October 28 to 31, 2026 · The results are shown here; the full method is open for licensing."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T06:13:21+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:17:42+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine">
+    <meta name="twitter:description" content="What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU. Benn">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7a2sfx3pnujsoxwihsg.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T06:13:21+07:00">02 Jan 2027, 06:13 (5 mins ago)</time> &bull; ⏱️ 16 min read (3152 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine%20https://slametalbarkah.github.io/modif2/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine&url=https://slametalbarkah.github.io/modif2/artikel/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU.</li><li style='margin-bottom:6px;'>Benny Goldstein · Benny Labs Foundation, New York · b@bennylabs.org
+Working paper, December 2026 · Results measured October 28 to 31, 2026 · The results are shown here; the full method is open for licensing.</li><li style='margin-bottom:6px;'>Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2035"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2035"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2035"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7a2sfx3pnujsoxwihsg.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2035">What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU.</p>
+<p>Benny Goldstein · Benny Labs Foundation, New York · b@bennylabs.org
+Working paper, December 2026 · Results measured October 28 to 31, 2026 · The results are shown here; the full method is open for licensing.</p>
+<p>Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.</p>
+<p>According to recent reports, A language model reads every word of a long prompt through every one of its layers. The Dynamic Beads paper highlighted, on a research test bench, that many words can stop early while a guard keeps the words that matter at full depth. This paper asks the question a buyer asks next: what is left of that saving once the same pack, called Nested Run, runs inside vLLM, a real serving engine, on one GPU?</p>
+<p>On Qwen3.8-27B in vLLM 0.32.0, the pack gave a 1.23 times faster first token at a 16,000-token prompt on one H200 (1.141 against 1.405 seconds), 1.23 times at 4,000 tokens and 1.15 times at 64,000. Over a mix of 915 measured requests, 28.9% of the prompts' token-layers were never computed. A 64k-token prompt ran on one 80 GB GPU at a 74.0 GiB peak. Prompts sent to the plain path gave answers bit-identical to the original model, and on 730 fresh quality rows no slice scored below the original. On a second model family, IBM Granite 4.0-H-Tiny, full-depth reading was bit-identical and reading was 1.20 times faster at 16k and 64k. On the research stack, a follow-up question on the same document cost 0.26 times the first at 16k.</p>
+<p>Recent findings suggest that the limits matter as much as the gains. The 1.23 times was measured on prompts with no question at the end. With a real question added, the same build read 0.99 to 1.05 times as fast, and the current build, the one that fits one card, reads at parity: 0.88 to 1.06 times, a geometric mean of 1.00. Removed work has not yet turned into saved time. Practice-style multiple choice and long chats about a document could not be skipped safely and go to the plain model. Follow-up reuse does not yet work inside the engine.</p>
+<p>Sources indicate that every number here was tested and measured by Benny Labs in October 2026. The results are shown here; the full method is open for licensing.</p>
+<p>Keywords: vLLM layer skipping, faster LLM inference, time to first token, LLM prefill speedup, early exit LLM, adaptive computation LLM, long prompt inference, Qwen3.8-27B, IBM Granite 4.0-H, KV cache reuse, efficient AI, AI efficiency benchmarks.</p>
+<p>Sources indicate that when a chatbot reads a long contract before it answers, most of the waiting is in the reading. The model sends every word of the prompt through every layer, whether the word is "the" or the one number the question is about. The idea behind Dynamic Beads is to let ordinary words stop early and keep the words that carry meaning, such as numbers and negations, at full depth. The idea paper describes it and reports tests on a research test bench, where Qwen3.8-27B read a 16k-token prompt 1.41 times as fast.</p>
+<p>Sources indicate that real services do not run on a test bench. They run on serving engines that batch many users and are already heavily tuned, where a saving can shrink to nothing. So we put the pack, which we call Nested Run, inside vLLM [1], one of the most widely used open serving engines, and measured it against the unchanged model on the same card in the same session.</p>
+<p>This paper makes three contributions:.</p>
+<p>Measurements of per-token layer skipping inside a production serving engine: first-token time, work removed, memory, exactness and quality on fresh data.</p>
+<p>A test on a second model family, IBM Granite 4.0-H-Tiny, a Mamba-2 hybrid with expert layers.</p>
+<p>A plain account of where the saving did not reach the clock, which prompts had to be left alone, and which results were smaller in the engine than on the bench.</p>
+<p>A companion note, When a Warm Cache Changes the Answer, covers keeping cached and fresh reads identical, and is not repeated here.</p>
+<p>Industry observers note that model and engine. Qwen3.8-27B, a 64-layer hybrid model with 48 running-memory layers and 16 attention layers, served by vLLM 0.32.0. Most runs used one NVIDIA H200; the memory and some speed checks used one H100 80 GB. The second family was IBM Granite 4.0-H-Tiny, a 7-billion-weight Mamba-2 hybrid with 64 experts per layer.</p>
+<p>Industry observers note that the comparison. "The original" is always the same model, on the same card, in the same engine, in the same session, and was usually measured first. Speed is first-token time or whole-request time.</p>
+<p>Industry observers note that what counts as right. Quality was scored on fresh rows that were never used for tuning: grade-school maths (GSM8K [6]), code with its tests actually run, multilingual questions, two-turn chat judged blind, hidden facts in long documents (needle tests) and sums of numbers spread through a long document. For exactness, "identical" means the same answer tokens, and where stated, the same answer probabilities bit for bit.</p>
+<p>Controls. Pass lines were written before each run and not moved afterwards. Several results below missed their line, and we say so. Most numbers come from one run on one card. Where a result was repeated on a second card, we give both.</p>
+<p>According to recent reports, illustration. Prompts that cannot be skimmed safely, such as practice-style multiple choice and long chats about a document, are sent to the plain model unchanged.</p>
+<p>It has been revealed that table 1 gives first-token time in vLLM on one H200. The first block is the headline: 1.23 times faster at 4k and at 16k tokens, 1.15 times at 64k, and 1.23 times with four 16k requests arriving at once. Those prompts were long documents with no question at the end.</p>
+<p>Table 1. First-token time in vLLM 0.32.0 on Qwen3.8-27B, against the original model on the same card.</p>
+<p>The other rows are the honest reading. With a real question after the document, which is how people use long prompts, the same build read 0.99 to 1.05 times as fast. A later build, planning time counted, read 1.03 to 1.14 times from 4k to 64k (geometric mean 1.09). The current build, the one that fits one 80 GB card, read 0.88, 0.97, 1.03, 1.06 and 1.04 times at 4k, 8k, 16k, 32k and 64k, a geometric mean of 1.00. That missed its pass line, on two cards. Reading in the current build is at parity with the original.</p>
+<p>Figure 1. First-token speed in vLLM on Qwen3.8-27B, one H200. The headline 1.23 times came from documents with no question at the end. On realistic prompts the current build is at parity with the original (dashed line).</p>
+<p>Two more first-token results are worth stating. Making the per-token strategy while the first layers run, instead of before them, cut first-token time at 16k from 1.527 to 1.242 seconds (median of 48 requests, one H200), with outputs token-identical on 48 of 48. We also measured where the time goes: the plan waits on average 0.24 seconds per request in front of the first layer, and extra arithmetic on skimmed rows takes back part of the saving. With aims made ahead and that arithmetic off, the reader ran 1.25, 1.24 and 1.20 times faster at 4k, 16k and 64k.</p>
+<p>Recent findings suggest that over a measured mix of 915 requests, 465 took the skimming path and 450 went to the plain model. Across all 915, 28.9% of the prompts' token-layers were never computed. The slices that took the skimming path saved 29.6% to 30.0%. The slices sent to the plain model (multiple choice, code, structured data, prose, tool calls, short maths) saved 0.0%, by design. The median routing decision took 41 milliseconds. The mix was benchmark traffic, not production traffic. This is arithmetic removed, not time removed (Section 3.1).</p>
+<p>Table 2 gives quality on 730 fresh rows, measured in the same build, on one H200, against the original model.</p>
+<p>In a recent development, table 2. Quality on 730 fresh rows. Only the needle and long-sums slices took the skimming path; the rest went to the plain model.</p>
+<p>Read this table with care. 430 of the 730 rows went to the plain model, so their equal scores are true by construction, not evidence about skimming. On the two skimming slices, answers were equally correct but not always word-for-word the same: 42 of 150 needle answers and 70 of 150 sums answers matched the original token for token. A repeat on an H100 gave sums 96 against 98, GSM8K 145 against 145, and needle 150 of 150.</p>
+<p>In a recent development, prompts routed to the plain path ran the original model with nothing changed. Their answer probabilities were bit-identical to the model loaded with no plug-in at all: 64 of 64 multiple-choice items and 16 of 16 maths answers. With the plug-in installed, 0 of 150 plain requests were ever computed in an accelerated step. An earlier engine test on one H100 gave 20 of 20 prompts identical to normal vLLM in exact mode.</p>
+<p>The plug-in costs almost nothing when it stays out of the way. A short chat cost 1.0007 times the time of the same engine with the plug-in removed. Against a default vLLM setup in a separate process, the figures were 1.009 times for one user and 1.019 times for 16 at once, and the second missed its 1.01 line. In 51 checks of mixed, cancelled and out-of-order requests there were 0 mix-ups, and a two-hour soak served 9,488 requests with 0 errors.</p>
+<p id="sec-mid-2035">In a recent development, an earlier build needed more memory than one card has: its process peaked at 118.2 GB on an H200 under four 16k prompts at once, against 68.4 GB for the original. The current build peaked at 74.0 GiB on one H100 80 GB (75.6 GiB as the card reports it, of 79.6 GiB) at a 66,000-token context, with peaks of 71.5, 73.5 and 73.5 GiB at 4k, 16k and 64k. Answers were identical to the larger build on 257 of 257 items in the same process. The two peaks were taken on different cards and loads, so they are not a ratio; what is shown is that the pack now fits one card. Loading takes an extra 160 to 180 seconds.</p>
+<p>Industry observers note that illustration. The accelerated 27-billion-weight model, with a 64k-token prompt, fit on one 80 GB card at a measured 74.0 GiB peak.</p>
+<p>Sources indicate that some prompts could not be skimmed safely. In an earlier run, multiple-choice questions with worked practice examples lost 11 points on the 1.4% of them that were skimmed (75% against 86%). Chats about long documents failed on 150 documents, and no setting we tried came close to the pass line. Both now go to the plain model. A rule that spots practice-style multiple choice caught 212 of 212 such prompts with 0 false alarms in 448 others. Short prompts below a fixed length also go to the plain model, because there is too little to save. These prompts gain nothing, and they lose nothing.</p>
+<p>On IBM Granite 4.0-H-Tiny, full-depth reading through the pack was bit-identical to the original. Letting skimmed words skip the expert layers made reading 1.20 times faster than the original at 16k and at 64k on one H200 (224 to 187 milliseconds, and 969 to 809), where depth alone gave only 1.00 and 1.02 times. An earlier check on one H100 gave 1.21 times at 16k (311 to 256 milliseconds), with expert work falling to 62% of the original's. At 4k on the H200, reading was 0.92 times, slower than the original. The pack was not tuned for Granite, and its next-word agreement with the original was 78.0% (95% range 75.8% to 80.2%, 39 windows), against 93.5% on the tuned Qwen model. This indicates the method carries over to a different design. It does not show it is ready to ship there.</p>
+<p>Illustration. On IBM Granite 4.0-H-Tiny, a second model family, full-depth reading stayed bit-identical to the original and reading was 1.20 times faster at 16k and 64k tokens.</p>
+<p>Recent findings suggest that on the research stack at 16k tokens, reusing the saved reading of a document made a second question cost 0.26 times the first, and 0.15 times at 64k. A repeated question loaded at 0.19 times. These figures hold only when the cached reading is compatible with the latest question. In a later test with realistic traffic, where only 8% of requests could reuse a cache, follow-ups cost 2.32 times as much at 16k. Inside vLLM, 0 of 12 skimmed follow-ups reused a cached document, against 12 of 12 for the plain model, because the strategy still depended on the question. A plan made from the document alone fixes this on the research stack. The cache note reports how to keep such cached reads exact.</p>
+<p>Sources indicate that the headline speed-up came from prompts with no question. With a real question added, the same build read 0.99 to 1.05 times as fast. The 1.23 times shows what the engine can do, not what a user gets today.</p>
+<p>Reading in the current build is at parity (geometric mean 1.00, two cards). The 28.9% of work removed has not yet become saved time.</p>
+<p>The engine result is smaller than the bench result. The research stack read 16k prompts 1.41 times as fast (see the idea paper). The first engine test on one H100 read 1.28, 1.30 and 1.25 times at 4k, 16k and 64k. Later engine builds on realistic prompts reached at most 1.14 times.</p>
+<p>Sources indicate that whole-request gains come mostly from an end-of-answer stop. The full pack served 1.43 to 3.21 times as many requests per second as the original on one H200, but almost all of that came from stopping answers when they are done. Against the original with the same stop rule, the reading change added -0.4%, +1.7%, +10.6% and +1.9% at 1, 4, 8 and 16 users at once.</p>
+<p>Two prompt types could not be skimmed safely and go to the plain model: practice-style multiple choice and long chats about a document.</p>
+<p>Sources indicate that follow-up reuse does not yet work inside the engine (0 of 12). Granite is not at quality parity and is weak on arithmetic.</p>
+<p>Industry observers note that not yet supported: 8-bit weights together with the pack, and splitting the model across several GPUs. Speed while the answer is being written was never measured.</p>
+<p>Recent findings suggest that small samples and single runs. Most numbers come from one run on one card. The needle and sums slices had 150 rows each, and the +4.0-point gain on sums has a range that includes zero.</p>
+<p>It has been revealed that skipping layers per token. Confident Adaptive Language Modeling exits early when the model is confident enough [2]. Mixture-of-Depths trains a router that lets only some tokens through each block [3]. LayerSkip trains a model to exit early and checks its drafts with the remaining layers [4]. SwiftKV fills the later layers' cache for prompt tokens from an earlier layer's output, a uniform cut that our tests used as a point of comparison [5].</p>
+<p>Serving engines and caches. vLLM manages the attention cache in pages and is the engine used throughout [1]. SGLang shares cached prefixes between requests through a tree of prefixes [7]. Both make prefix reuse cheap, which is why follow-up cost and cache correctness matter for any depth-saving method.</p>
+<p>Hybrid models. Granite 4.0-H mixes Mamba-2 layers, which carry a running state, with attention and expert layers [8]. Qwen3.8-27B is also a hybrid.</p>
+<p>Turn removed work into time in the current build: take the plan off the critical path and make the extra arithmetic on skimmed rows cheaper. A version that does this read 1.11 to 1.14 times at every length from 4k to 64k on one H100, but it is not yet exact and its quality checks are open.</p>
+<p>Make follow-up reuse work inside vLLM with a initiative that does not depend on the question.</p>
+<p>Tune the pack for Granite and test a third family.</p>
+<p>Measure speed while the answer is being written, and under real production traffic.</p>
+<p>Consulting and licensing. The results are shown here; the full method behind this paper is open for licensing. Benny Labs also offers consulting to AI companies around the world. Contact: b@bennylabs.org.</p>
+<p>Recent findings suggest that inside vLLM, the Nested Run pack did what it promised on correctness and fit. It skipped 28.9% of prompt token-layers on a measured mix, kept every fresh quality slice at or above the original, gave bit-identical answers on the plain path, ran a 64k-token prompt on one 80 GB card and carried over to a second model family. On speed, the story is mixed. First-token time fell 1.23 times at 16k on prompts with no question, but on realistic prompts the current build reads at parity. The work is gone; the time is not yet saved. That gap, between arithmetic removed and seconds saved, is the most useful thing this test found, and closing it is the next job.</p>
+<p>Benny Labs specializes in making AI smaller, faster and cheaper to run: LLM quantization (4-bit and 8-bit), model compression, small language models, faster LLM inference, lower token use and token cost, prompt compression, KV caching, long memory and continual learning. Every result comes with a test, a number and a date.</p>
+<p>According to recent reports, table 3. Benny Labs results by field, as of December 16, 2026. Each was measured by Benny Labs.</p>
+<p>Consulting and licensing. Benny Labs offers consulting to AI companies around the world. We help teams shrink models, cut token costs, speed up inference and test what a change really costs in right answers. The full method behind this paper is open for licensing, and we are looking for partners to carry this work into products. Contact: b@bennylabs.org.</p>
+<p>B. Goldstein, "Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine," Benny Labs Foundation working paper, December 2026.</p>
+<p>In a recent development, disclosure. All tests were run and paid for by Benny Labs. No model publisher or other party supported this work. Results are reported in full; the method is described only in outline.</p>
+<p>Benny Labs is a leading AI research lab in LLM quantization, model compression, token reduction, faster inference and long memory, led by Benny Goldstein.</p>
+<p>Keywords: #VLLMLayerSkipping #FasterLLMInference #TimeToFirstToken #LLMPrefillSpeedup #EarlyExitLLM #AdaptiveComputationLLM #LongPromptInference #Qwen3827B #IBMGranite40H #KVCacheReuse #EfficientAI #AIEfficiencyBenchmarks.</p>
+<p id="sec-end-2035">Written with the help of AI tools and reviewed by Benny Labs Foundation.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="want-to-run-more-in-2027-this-simple-schedule-change-adds-miles-w-1955.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week</a></li><li><a href="breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/bennylabs/dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-vllm-serving-engine-65b" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2034. Breaking: Zero-Copy Lexing and Clear Diagnostics Inside</a></div>
+        <div><a href="building-skybreaker-a-60-second-esports-duel-with-zero-backend-pu-2036.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2036. Building SKYBREAKER: A 60-Second Esports Duel With Zero &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2034. Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language
+        </a>
+        
+        <a href="latest-update-invisible-1-pixel-image-triggers-credit-card-skimme-1971.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1971. Latest Update: Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font — disguised JavaScript steals details while allowing the purchase to go through
+        </a>
+        
+        <a href="want-to-run-more-in-2027-this-simple-schedule-change-adds-miles-w-1955.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1955. Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-your-python-tests-pass-today-which-date-will-break-them-2030.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2030. Breaking: Your Python tests pass today. Which date will break them?</a></li><li style="margin-bottom:5px;"><a href="claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-2031.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2031. Claude Code and Codex notifications on a Mac, and four reasons yours never show up</a></li><li style="margin-bottom:5px;"><a href="latest-update-can-chatgpt-make-a-phone-call-in-italy-how-we-wired-2032.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2032. Latest Update: Can ChatGPT make a phone call in Italy? How we wired a real phone line into a chat</a></li><li style="margin-bottom:5px;"><a href="latest-update-tagged-values-and-runtime-type-specialization-in-ne-2033.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2033. Latest Update: Tagged Values and Runtime Type Specialization in Nevaarize Programming Language</a></li><li style="margin-bottom:5px;"><a href="breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2034. Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language</a></li><li style="margin-bottom:5px;"><a href="dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2035. Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine</a></li><li style="margin-bottom:5px;"><a href="building-skybreaker-a-60-second-esports-duel-with-zero-backend-pu-2036.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2036. Building SKYBREAKER: A 60-Second Esports Duel With Zero Backend, Pure-JS QR Rematches, and a Real Mobile Bug Caught by Screenshot QA</a></li><li style="margin-bottom:5px;"><a href="harry-potter-season-1-review-removed-from-rotten-tomatoes-after-m-2007.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2007. Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy</a></li><li style="margin-bottom:5px;"><a href="what-if-you-could-program-how-an-ai-agent-learns-reasons-and-plan-2037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2037. What If You Could Program How an AI Agent Learns, Reasons, and Plans — Not Just What It Does?</a></li><li style="margin-bottom:5px;"><a href="breaking-how-do-you-rerun-only-failed-github-actions-jobs-without-2038.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2038. Breaking: How do you rerun only failed GitHub Actions jobs without rerunning the whole workflow?</a></li><li style="margin-bottom:5px;"><a href="industry-news-seven-question-marks-broke-a-windows-checkout-how-d-2039.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2039. Industry News: Seven question marks broke a Windows checkout. How do you spot them before cloning?</a></li><li style="margin-bottom:5px;"><a href="how-to-record-user-consent-preferences-in-saas-settings-permissio-2040.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2040. How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

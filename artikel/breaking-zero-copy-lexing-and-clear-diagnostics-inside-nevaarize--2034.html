@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language</title>
+    <meta name="description" content="A lexer rarely gets much glory when people talk about programming languages. Yet the lexer touches every single byte of every single script you ever run, b">
+    <meta name="keywords" content="zero, copy, lexing, clear, diagnostics, inside">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif2/artikel/breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language">
+    <meta property="og:description" content="A lexer rarely gets much glory when people talk about programming languages. Yet the lexer touches every single byte of every single script you ever run, b">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif2/artikel/breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:17:42+07:00">
+    <meta name="pubdate" content="2027-01-02T06:14:07+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png"], "datePublished": "2027-01-02T06:14:07+07:00", "dateModified": "2027-01-02T06:17:42+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif2/artikel/breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language", "item": "https://slametalbarkah.github.io/modif2/artikel/breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming La?", "acceptedAnswer": {"@type": "Answer", "text": "A lexer rarely gets much glory when people talk about programming languages."}}, {"@type": "Question", "name": "What are the key details about Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming La?", "acceptedAnswer": {"@type": "Answer", "text": "Yet the lexer touches every single byte of every single script you ever run, before the parser, type checker, or JIT compiler even sees a token."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T06:14:07+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:17:42+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language">
+    <meta name="twitter:description" content="A lexer rarely gets much glory when people talk about programming languages. Yet the lexer touches every single byte of every single script you ever run, b">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T06:14:07+07:00">02 Jan 2027, 06:14 (4 mins ago)</time> &bull; ⏱️ 5 min read (1044 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language%20https://slametalbarkah.github.io/modif2/artikel/breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language&url=https://slametalbarkah.github.io/modif2/artikel/breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A lexer rarely gets much glory when people talk about programming languages.</li><li style='margin-bottom:6px;'>Yet the lexer touches every single byte of every single script you ever run, before the parser, type checker, or JIT compiler even sees a token.</li><li style='margin-bottom:6px;'>If your lexer allocates a brand new heap string for every identifier, number, keyword, and operator, startup time quietly pays that tax on every invocation.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2034"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2034"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2034"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2034">A lexer rarely gets much glory when people talk about programming languages.</p>
+<p>Yet the lexer touches every single byte of every single script you ever run, before the parser, type checker, or JIT compiler even sees a token.</p>
+<p>If your lexer allocates a brand new heap string for every identifier, number, keyword, and operator, startup time quietly pays that tax on every invocation.</p>
+<p>In Nevaarize, early commit 459f72d built the lexer around zero-copy tokenization straight from the source buffer and baked clear diagnostics and the No-Underscore Policy right into the first pass.</p>
+<p>When Nevaarize loads a .nva file, stdin heredoc, or -e inline string, the source text sits in memory for the duration of compilation.</p>
+<p>Instead of copying "function", "computeTotal", and "itemCount" into dozens of upcoming std::string objects, each token records a lightweight view pointing straight into that backing source buffer with its exact offset and length.</p>
+<p>Zero extra heap allocations per identifier.</p>
+<p>Zero unnecessary byte copies while scanning keywords and punctuation.</p>
+<p>Because every token still tracks its exact source line and column, error messages point cleanly to the offending character without hunting back through the file later.</p>
+<p>The exact same commit 459f72d introduced Nevaarize's camelCase naming convention.</p>
+<p>Catching identifier naming early keeps style consistent across scripts written months apart by humans and AI coding agents alike.</p>
+<p>Later on, commit 4633570 aligned 149 non-cache .nva filenames across the repo to camelCase so file paths matched the identifiers inside them.</p>
+<p>A good lexer stays calm even when newly introduced syntax keeps arriving.</p>
+<p>Over time, Nevaarize added hex integer literals like 0x464C457F in commit 1c840ee, triple-quoted multiline and raw strings in commit 2820776, single-quoted strings and f-strings in G018, \xNN byte escapes in commit 90913f4, arrow lambda tokens =&gt;, and spread tokens ....</p>
+<p>Each addition followed the same zero-copy habit, keeping scanning linear and avoiding unnecessary string churn on the hot path.</p>
+<p>Interpolated f-strings are one of the trickier literals for any lexer because normal code expressions can sit nested inside {...} right in the middle of a string token.</p>
+<p>Nevaarize handles that cleanly by tracking f-string interpolation segments and doubled {{ and }} escapes directly during lexing and lowering.</p>
+<p>That way ordinary strings stay completely untouched at zero cost, while f-strings compile straight into direct string construction without a runtime template parser.</p>
+<p>When raw strings r"""...""" and r"..." landed, one subtle constraint was backward compatibility.</p>
+<p>Plenty of existing scripts already use r as a short variable name for radius, result, or ratio.</p>
+<p>The lexer checks lookahead carefully so r followed immediately by a quote starts a raw string literal, while r = 99 or r + 1 remains an ordinary identifier.</p>
+<p>No breaking changes to existing .nva files.</p>
+<p>Nothing frustrates a developer faster than a compiler saying syntax error with no line number.</p>
+<p>Tracking exact line and column offsets inside the token stream means malformed strings, missing closing braces, unexpected characters, and unclosed raw triple quotes all report actionable positions right away.</p>
+<p>Paired with -grammar, both humans and AI coding agents fix lexical mistakes on the first retry instead of guessing across a whole file.</p>
+<p id="sec-mid-2034">Lexers sit directly on the front line of untrusted input.</p>
+<p>Truncated strings, stray NUL bytes, deeply repeated quotes, invalid hex escapes, and malformed numbers are classic ways to trigger out-of-bounds reads in sloppy scanners.</p>
+<p>Commit af6744f added targeted adversarial tests specifically covering lexer edge cases alongside IEEE-754 loop semantics and stdlib security boundaries.</p>
+<p>Checking bounds before every lookahead character keeps the lexer fail-closed even on deliberately broken files.</p>
+<p>For a huge server compiled once a week, shaving half a millisecond off lexing barely registers.</p>
+<p>For a scripting tool invoked hundreds of times a day via -e, pipes, -grammar, and fmt --check, fast lexing is part of what makes the terminal feel snappy and responsive.</p>
+<p>Zero-copy tokens plus a flattened index-based AST from commit 6a6fb74 keep front-end parsing crisp and predictable.</p>
+<p>You can test how quickly Nevaarize lexes, parses, and validates any script directly from the terminal.</p>
+<p>On macOS, Windows, or ARM, run the exact same commands inside Docker using docker compose run --rm -v "$(pwd):/work:ro" nevaarize.</p>
+<p>Read commit 459f72d and commit af6744f at github.com/gtkrshnaaa/nevaarize.</p>
+<p>Complete lexical rules and literal docs live at nevaarize.com.</p>
+<p>Every stage downstream of the lexer inherits its cleanliness.</p>
+<p>Zero-copy views keep memory flat, exact line and column tracking makes diagnostics friendly, and strict lookahead rules let upcoming syntax arrive without breaking old code.</p>
+<p>Taking the time to build a calm, careful lexer on day one pays back on every single feature you ever add afterwards.</p>
+<p>Skipping whitespace and comments sounds trivial until line numbers drift silently after a multiline comment or CRLF file ending.</p>
+<p>Incrementing the line counter strictly on real newline boundaries ensures diagnostics stay dead-on accurate whether a file was saved on Linux with LF endings or moved from Windows with CRLF endings.</p>
+<p>Keeping token kinds small, explicit, and unambiguous lets Nevaarize's recursive-descent parser stay short and readable.</p>
+<p>When the lexer already separates keywords, hex literals, raw strings, f-string chunks, arrow tokens =&gt;, and spread tokens ..., the parser spends its code expressing grammar rules cleanly instead of untangling ambiguous characters.</p>
+<p>You can also experiment with how Nevaarize tokenizes edge cases by feeding small malformed snippets into -e or a temporary file and running nevaarize -grammar.</p>
+<p>Seeing crisp line-and-column diagnostics immediately makes writing and debugging scripts feel calm, predictable, and fast.</p>
+<p>Every avoided allocation inside Lexer multiplies across every single script, test case, and CI run executed by Nevaarize.</p>
+<p>Keeping tokenization zero-copy, bounded, and strict against malformed bytes fits cleanly inside the broader goal of shipping one tiny static C++26 binary with zero external runtime dependencies.</p>
+<p>Whether you inspect core/src/ out of curiosity or simply enjoy snappy startup times inside your terminal, the lexer quietly does its job before you even blink.</p>
+<p>And whenever a new contributor or AI coding agent adds syntax to Nevaarize, keeping the lexer linear, zero-copy, and strictly bounds-checked ensures the front end never turns into a bottleneck or a crash surface.</p>
+<p id="sec-end-2034">Good language foundations rarely draw applause on social media, yet they are the exact reason adding eighteen goals in a row stayed calm instead of turning brittle. Clear bounds and zero wasted copies keep every downstream pass fast, predictable, and easy to reason about.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-tagged-values-and-runtime-type-specialization-in-ne-2033.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Tagged Values and Runtime Type Specialization in Nevaarize Programming Language</a></li><li><a href="milan-2026-in-review-collapse-clear-out-and-the-amorim-revolution-1884.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Milan: 2026 in review – Collapse, clear-out and the Amorim revolution</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/gtkrshnaaa/zero-copy-lexing-and-clear-diagnostics-inside-nevaarize-programming-language-30ne" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-tagged-values-and-runtime-type-specialization-in-ne-2033.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2033. Latest Update: Tagged Values and Runtime Type Specializ</a></div>
+        <div><a href="dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2035. Dynamic Beads in Practice: The Nested Run Pack Measured &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-tagged-values-and-runtime-type-specialization-in-ne-2033.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2033. Latest Update: Tagged Values and Runtime Type Specialization in Nevaarize Programming Language
+        </a>
+        
+        <a href="building-skybreaker-a-60-second-esports-duel-with-zero-backend-pu-2036.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2036. Building SKYBREAKER: A 60-Second Esports Duel With Zero Backend, Pure-JS QR Rematches, and a Real Mobile Bug Caught by Screenshot QA
+        </a>
+        
+        <a href="dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2035. Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine
+        </a>
+        
+        <a href="arsenal-mikel-arteta-sends-warning-to-declan-rice-over-body-langu-1996.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1996. Arsenal: Mikel Arteta sends warning to Declan Rice over body language after midfielder sparks fitness concerns
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-your-python-tests-pass-today-which-date-will-break-them-2030.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2030. Breaking: Your Python tests pass today. Which date will break them?</a></li><li style="margin-bottom:5px;"><a href="claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-2031.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2031. Claude Code and Codex notifications on a Mac, and four reasons yours never show up</a></li><li style="margin-bottom:5px;"><a href="latest-update-can-chatgpt-make-a-phone-call-in-italy-how-we-wired-2032.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2032. Latest Update: Can ChatGPT make a phone call in Italy? How we wired a real phone line into a chat</a></li><li style="margin-bottom:5px;"><a href="latest-update-tagged-values-and-runtime-type-specialization-in-ne-2033.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2033. Latest Update: Tagged Values and Runtime Type Specialization in Nevaarize Programming Language</a></li><li style="margin-bottom:5px;"><a href="breaking-zero-copy-lexing-and-clear-diagnostics-inside-nevaarize--2034.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2034. Breaking: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language</a></li><li style="margin-bottom:5px;"><a href="dynamic-beads-in-practice-the-nested-run-pack-measured-inside-the-2035.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2035. Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine</a></li><li style="margin-bottom:5px;"><a href="building-skybreaker-a-60-second-esports-duel-with-zero-backend-pu-2036.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2036. Building SKYBREAKER: A 60-Second Esports Duel With Zero Backend, Pure-JS QR Rematches, and a Real Mobile Bug Caught by Screenshot QA</a></li><li style="margin-bottom:5px;"><a href="harry-potter-season-1-review-removed-from-rotten-tomatoes-after-m-2007.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2007. Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy</a></li><li style="margin-bottom:5px;"><a href="what-if-you-could-program-how-an-ai-agent-learns-reasons-and-plan-2037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2037. What If You Could Program How an AI Agent Learns, Reasons, and Plans — Not Just What It Does?</a></li><li style="margin-bottom:5px;"><a href="breaking-how-do-you-rerun-only-failed-github-actions-jobs-without-2038.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2038. Breaking: How do you rerun only failed GitHub Actions jobs without rerunning the whole workflow?</a></li><li style="margin-bottom:5px;"><a href="industry-news-seven-question-marks-broke-a-windows-checkout-how-d-2039.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2039. Industry News: Seven question marks broke a Windows checkout. How do you spot them before cloning?</a></li><li style="margin-bottom:5px;"><a href="how-to-record-user-consent-preferences-in-saas-settings-permissio-2040.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2040. How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
