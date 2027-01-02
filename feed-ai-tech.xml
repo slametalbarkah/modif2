@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/modif2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:18:57 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:18:57 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:55:32 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 11:55:32 +0700</pubDate>
     
+            <item>
+                <title>Task Attic for macOS: 9.5 MB Native launchd Automation With AI Script Review</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-scri-2065.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-scri-2065.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:48 +0700</pubDate>
+                <description>Industry observers note that my Mac mini M4 is where I keep the automation I actually rely on. It runs a local API, stays reachable over Tailscale, and hosts the AI agents I test. Writing the scripts that look after it is easy. Keeping track of when each runs, with which argument...</description>
+            </item>
+            <item>
+                <title>FineRich 8B vs Gemini 3.6: Gemini Leads by 1.04 Points</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/finerich-8b-vs-gemini-36-gemini-leads-by-104-points-2066.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/finerich-8b-vs-gemini-36-gemini-leads-by-104-points-2066.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:44 +0700</pubDate>
+                <description>Gemini 3.6 still wins on document reading, but only just. On FRBench, the authors' own benchmark, Gemini 3.6 scores 72.75 and FineRich 8B scores 71.71, a gap of 1.04 points (arXiv 2612.11339, Table 1, self-reported). FineRich 8B is the strongest document reader you can download a...</description>
+            </item>
+            <item>
+                <title>Why Isn't My Software Showing Up in ChatGPT? 6 Causes and Fixes</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/why-isnt-my-software-showing-up-in-chatgpt-6-causes-and-fixes-2067.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/why-isnt-my-software-showing-up-in-chatgpt-6-causes-and-fixes-2067.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:32 +0700</pubDate>
+                <description>Sources indicate that chatGPT leaves your software out for one of six reasons. It can't open your site, it can't read your pages, or no page answers the question. Or it can't tell what you do, no one else mentions you, or the question is too broad. Work down the list in order, be...</description>
+            </item>
+            <item>
+                <title>Altermagnetic Materials: KAIST's Two-AI Funnel Finds 8 of 51,200</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/altermagnetic-materials-kaists-two-ai-funnel-finds-8-of-51200-2071.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/altermagnetic-materials-kaists-two-ai-funnel-finds-8-of-51200-2071.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:04 +0700</pubDate>
+                <description>On December 20, 2026, KAIST in Daejeon revealed that a team led by Professor Myung Joon Han had identified eight fresh candidates for altermagnetic materials, starting from 51,200 AI-generated crystal structures (KAIST release via EurekAlert). Neither of the two AI models involve...</description>
+            </item>
+            <item>
+                <title>Calling the Microsoft Store purchase API from a Python desktop app (PySide6 / PyQt6) without losing your mind</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-2072.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-2072.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:43:11 +0700</pubDate>
+                <description>Most Store purchase samples are C#/UWP. If you ship a Win32 Python app with PySide6 or PyQt6, you are on your own. Here is the working shape, plus the three failure modes that do not raise anything. According to recent reports, if the app is not packaged, get_default() still work...</description>
+            </item>
+            <item>
+                <title>Claude Code 2.1.354 Makes Opus 5.6 Default: What Changes</title>
+                <link>https://slametalbarkah.github.io/modif2/artikel/claude-code-21354-makes-opus-56-default-what-changes-2073.html</link>
+                <guid>https://slametalbarkah.github.io/modif2/artikel/claude-code-21354-makes-opus-56-default-what-changes-2073.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:43:03 +0700</pubDate>
+                <description>Recent findings suggest that claude Code 2.1.354 makes Claude Opus 5.6 the default Opus model and Claude Sonnet 5.6 the default Sonnet model on most intends and providers. The verdict for most individual and Team people: upgrade to 5.6, but re-set your effort level on the first r...</description>
+            </item>
             <item>
                 <title>Claude Code and Codex notifications on a Mac, and four reasons yours never show up</title>
                 <link>https://slametalbarkah.github.io/modif2/artikel/claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-2031.html</link>
@@ -70,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif2/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-1969.html</guid>
                 <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
                 <description>Whenever I test a latest feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is bec...</description>
-            </item>
-            <item>
-                <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-1965.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-1965.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
-                <description>According to recent reports, most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane...</description>
-            </item>
-            <item>
-                <title>Tech Report: Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-startups-free-dlss-rival-brings-ai-upscaling-and-ray--1968.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-startups-free-dlss-rival-brings-ai-upscaling-and-ray--1968.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-                <description>Apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards. Apex Compute claims its ups...</description>
-            </item>
-            <item>
-                <title>Andy Cohen Slams AI During CNN’s ‘Latest Year’s Eve Live’: “That B*tch Is Not Our Friend”</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/andy-cohen-slams-ai-during-cnns-latest-years-eve-live-that-btch-i-1834.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/andy-cohen-slams-ai-during-cnns-latest-years-eve-live-that-btch-i-1834.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:04:58 +0700</pubDate>
-                <description>As the Newly introduced Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s Newly introduced Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Coo...</description>
-            </item>
-            <item>
-                <title>Breaking: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/breaking-microsoft-brings-mai-cyber-2-flash-to-three-mdash-region-1854.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/breaking-microsoft-brings-mai-cyber-2-flash-to-three-mdash-region-1854.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
-                <description>Microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 202...</description>
-            </item>
-            <item>
-                <title>Tech Report: Why indie agencies are handing over their operation to AI agents</title>
-                <link>https://slametalbarkah.github.io/modif2/artikel/tech-report-why-indie-agencies-are-handing-over-their-operation-t-1851.html</link>
-                <guid>https://slametalbarkah.github.io/modif2/artikel/tech-report-why-indie-agencies-are-handing-over-their-operation-t-1851.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-                <description>Industry observers note that use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media ...</description>
             </item>
 </channel>
 </rss>

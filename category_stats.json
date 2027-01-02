@@ -1,28 +1,28 @@
 {
-  "generated_at": "2027-01-02T06:18:57+07:00",
-  "total_articles": 226,
+  "generated_at": "2027-01-02T11:55:32+07:00",
+  "total_articles": 240,
   "by_category": {
-    "General": 184,
-    "AI & Tech": 14,
-    "Business & Policy": 11,
-    "Gadgets": 11,
+    "General": 189,
+    "AI & Tech": 20,
+    "Gadgets": 13,
+    "Business & Policy": 12,
     "Hardware & Chips": 6
   },
   "top_sources": {
-    "Dev": 33,
-    "Screenrant": 25,
+    "Dev": 43,
+    "Screenrant": 24,
+    "Fool": 16,
     "Co": 16,
-    "Fool": 13,
-    "Prnewswire": 9,
+    "Collider": 10,
+    "Prnewswire": 8,
     "Moneycrashers": 8,
-    "Collider": 8,
-    "Rollingstone": 7,
+    "Polygon": 7,
+    "Rollingstone": 6,
     "Earth": 5,
     "Psychologytoday": 4,
-    "Deadline": 4,
     "Tomshardware": 4,
+    "Hollywoodreporter": 3,
     "Com": 3,
-    "Dailymail": 3,
-    "Football365": 3
+    "Dailymail": 3
   }
 }
